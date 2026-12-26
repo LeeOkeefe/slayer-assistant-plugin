@@ -1,52 +1,46 @@
 package com.slayerassistant.presentation.panels;
 
-import com.slayerassistant.domain.Task;
-import com.slayerassistant.presentation.components.SearchBar;
-import com.slayerassistant.presentation.components.SelectList;
+import com.slayerassistant.domain.TaskMatch;
 import com.slayerassistant.presentation.SlayerTaskRenderer;
+import com.slayerassistant.presentation.components.SearchBar;
+import com.slayerassistant.services.TaskService;
 
 import javax.swing.*;
 import java.awt.*;
+import java.awt.event.MouseEvent;
+import java.awt.event.MouseMotionAdapter;
 import java.util.function.Consumer;
 
 public class TaskSearchPanel extends JPanel
 {
-    private final SearchBar searchBar;
-    private final SelectList<Task> selectList;
-    private final SlayerTaskRenderer taskRenderer = new SlayerTaskRenderer();
-    
-    public TaskSearchPanel(Consumer<String> onSearch, Consumer<Task> onSelect)
+    public TaskSearchPanel(TaskService tasks, Consumer<TaskMatch> onSelect)
     {
-        searchBar = new SearchBar(onSearch);
-        selectList = new SelectList<>(taskRenderer, onSelect, this::onTaskHover);
-
-        setLayout(new BorderLayout());
-        
-        add(searchBar, BorderLayout.NORTH);
-        add(selectList, BorderLayout.CENTER);
-    }
-    
-    public void shutDown()
-    {
-        searchBar.shutDown();
-        selectList.shutDown();
-    }
-    
-    public void updateTaskList(Task[] tasks)
-    {
-        selectList.update(tasks);
-    }
-
-    private void onTaskHover(int index)
-    {
-        taskRenderer.setHoverIndex(index);
-        if (index != -1)
+        super(new BorderLayout());
+        JList<TaskMatch> results = new JList<>(tasks.search(""));
+        SlayerTaskRenderer renderer = new SlayerTaskRenderer();
+        results.setCellRenderer(renderer);
+        results.setSelectionMode(ListSelectionModel.SINGLE_SELECTION);
+        results.setCursor(Cursor.getPredefinedCursor(Cursor.HAND_CURSOR));
+        results.addMouseMotionListener(new MouseMotionAdapter()
         {
-            setCursor(new Cursor(Cursor.HAND_CURSOR));
-        }
-        else
+            @Override
+            public void mouseMoved(MouseEvent event)
+            {
+                renderer.setHoverIndex(results.locationToIndex(event.getPoint()));
+                results.repaint();
+            }
+        });
+        results.addListSelectionListener(event ->
         {
-            setCursor(new Cursor(Cursor.DEFAULT_CURSOR));
-        }
+            TaskMatch match = results.getSelectedValue();
+            if (!event.getValueIsAdjusting() && match != null)
+            {
+                results.clearSelection();
+                onSelect.accept(match);
+            }
+        });
+
+        add(new SearchBar(query -> results.setListData(tasks.search(query))), BorderLayout.NORTH);
+        add(results, BorderLayout.CENTER);
     }
 }

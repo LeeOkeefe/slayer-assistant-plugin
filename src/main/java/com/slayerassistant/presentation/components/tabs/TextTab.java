@@ -1,66 +1,42 @@
 package com.slayerassistant.presentation.components.tabs;
 
-import com.slayerassistant.domain.Tab;
 import net.runelite.client.ui.ColorScheme;
 import org.apache.commons.lang3.StringUtils;
 
 import javax.swing.*;
-import javax.swing.text.*;
+import javax.swing.text.SimpleAttributeSet;
+import javax.swing.text.StyleConstants;
 import java.awt.*;
-import java.util.Arrays;
+import java.util.List;
+import java.util.stream.Collectors;
 
-public class TextTab extends JTextPane implements Tab<String[]>
+public class TextTab extends JTextPane
 {
     public TextTab()
     {
         setBackground(ColorScheme.DARKER_GRAY_COLOR);
-        setMargin(new Insets(10, 5, 10, 5));
+        setMargin(new Insets(10, 6, 10, 6));
         setEditable(false);
-        setLineSpacing();
-    }
-    
-    @Override
-    public void update(String[] data)
-    {
-        resetParagraphs();
-        
-        if (data.length == 0)
-        {
-            addParagraph("None");
-            return;
-        }
-        Arrays.stream(data).forEach(this::addParagraph);
     }
 
-    @Override
-    public void shutDown() 
-    { 
-        resetParagraphs();
-    }
-    
-    private void addParagraph(String text)
+    public void update(String heading, List<String> entries, List<String> notes)
     {
-        StyledDocument doc = getStyledDocument();
-        try
+        String body = entries.isEmpty() ? "None" : entries.stream()
+            .map(StringUtils::capitalize)
+            .collect(Collectors.joining("\n"));
+        if (!notes.isEmpty())
         {
-            doc.insertString(doc.getLength(), StringUtils.capitalize(text) + "\n", null);
+            body += "\n\n" + String.join("\n\n", notes);
         }
-        catch (BadLocationException e)
-        {
-            throw new RuntimeException(e);
-        }
+        showText(heading.isEmpty() ? body : heading + "\n\n" + body);
     }
 
-    public void resetParagraphs()
+    protected void showText(String text)
     {
-        setText("");
-    }
-
-    private void setLineSpacing()
-    {
-        selectAll();
-        MutableAttributeSet set = new SimpleAttributeSet(getParagraphAttributes());
-        StyleConstants.setLineSpacing(set, 0.5f);
-        setParagraphAttributes(set, true);
+        setText(text);
+        SimpleAttributeSet style = new SimpleAttributeSet();
+        StyleConstants.setLineSpacing(style, 0.4f);
+        getStyledDocument().setParagraphAttributes(0, text.length(), style, false);
+        setCaretPosition(0);
     }
 }

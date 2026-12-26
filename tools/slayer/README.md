@@ -1,6 +1,6 @@
 # Refresh the Slayer catalogue
 
-The plugin still reads `data/tasks.json` and its original artwork. This manual importer refreshes the new catalogue alongside them and checks that all existing task names remain searchable.
+Run the importer manually when the Wiki changes. Players receive the bundled data and portraits with the next plugin release.
 
 ## Run from the repository root
 
