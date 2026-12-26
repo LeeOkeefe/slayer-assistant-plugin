@@ -3,10 +3,9 @@ package com.slayerassistant.domain;
 import com.slayerassistant.SlayerAssistantPlugin;
 import net.runelite.client.util.ImageUtil;
 
-import javax.annotation.Nonnull;
-import javax.swing.*;
+import javax.swing.ImageIcon;
+import java.awt.Color;
 import java.awt.image.BufferedImage;
-import java.util.function.UnaryOperator;
 
 public enum Icon
 {
@@ -14,28 +13,27 @@ public enum Icon
     COMPASS("/images/compass.png"),
     INVENTORY("/images/inventory.png"),
     SLAYER_SKILL("/images/slayer_icon.png"),
-    WIKI("/images/wiki.png"),
-    ;
+    WIKI("/images/wiki.png");
 
     private final String file;
+
     Icon(String file)
     {
         this.file = file;
     }
-    
+
     public BufferedImage getImage()
     {
         return ImageUtil.loadImageResource(SlayerAssistantPlugin.class, file);
     }
-    
+
     public ImageIcon getIcon()
     {
-        return getIcon(UnaryOperator.identity());
+        return new ImageIcon(getImage());
     }
-    
-    public ImageIcon getIcon(@Nonnull UnaryOperator<BufferedImage> func)
+
+    public ImageIcon getIcon(Color color)
     {
-        BufferedImage img = func.apply(getImage());
-        return new ImageIcon(img);
+        return new ImageIcon(ImageUtil.recolorImage(getImage(), color));
     }
 }

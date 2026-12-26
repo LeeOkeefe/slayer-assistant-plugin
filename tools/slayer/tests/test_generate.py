@@ -31,10 +31,10 @@ class GenerationTests(TestCase):
         }
 
     def test_repeatable_generation_leaves_other_resources_alone(self):
-        (self.data / "tasks.json").write_text('{"Dust devil": {}}')
+        (self.data / "tasks.json").write_text("keep")
         publish(self.catalogue, DUNGEONS, self.data)
         first = self.snapshot()
-        self.assertEqual(b'{"Dust devil": {}}', first["tasks.json"])
+        self.assertEqual(b"keep", first["tasks.json"])
         self.assertEqual(png(), first["images/dust_devil.png"])
         self.assertEqual(self.catalogue.monsters, json.loads(first["monsters.json"]))
         self.assertEqual([], publish(self.catalogue, DUNGEONS, self.data))
@@ -78,12 +78,6 @@ class GenerationTests(TestCase):
         with self.assertRaisesRegex(ValueError, "smoke-dungeon"):
             publish(self.catalogue, DUNGEONS.replace("Example", "Updated"), self.data)
         self.assertEqual(first, self.snapshot())
-
-    def test_legacy_search_names_are_preserved_during_migration(self):
-        (self.data / "tasks.json").write_text('{"Abyssal demon": {}}')
-        with self.assertRaisesRegex(ValueError, "Abyssal demon"):
-            publish(self.catalogue, DUNGEONS, self.data)
-        self.assertEqual({"tasks.json"}, self.snapshot().keys())
 
     def test_previously_known_aliases_cannot_disappear_silently(self):
         self.catalogue.assignments["Dust devils"]["aliases"].append("Dusties")

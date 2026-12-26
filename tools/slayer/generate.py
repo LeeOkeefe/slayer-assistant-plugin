@@ -83,9 +83,6 @@ def validate(catalogue: Catalogue, data: Path) -> None:
 
     # An alias can move from an assignment to a target, e.g. Rune dragons.
     previous_aliases = {alias for task in previous.values() for alias in task["aliases"]}
-    legacy = data / "tasks.json"
-    if legacy.exists():
-        previous_aliases.update(read(legacy))
     searchable = names | target_names
     missing = [name for name in previous if name.casefold() not in names]
     missing.extend(

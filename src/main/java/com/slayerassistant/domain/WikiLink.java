@@ -1,15 +1,30 @@
 package com.slayerassistant.domain;
 
-import java.util.Objects;
+import java.net.URI;
+import java.net.URISyntaxException;
 
-public class WikiLink 
+public final class WikiLink
 {
     public final String name;
     public final String url;
 
-    public WikiLink(String name, String url) 
+    private WikiLink(String name, String url)
     {
-        this.name = Objects.requireNonNull(name, "wiki name cannot be null");
-        this.url = Objects.requireNonNull(url, "wiki url cannot be null");
+        this.name = name;
+        this.url = url;
+    }
+
+    public static WikiLink forPage(String label, String title)
+    {
+        try
+        {
+            String path = "/w/" + title.replace(' ', '_');
+            URI uri = new URI("https", "oldschool.runescape.wiki", path, null);
+            return new WikiLink(label, uri.toASCIIString());
+        }
+        catch (URISyntaxException e)
+        {
+            throw new IllegalArgumentException("Invalid Wiki page " + title, e);
+        }
     }
 }
