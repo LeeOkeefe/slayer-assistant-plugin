@@ -1,0 +1,680 @@
+# Slayer Assistant catalogue sources
+
+## Wiki data
+
+The catalogue adapts assignment tables and monster infoboxes from the
+[Old School RuneScape Wiki](https://oldschool.runescape.wiki/) and its contributors.
+The adapted Wiki data is shared under [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/).
+We combine monster versions from the `infobox_monster` Bucket with the assignment
+guides, select regular targets, group locations and apply reviewed corrections.
+See the [source articles](#wiki-articles) for contributor histories.
+
+## Monster portraits
+
+Old School RuneScape artwork © **Jagex Ltd**. The 269 portraits are
+Wiki thumbnails fitted within 128 × 128 pixels. Neither the Wiki text licence nor
+the plugin’s BSD licence covers the artwork. See the [Wiki’s media policy](https://meta.weirdgloop.org/w/Licensing#Non-text_files)
+and each linked file page for its notice. Timestamps identify the source file revisions in UTC.
+
+- [`aberrant_spectre.png`](images/aberrant_spectre.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Aberrant_spectre.png), 2019-01-19T16:47:57Z
+- [`abyssal_demon.png`](images/abyssal_demon.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Abyssal_demon.png), 2019-05-04T03:48:28Z
+- [`adamant_dragon.png`](images/adamant_dragon.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Adamant_dragon.png), 2019-05-14T01:08:38Z
+- [`albino_bat.png`](images/albino_bat.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Albino_bat.png), 2019-05-18T16:33:39Z
+- [`ammonite_crab.png`](images/ammonite_crab.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Ammonite_Crab.png), 2017-09-07T18:35:19Z
+- [`ancient_wyvern.png`](images/ancient_wyvern.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Ancient_Wyvern.png), 2019-05-14T01:08:39Z
+- [`ancient_zygomite.png`](images/ancient_zygomite.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Ancient_Zygomite.png), 2017-09-07T18:50:25Z
+- [`ankou.png`](images/ankou.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Ankou.png), 2019-01-20T09:20:07Z
+- [`aquanite.png`](images/aquanite.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Aquanite.png), 2025-11-19T20:13:08Z
+- [`araxyte.png`](images/araxyte.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Araxyte_%28lv_96%29.png), 2024-08-28T09:48:06Z
+- [`asyn_shade.png`](images/asyn_shade.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Asyn_Shade.png), 2019-01-29T06:01:37Z
+- [`aviansie.png`](images/aviansie.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Aviansie_%28level_69%29.png), 2022-01-16T17:52:27Z
+- [`baby_black_dragon.png`](images/baby_black_dragon.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Baby_black_dragon.png), 2019-05-14T01:08:43Z
+- [`baby_blue_dragon.png`](images/baby_blue_dragon.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Baby_blue_dragon_%281%29.png), 2019-05-14T01:08:43Z
+- [`baby_red_dragon.png`](images/baby_red_dragon.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Baby_red_dragon_%281%29.png), 2019-05-14T01:08:44Z
+- [`bandit.png`](images/bandit.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Bandit.png), 2019-06-06T13:39:47Z
+- [`banshee.png`](images/banshee.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Banshee.png), 2019-06-12T18:47:21Z
+- [`basilisk.png`](images/basilisk.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Basilisk.png), 2019-06-16T15:36:27Z
+- [`basilisk_knight.png`](images/basilisk_knight.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Basilisk_Knight.png), 2019-09-27T02:39:22Z
+- [`bat.png`](images/bat.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Bat.png), 2020-08-02T07:47:57Z
+- [`bear_cub.png`](images/bear_cub.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Bear_Cub_%281%29.png), 2019-06-16T15:42:23Z
+- [`big_wolf.png`](images/big_wolf.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Big_Wolf.png), 2019-05-14T01:08:46Z
+- [`bird.png`](images/bird.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Bird_%28level_5%29.png), 2022-01-16T18:00:14Z
+- [`black_bear.png`](images/black_bear.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Black_bear.png), 2019-06-16T20:25:46Z
+- [`black_demon.png`](images/black_demon.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Black_demon.png), 2019-05-29T04:52:15Z
+- [`black_dragon.png`](images/black_dragon.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Black_dragon.png), 2019-05-14T01:08:47Z
+- [`black_guard.png`](images/black_guard.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Black_Guard_%28level_25%2C_1%29.png), 2019-06-16T20:09:11Z
+- [`black_knight.png`](images/black_knight.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Black_Knight_%28male%29.png), 2019-06-22T13:17:31Z
+- [`blessed_spider.png`](images/blessed_spider.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Blessed_spider.png), 2019-02-02T18:41:57Z
+- [`bloodveld.png`](images/bloodveld.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Bloodveld_%28Christmas%29.png), 2023-12-21T21:09:19Z
+- [`blue_dragon.png`](images/blue_dragon.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Blue_dragon_%282%29.png), 2019-05-14T04:30:28Z
+- [`brine_rat.png`](images/brine_rat.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Brine_rat.png), 2019-05-14T01:21:53Z
+- [`bronze_dragon.png`](images/bronze_dragon.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Bronze_dragon.png), 2019-05-14T01:21:53Z
+- [`brutal_black_dragon.png`](images/brutal_black_dragon.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Brutal_black_dragon.png), 2019-05-14T01:21:54Z
+- [`brutal_blue_dragon.png`](images/brutal_blue_dragon.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Brutal_blue_dragon.png), 2019-05-14T01:21:54Z
+- [`brutal_red_dragon.png`](images/brutal_red_dragon.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Brutal_red_dragon.png), 2019-05-14T01:21:54Z
+- [`buffalo.png`](images/buffalo.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Buffalo.png), 2024-03-21T15:50:02Z
+- [`catablepon.png`](images/catablepon.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Catablepon.png), 2019-05-14T01:21:55Z
+- [`cave_bug.png`](images/cave_bug.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Cave_bug_%28level_6%29.png), 2019-05-14T01:21:55Z
+- [`cave_crawler.png`](images/cave_crawler.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Cave_crawler_%281%29.png), 2019-05-14T01:21:56Z
+- [`cave_goblin_monster.png`](images/cave_goblin_monster.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Cave_goblin_%28monster%2C_blue%29.png), 2019-05-02T03:02:44Z
+- [`cave_horror.png`](images/cave_horror.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Cave_horror_%281%29.png), 2019-06-22T13:44:40Z
+- [`cave_kraken.png`](images/cave_kraken.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Cave_kraken.png), 2019-05-27T22:22:23Z
+- [`cave_slime.png`](images/cave_slime.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Cave_slime.png), 2019-06-22T13:50:47Z
+- [`chaos_druid.png`](images/chaos_druid.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Chaos_druid.png), 2019-06-22T13:56:14Z
+- [`chaos_dwarf.png`](images/chaos_dwarf.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Chaos_dwarf.png), 2019-01-29T06:25:54Z
+- [`chicken.png`](images/chicken.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Chicken_%281%29.png), 2019-06-22T14:05:48Z
+- [`chilled_jelly.png`](images/chilled_jelly.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Chilled_jelly.png), 2024-09-29T18:50:47Z
+- [`chompy_bird.png`](images/chompy_bird.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Chompy_bird.png), 2019-06-22T14:16:55Z
+- [`cockatrice.png`](images/cockatrice.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Cockatrice.png), 2019-06-12T17:52:22Z
+- [`cow.png`](images/cow.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Cow_%281%29.png), 2019-05-14T01:21:57Z
+- [`cow_calf.png`](images/cow_calf.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Cow_calf.png), 2019-06-24T17:00:49Z
+- [`crab.png`](images/crab.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Crab.png), 2018-05-11T04:48:24Z
+- [`crawling_hand.png`](images/crawling_hand.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Crawling_Hand_%28level_7%29.png), 2021-04-17T20:29:54Z
+- [`crocodile.png`](images/crocodile.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Crocodile_%28Christmas%29.png), 2023-12-21T21:12:16Z
+- [`crypt_rat.png`](images/crypt_rat.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Crypt_rat.png), 2018-10-31T16:31:28Z
+- [`crypt_spider.png`](images/crypt_spider.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Crypt_spider.png), 2018-10-31T16:31:29Z
+- [`cyclops.png`](images/cyclops.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Cyclops.png), 2019-04-03T23:59:29Z
+- [`dagannoth.png`](images/dagannoth.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Dagannoth.png), 2019-05-14T01:28:18Z
+- [`dagannoth_fledgeling.png`](images/dagannoth_fledgeling.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Dagannoth_fledgeling.png), 2019-05-14T01:21:58Z
+- [`dagannoth_spawn.png`](images/dagannoth_spawn.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Dagannoth_spawn.png), 2019-05-14T01:22:00Z
+- [`dark_beast.png`](images/dark_beast.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Dark_beast.png), 2019-05-14T01:28:18Z
+- [`dark_warrior.png`](images/dark_warrior.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Dark_warrior.png), 2019-01-26T16:35:00Z
+- [`deadly_red_spider.png`](images/deadly_red_spider.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Deadly_red_spider.png), 2019-02-02T18:47:08Z
+- [`demonic_gorilla.png`](images/demonic_gorilla.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Demonic_gorilla.png), 2026-03-25T03:45:51Z
+- [`desert_lizard.png`](images/desert_lizard.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Desert_Lizard_%28green%29.png), 2022-09-25T03:45:56Z
+- [`desert_wolf.png`](images/desert_wolf.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Desert_Wolf.png), 2019-05-14T01:28:20Z
+- [`deviant_spectre.png`](images/deviant_spectre.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Deviant_spectre.png), 2019-01-20T08:06:02Z
+- [`dire_wolf.png`](images/dire_wolf.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Dire_Wolf.png), 2019-05-14T01:28:20Z
+- [`drake.png`](images/drake.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Drake.png), 2020-07-23T12:45:14Z
+- [`dungeon_rat.png`](images/dungeon_rat.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Dungeon_rat.png), 2018-11-22T04:36:16Z
+- [`dust_devil.png`](images/dust_devil.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Dust_devil.png), 2020-10-23T18:05:01Z
+- [`dwarf.png`](images/dwarf.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Dwarf.png), 2025-12-19T20:56:41Z
+- [`earth_warrior.png`](images/earth_warrior.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Earth_warrior.png), 2021-09-12T06:37:32Z
+- [`earthen_nagua.png`](images/earthen_nagua.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Earthen_Nagua.png), 2025-07-26T00:15:24Z
+- [`elder_chaos_druid.png`](images/elder_chaos_druid.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Elder_Chaos_druid.png), 2016-08-02T14:39:12Z
+- [`elder_custodian_stalker.png`](images/elder_custodian_stalker.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Elder_custodian_stalker.png), 2025-07-29T19:39:07Z
+- [`elf_archer.png`](images/elf_archer.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Elf_Archer_%281%29.png), 2019-07-27T02:22:19Z
+- [`elf_warrior.png`](images/elf_warrior.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Elf_Warrior_%281%29.png), 2019-07-27T02:32:05Z
+- [`enclave_guard.png`](images/enclave_guard.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Enclave_guard.png), 2018-11-08T02:28:16Z
+- [`ent.png`](images/ent.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Ent_%28lv_101%29.png), 2019-01-21T22:50:41Z
+- [`feral_vampyre.png`](images/feral_vampyre.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Feral_Vampyre.png), 2020-08-15T10:01:39Z
+- [`fever_spider.png`](images/fever_spider.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Fever_spider.png), 2019-02-02T18:47:27Z
+- [`fire_giant.png`](images/fire_giant.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Fire_giant.png), 2019-01-22T02:45:03Z
+- [`fiyr_shade.png`](images/fiyr_shade.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Fiyr_Shade.png), 2019-01-29T06:01:40Z
+- [`flesh_crawler.png`](images/flesh_crawler.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Flesh_Crawler.png), 2019-01-26T16:00:17Z
+- [`frost_crab.png`](images/frost_crab.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Frost_Crab.png), 2024-09-27T22:49:03Z
+- [`frost_dragon.png`](images/frost_dragon.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Frost_dragon.png), 2025-11-20T19:29:09Z
+- [`frost_nagua.png`](images/frost_nagua.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Frost_Nagua.png), 2024-09-25T08:56:01Z
+- [`gargoyle.png`](images/gargoyle.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Gargoyle.png), 2016-03-11T04:04:08Z
+- [`ghost.png`](images/ghost.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Ghost.png), 2019-01-29T15:26:55Z
+- [`ghoul.png`](images/ghoul.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Ghoul.png), 2024-01-02T07:55:36Z
+- [`giant_bat.png`](images/giant_bat.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Giant_bat.png), 2019-05-14T01:28:27Z
+- [`giant_rat.png`](images/giant_rat.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Giant_rat.png), 2026-07-10T20:31:37Z
+- [`giant_rock_crab.png`](images/giant_rock_crab.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Giant_Rock_Crab.png), 2015-11-25T23:49:25Z
+- [`giant_sea_snake.png`](images/giant_sea_snake.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Giant_Sea_Snake.png), 2019-05-14T01:28:28Z
+- [`giant_spider.png`](images/giant_spider.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Giant_spider_%28Level_2%29.png), 2019-02-02T18:49:20Z
+- [`goblin.png`](images/goblin.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Goblin.png), 2025-07-27T10:25:15Z
+- [`greater_demon.png`](images/greater_demon.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Greater_demon.png), 2019-05-29T04:52:17Z
+- [`greater_nechryael.png`](images/greater_nechryael.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Greater_Nechryael.png), 2021-10-04T11:11:03Z
+- [`green_dragon.png`](images/green_dragon.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Green_dragon.png), 2019-05-14T01:28:29Z
+- [`grimy_lizard.png`](images/grimy_lizard.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Grimy_Lizard.png), 2024-03-20T20:25:43Z
+- [`grizzly_bear.png`](images/grizzly_bear.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Grizzly_bear_%28level_21%29.png), 2020-12-02T04:27:00Z
+- [`grizzly_bear_cub.png`](images/grizzly_bear_cub.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Grizzly_bear_cub_%28level_33%29.png), 2025-02-13T22:11:48Z
+- [`gryphon.png`](images/gryphon.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Gryphon.png), 2025-11-19T16:09:26Z
+- [`guard_dog.png`](images/guard_dog.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Guard_dog.png), 2019-01-30T21:46:51Z
+- [`guard_prifddinas.png`](images/guard_prifddinas.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Guard_%28Prifddinas%2C_1%29.png), 2019-07-29T02:28:39Z
+- [`harpie_bug_swarm.png`](images/harpie_bug_swarm.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Harpie_Bug_Swarm.png), 2020-11-13T00:50:02Z
+- [`hellhound.png`](images/hellhound.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Hellhound.png), 2020-10-23T17:56:43Z
+- [`hill_giant.png`](images/hill_giant.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Hill_Giant.png), 2019-05-14T01:33:52Z
+- [`hobgoblin.png`](images/hobgoblin.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Hobgoblin.png), 2024-09-28T22:28:07Z
+- [`hydra.png`](images/hydra.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Hydra.png), 2021-07-14T12:18:39Z
+- [`ice_giant.png`](images/ice_giant.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Ice_giant.png), 2024-09-29T08:39:40Z
+- [`ice_troll.png`](images/ice_troll.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Ice_troll_%28level_120%2C_1%29.png), 2023-10-21T22:11:03Z
+- [`ice_troll_female.png`](images/ice_troll_female.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Ice_troll_female.png), 2023-07-05T18:43:41Z
+- [`ice_troll_grunt.png`](images/ice_troll_grunt.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Ice_troll_grunt.png), 2023-07-05T18:23:31Z
+- [`ice_troll_male.png`](images/ice_troll_male.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Ice_troll_male.png), 2021-07-03T07:13:55Z
+- [`ice_troll_runt.png`](images/ice_troll_runt.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Ice_troll_runt.png), 2021-07-03T07:12:22Z
+- [`ice_warrior.png`](images/ice_warrior.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Ice_warrior.png), 2021-10-30T13:47:07Z
+- [`ice_wolf.png`](images/ice_wolf.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Ice_wolf_%28level_96%29.png), 2021-10-01T11:56:08Z
+- [`icefiend.png`](images/icefiend.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Icefiend.png), 2023-04-30T04:19:54Z
+- [`icelord.png`](images/icelord.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Icelord_%28melee%29.png), 2025-03-05T17:27:53Z
+- [`infernal_mage.png`](images/infernal_mage.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Infernal_Mage.png), 2017-08-01T22:30:56Z
+- [`iorwerth_archer.png`](images/iorwerth_archer.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Iorwerth_Archer_%282%29.png), 2019-09-05T13:31:14Z
+- [`iorwerth_warrior.png`](images/iorwerth_warrior.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Iorwerth_Warrior_%282%29.png), 2019-09-05T13:31:15Z
+- [`iron_dragon.png`](images/iron_dragon.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Iron_dragon.png), 2019-05-14T01:33:53Z
+- [`jackal.png`](images/jackal.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Jackal.png), 2019-05-14T01:33:53Z
+- [`jelly.png`](images/jelly.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Jelly.png), 2023-08-14T03:25:27Z
+- [`jungle_horror.png`](images/jungle_horror.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Jungle_horror.png), 2026-11-21T01:21:08Z
+- [`jungle_spider.png`](images/jungle_spider.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Jungle_spider.png), 2019-02-02T18:53:08Z
+- [`jungle_wolf.png`](images/jungle_wolf.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Jungle_Wolf.png), 2017-01-14T14:01:00Z
+- [`juvenile_custodian_stalker.png`](images/juvenile_custodian_stalker.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Juvenile_custodian_stalker.png), 2025-07-23T15:29:02Z
+- [`kalphite_guardian.png`](images/kalphite_guardian.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Kalphite_Guardian.png), 2020-10-23T18:24:34Z
+- [`kalphite_soldier.png`](images/kalphite_soldier.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Kalphite_Soldier.png), 2020-10-23T18:21:32Z
+- [`kalphite_worker.png`](images/kalphite_worker.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Kalphite_Worker.png), 2020-10-23T18:21:48Z
+- [`killerwatt.png`](images/killerwatt.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Killerwatt_%28Passive%29.png), 2024-02-22T01:44:39Z
+- [`king_sand_crab.png`](images/king_sand_crab.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:King_Sand_Crab.png), 2026-01-16T21:57:25Z
+- [`king_scorpion.png`](images/king_scorpion.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:King_Scorpion.png), 2016-11-29T23:01:45Z
+- [`kurask.png`](images/kurask.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Kurask.png), 2021-08-09T03:12:12Z
+- [`lava_dragon.png`](images/lava_dragon.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Lava_dragon.png), 2024-02-07T12:12:41Z
+- [`lava_strykewyrm.png`](images/lava_strykewyrm.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Lava_Strykewyrm.png), 2025-11-19T15:08:08Z
+- [`lesser_demon.png`](images/lesser_demon.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Lesser_demon.png), 2019-05-29T04:52:12Z
+- [`lizard.png`](images/lizard.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Lizard.png), 2022-09-25T03:43:42Z
+- [`lizardman.png`](images/lizardman.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Lizardman_%28level_53%29.png), 2019-06-24T16:10:46Z
+- [`lizardman_brute.png`](images/lizardman_brute.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Lizardman_brute.png), 2021-06-19T15:32:35Z
+- [`lizardman_shaman.png`](images/lizardman_shaman.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Lizardman_shaman_%281%29.png), 2021-07-24T09:01:19Z
+- [`loar_shade.png`](images/loar_shade.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Loar_Shade.png), 2019-01-29T06:01:43Z
+- [`lobstrosity.png`](images/lobstrosity.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Lobstrosity.png), 2018-05-11T05:50:48Z
+- [`locust_rider.png`](images/locust_rider.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Locust_rider_%28ranged%29.png), 2019-05-14T01:33:58Z
+- [`long_tailed_wyvern.png`](images/long_tailed_wyvern.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Long-tailed_Wyvern.png), 2019-05-14T01:33:58Z
+- [`magic_axe.png`](images/magic_axe.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Magic_axe.png), 2019-05-14T01:33:59Z
+- [`mammoth.png`](images/mammoth.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Mammoth_%28Christmas%29.png), 2019-12-13T03:46:57Z
+- [`maniacal_monkey.png`](images/maniacal_monkey.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Maniacal_monkey.png), 2022-10-04T13:44:03Z
+- [`maniacal_monkey_archer.png`](images/maniacal_monkey_archer.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Maniacal_Monkey_Archer.png), 2022-10-04T13:43:28Z
+- [`mature_custodian_stalker.png`](images/mature_custodian_stalker.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Mature_custodian_stalker.png), 2025-07-23T15:29:03Z
+- [`minotaur.png`](images/minotaur.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Minotaur.png), 2019-01-20T09:13:14Z
+- [`mithril_dragon.png`](images/mithril_dragon.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Mithril_dragon.png), 2019-05-14T01:33:59Z
+- [`mogre.png`](images/mogre.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Mogre.png), 2020-05-21T20:52:03Z
+- [`mogre_sea.png`](images/mogre_sea.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Mogre_%28Sailing%29.png), 2025-11-21T05:38:12Z
+- [`molanisk.png`](images/molanisk.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Molanisk.png), 2019-05-14T01:34:00Z
+- [`monkey_archer.png`](images/monkey_archer.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Monkey_Archer.png), 2020-08-02T07:35:25Z
+- [`monkey_guard.png`](images/monkey_guard.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Monkey_Guard.png), 2020-10-23T18:00:41Z
+- [`monkey_monster.png`](images/monkey_monster.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Monkey.png), 2019-02-13T09:50:33Z
+- [`moonlight_cockatrice.png`](images/moonlight_cockatrice.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Moonlight_Cockatrice.png), 2024-03-21T14:05:10Z
+- [`moss_giant.png`](images/moss_giant.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Moss_giant.png), 2016-11-30T15:21:52Z
+- [`mountain_troll.png`](images/mountain_troll.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Mountain_troll.png), 2020-05-02T18:07:37Z
+- [`mounted_terrorbird_gnome.png`](images/mounted_terrorbird_gnome.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Mounted_terrorbird_gnome.png), 2017-02-21T08:01:52Z
+- [`mourner.png`](images/mourner.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Mourner_%28level_108%29.png), 2021-10-19T16:07:55Z
+- [`mutated_bloodveld.png`](images/mutated_bloodveld.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Mutated_Bloodveld_%28Christmas%29.png), 2023-12-21T21:09:57Z
+- [`nechryael.png`](images/nechryael.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Nechryael.png), 2019-01-19T16:48:15Z
+- [`ogre.png`](images/ogre.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Ogre.png), 2018-11-08T02:28:15Z
+- [`ogre_chieftain.png`](images/ogre_chieftain.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Ogre_chieftain.png), 2018-11-08T02:28:12Z
+- [`ogress_shaman.png`](images/ogress_shaman.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Ogress_Shaman.png), 2019-12-10T18:30:47Z
+- [`ogress_warrior.png`](images/ogress_warrior.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Ogress_Warrior_%281%29.png), 2021-08-31T09:53:29Z
+- [`otherworldly_being.png`](images/otherworldly_being.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Otherworldly_being.png), 2021-05-08T11:45:30Z
+- [`phrin_shade.png`](images/phrin_shade.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Phrin_Shade.png), 2019-01-29T06:01:43Z
+- [`pirate.png`](images/pirate.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Pirate_%28Brimhaven%29.png), 2021-07-03T15:56:53Z
+- [`pit_scorpion.png`](images/pit_scorpion.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Pit_Scorpion.png), 2019-01-28T16:27:03Z
+- [`poison_scorpion.png`](images/poison_scorpion.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Poison_Scorpion.png), 2019-02-05T21:29:19Z
+- [`poison_spider.png`](images/poison_spider.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Poison_spider_%28Level_64%29.png), 2019-02-02T18:58:23Z
+- [`pyrefiend.png`](images/pyrefiend.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Pyrefiend.png), 2023-04-30T04:23:31Z
+- [`pyrelord.png`](images/pyrelord.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Pyrelord.png), 2020-02-06T15:08:30Z
+- [`rat.png`](images/rat.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Rat.png), 2019-05-14T01:46:04Z
+- [`red_dragon.png`](images/red_dragon.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Red_dragon.png), 2019-05-14T01:46:08Z
+- [`revenant_cyclops.png`](images/revenant_cyclops.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Revenant_cyclops.png), 2019-05-14T01:50:12Z
+- [`revenant_dark_beast.png`](images/revenant_dark_beast.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Revenant_dark_beast.png), 2019-05-14T01:50:12Z
+- [`revenant_demon.png`](images/revenant_demon.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Revenant_demon.png), 2019-05-14T01:50:12Z
+- [`revenant_dragon.png`](images/revenant_dragon.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Revenant_dragon.png), 2019-05-14T01:50:12Z
+- [`revenant_goblin.png`](images/revenant_goblin.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Revenant_goblin.png), 2019-05-14T01:50:13Z
+- [`revenant_hellhound.png`](images/revenant_hellhound.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Revenant_hellhound.png), 2019-05-14T01:50:13Z
+- [`revenant_hobgoblin.png`](images/revenant_hobgoblin.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Revenant_hobgoblin.png), 2020-01-07T02:55:47Z
+- [`revenant_imp.png`](images/revenant_imp.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Revenant_imp.png), 2019-05-14T01:50:13Z
+- [`revenant_knight.png`](images/revenant_knight.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Revenant_knight.png), 2019-05-14T01:51:16Z
+- [`revenant_ork.png`](images/revenant_ork.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Revenant_ork.png), 2019-05-14T01:51:16Z
+- [`revenant_pyrefiend.png`](images/revenant_pyrefiend.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Revenant_pyrefiend.png), 2019-05-14T01:51:16Z
+- [`river_troll.png`](images/river_troll.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:River_troll.png), 2020-05-19T00:19:51Z
+- [`riyl_shade.png`](images/riyl_shade.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Riyl_Shade.png), 2019-01-29T06:01:44Z
+- [`rock_crab.png`](images/rock_crab.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Rock_crab_%28exposed%29.png), 2019-01-26T17:15:55Z
+- [`rockslug.png`](images/rockslug.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Rockslug.png), 2019-05-14T01:51:12Z
+- [`rogue.png`](images/rogue.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Rogue.png), 2019-01-26T16:18:35Z
+- [`rooster.png`](images/rooster.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Rooster.png), 2020-05-02T09:14:51Z
+- [`rune_dragon.png`](images/rune_dragon.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Rune_dragon.png), 2019-05-14T01:51:14Z
+- [`sand_crab.png`](images/sand_crab.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Sand_Crab.png), 2026-01-16T21:57:51Z
+- [`scarab_mage.png`](images/scarab_mage.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Scarab_Mage.png), 2015-11-23T23:27:49Z
+- [`scarab_swarm.png`](images/scarab_swarm.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Scarab_Swarm.png), 2020-07-14T18:05:41Z
+- [`scorpion.png`](images/scorpion.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Scorpion.png), 2016-11-29T12:40:08Z
+- [`sea_snake_hatchling.png`](images/sea_snake_hatchling.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Sea_Snake_Hatchling.png), 2019-05-14T01:57:28Z
+- [`sea_snake_young.png`](images/sea_snake_young.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Sea_Snake_Young.png), 2019-05-14T01:57:29Z
+- [`seagull.png`](images/seagull.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Seagull.png), 2019-05-14T01:57:26Z
+- [`shade.png`](images/shade.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Shade.png), 2019-01-20T09:16:21Z
+- [`shadow_hound.png`](images/shadow_hound.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Shadow_Hound.png), 2019-01-30T21:46:56Z
+- [`shadow_spider.png`](images/shadow_spider.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Shadow_spider.png), 2019-02-02T18:58:58Z
+- [`shadow_warrior.png`](images/shadow_warrior.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Shadow_warrior.png), 2019-01-20T09:17:12Z
+- [`skeletal_wyvern.png`](images/skeletal_wyvern.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Skeletal_Wyvern.png), 2019-05-14T02:05:35Z
+- [`skeleton.png`](images/skeleton.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Skeleton_%28level_29%2C_1%29.png), 2025-07-26T15:40:46Z
+- [`skeleton_ape_atoll.png`](images/skeleton_ape_atoll.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Skeleton_%28Ape_Atoll%29.png), 2019-02-02T18:09:36Z
+- [`skeleton_mage.png`](images/skeleton_mage.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Skeleton_Mage_%28lv_16%29.png), 2019-05-14T02:05:35Z
+- [`skogre.png`](images/skogre.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Skogre_%281%29.png), 2019-01-19T21:14:35Z
+- [`small_lizard.png`](images/small_lizard.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Small_Lizard_%28green%29.png), 2021-09-13T15:00:41Z
+- [`small_scarab.png`](images/small_scarab.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Small_scarab.png), 2024-11-07T18:27:58Z
+- [`smoke_devil.png`](images/smoke_devil.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Smoke_devil.png), 2021-09-29T14:19:54Z
+- [`sourhog.png`](images/sourhog.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Sourhog.png), 2020-09-10T10:43:10Z
+- [`spider.png`](images/spider.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Spider.png), 2019-02-02T18:43:59Z
+- [`spiritual_mage.png`](images/spiritual_mage.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Spiritual_mage_%28Zamorak%29.png), 2019-01-29T06:01:45Z
+- [`spiritual_ranger.png`](images/spiritual_ranger.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Spiritual_ranger_%28Zamorak%29.png), 2019-01-29T06:01:45Z
+- [`spiritual_warrior.png`](images/spiritual_warrior.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Spiritual_warrior_%28Zamorak%29.png), 2019-01-26T16:28:30Z
+- [`spitting_wyvern.png`](images/spitting_wyvern.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Spitting_Wyvern.png), 2019-05-14T02:05:40Z
+- [`steel_dragon.png`](images/steel_dragon.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Steel_dragon.png), 2019-05-14T02:05:34Z
+- [`sulphur_lizard.png`](images/sulphur_lizard.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Sulphur_Lizard.png), 2019-01-10T15:46:24Z
+- [`sulphur_nagua.png`](images/sulphur_nagua.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Sulphur_Nagua.png), 2024-03-30T06:25:33Z
+- [`suqah.png`](images/suqah.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Suqah_%281%29.png), 2023-11-09T12:30:39Z
+- [`swamp_crab.png`](images/swamp_crab.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Swamp_Crab.png), 2018-05-25T03:45:40Z
+- [`taloned_wyvern.png`](images/taloned_wyvern.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Taloned_Wyvern.png), 2019-05-14T02:12:38Z
+- [`temple_guardian.png`](images/temple_guardian.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Temple_guardian.png), 2019-05-14T02:12:39Z
+- [`temple_spider.png`](images/temple_spider.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Temple_Spider.png), 2019-07-04T11:46:39Z
+- [`terror_dog.png`](images/terror_dog.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Terror_dog_%28level_100%29.png), 2020-08-10T02:22:08Z
+- [`terrorbird.png`](images/terrorbird.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Terrorbird.png), 2019-05-14T02:12:40Z
+- [`tormented_demon.png`](images/tormented_demon.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Tormented_Demon_%281%29.png), 2024-07-10T09:43:36Z
+- [`tortured_gorilla.png`](images/tortured_gorilla.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Tortured_gorilla.png), 2021-07-10T12:46:59Z
+- [`tortured_soul.png`](images/tortured_soul.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Tortured_soul.png), 2019-01-27T20:20:18Z
+- [`troll_general.png`](images/troll_general.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Troll_general_%28sword%29.png), 2019-04-14T12:54:24Z
+- [`turoth.png`](images/turoth.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Turoth_%28lv_83%29.png), 2019-05-14T02:18:10Z
+- [`twisted_banshee.png`](images/twisted_banshee.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Twisted_Banshee.png), 2019-06-12T18:04:45Z
+- [`tzhaar_hur.png`](images/tzhaar_hur.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:TzHaar-Hur.png), 2025-06-01T06:06:25Z
+- [`tzhaar_ket.png`](images/tzhaar_ket.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:TzHaar-Ket_%28level_149%29.png), 2017-08-09T07:02:48Z
+- [`tzhaar_mej.png`](images/tzhaar_mej.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:TzHaar-Mej.png), 2017-08-09T05:57:54Z
+- [`tzhaar_xil.png`](images/tzhaar_xil.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:TzHaar-Xil_%28sword%29.png), 2017-08-09T05:44:45Z
+- [`undead_chicken.png`](images/undead_chicken.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Undead_chicken.png), 2019-05-14T02:18:12Z
+- [`undead_cow.png`](images/undead_cow.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Undead_cow.png), 2019-05-14T02:18:12Z
+- [`urium_shade.png`](images/urium_shade.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Urium_Shade.png), 2021-01-27T12:23:23Z
+- [`vampyre_juvenile.png`](images/vampyre_juvenile.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Vampyre_Juvenile.png), 2019-11-12T05:00:37Z
+- [`vampyre_juvinate.png`](images/vampyre_juvinate.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Vampyre_Juvinate.png), 2026-03-15T04:08:49Z
+- [`venator.png`](images/venator.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Venator_%281%29.png), 2026-06-30T19:04:25Z
+- [`vulture.png`](images/vulture.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Vulture.png), 2015-11-23T23:27:49Z
+- [`vyrewatch.png`](images/vyrewatch.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Vyrewatch.png), 2024-12-31T11:52:12Z
+- [`vyrewatch_sentinel.png`](images/vyrewatch_sentinel.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Vyrewatch_Sentinel_%281%29.png), 2020-06-04T12:15:25Z
+- [`wall_beast.png`](images/wall_beast.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Wall_beast.png), 2019-03-07T08:13:33Z
+- [`warped_jelly.png`](images/warped_jelly.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Warped_Jelly.png), 2020-05-21T21:32:31Z
+- [`warped_terrorbird.png`](images/warped_terrorbird.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Warped_Terrorbird_%28lv_96%29.png), 2023-09-12T21:42:25Z
+- [`warped_tortoise.png`](images/warped_tortoise.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Warped_Tortoise.png), 2023-09-12T21:42:24Z
+- [`waterfiend.png`](images/waterfiend.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Waterfiend.png), 2019-03-17T03:32:05Z
+- [`werewolf.png`](images/werewolf.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Werewolf_%28Boris%29.png), 2023-02-03T10:14:41Z
+- [`wild_dog.png`](images/wild_dog.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Wild_dog.png), 2019-05-14T02:18:18Z
+- [`wolf.png`](images/wolf.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Wolf_%28level_11%29.png), 2021-10-01T11:23:56Z
+- [`wyrm.png`](images/wyrm.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Wyrm.png), 2024-05-24T21:29:37Z
+- [`wyrmling.png`](images/wyrmling.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Wyrmling.png), 2024-05-24T21:29:37Z
+- [`zombie.png`](images/zombie.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Zombie_%28Level_13%29.png), 2019-02-12T09:11:35Z
+- [`zombie_pirate.png`](images/zombie_pirate.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Zombie_pirate_%281%29.png), 2024-04-10T16:22:27Z
+- [`zygomite.png`](images/zygomite.png) — [Wiki file](https://oldschool.runescape.wiki/w/File:Zygomite_%28level_74%29.png), 2019-05-23T20:49:11Z
+
+## RuneLite entrance data
+
+Names, identifiers and coordinates from [DungeonLocation.java, RuneLite 1.13.10](https://raw.githubusercontent.com/runelite/runelite/runelite-parent-1.13.10/runelite-client/src/main/java/net/runelite/client/plugins/worldmap/DungeonLocation.java).
+
+```
+/*
+ * Copyright (c) 2020, Arman S <https://github.com/Rman887>
+ * All rights reserved.
+ *
+ * Redistribution and use in source and binary forms, with or without
+ * modification, are permitted provided that the following conditions are met:
+ *
+ * 1. Redistributions of source code must retain the above copyright notice, this
+ *   list of conditions and the following disclaimer.
+ *
+ * 2. Redistributions in binary form must reproduce the above copyright notice,
+ *   this list of conditions and the following disclaimer in the documentation
+ *   and/or other materials provided with the distribution.
+ *
+ * THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+ * AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+ * IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+ * DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+ * FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+ * DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+ * SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+ * CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+ * OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+ * OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+ */
+```
+
+## Wiki articles
+
+- [Aberrant spectre](https://oldschool.runescape.wiki/w/Aberrant_spectre)
+- [Abyssal demon](https://oldschool.runescape.wiki/w/Abyssal_demon)
+- [Adamant dragon](https://oldschool.runescape.wiki/w/Adamant_dragon)
+- [Albino bat](https://oldschool.runescape.wiki/w/Albino_bat)
+- [Ammonite Crab](https://oldschool.runescape.wiki/w/Ammonite_Crab)
+- [Ancient Wyvern](https://oldschool.runescape.wiki/w/Ancient_Wyvern)
+- [Ancient Zygomite](https://oldschool.runescape.wiki/w/Ancient_Zygomite)
+- [Ankou](https://oldschool.runescape.wiki/w/Ankou)
+- [Aquanite](https://oldschool.runescape.wiki/w/Aquanite)
+- [Araxyte](https://oldschool.runescape.wiki/w/Araxyte)
+- [Asyn Shade](https://oldschool.runescape.wiki/w/Asyn_Shade)
+- [Aviansie](https://oldschool.runescape.wiki/w/Aviansie)
+- [Baby black dragon](https://oldschool.runescape.wiki/w/Baby_black_dragon)
+- [Baby blue dragon](https://oldschool.runescape.wiki/w/Baby_blue_dragon)
+- [Baby red dragon](https://oldschool.runescape.wiki/w/Baby_red_dragon)
+- [Bandit](https://oldschool.runescape.wiki/w/Bandit)
+- [Banshee](https://oldschool.runescape.wiki/w/Banshee)
+- [Basilisk](https://oldschool.runescape.wiki/w/Basilisk)
+- [Basilisk Knight](https://oldschool.runescape.wiki/w/Basilisk_Knight)
+- [Bat](https://oldschool.runescape.wiki/w/Bat)
+- [Bear Cub](https://oldschool.runescape.wiki/w/Bear_Cub)
+- [Big Wolf](https://oldschool.runescape.wiki/w/Big_Wolf)
+- [Bird](https://oldschool.runescape.wiki/w/Bird)
+- [Black Guard](https://oldschool.runescape.wiki/w/Black_Guard)
+- [Black Knight](https://oldschool.runescape.wiki/w/Black_Knight)
+- [Black bear](https://oldschool.runescape.wiki/w/Black_bear)
+- [Black demon](https://oldschool.runescape.wiki/w/Black_demon)
+- [Black dragon](https://oldschool.runescape.wiki/w/Black_dragon)
+- [Blessed spider](https://oldschool.runescape.wiki/w/Blessed_spider)
+- [Bloodveld](https://oldschool.runescape.wiki/w/Bloodveld)
+- [Blue dragon](https://oldschool.runescape.wiki/w/Blue_dragon)
+- [Brine rat](https://oldschool.runescape.wiki/w/Brine_rat)
+- [Bronze dragon](https://oldschool.runescape.wiki/w/Bronze_dragon)
+- [Brutal black dragon](https://oldschool.runescape.wiki/w/Brutal_black_dragon)
+- [Brutal blue dragon](https://oldschool.runescape.wiki/w/Brutal_blue_dragon)
+- [Brutal red dragon](https://oldschool.runescape.wiki/w/Brutal_red_dragon)
+- [Buffalo](https://oldschool.runescape.wiki/w/Buffalo)
+- [Catablepon](https://oldschool.runescape.wiki/w/Catablepon)
+- [Cave bug](https://oldschool.runescape.wiki/w/Cave_bug)
+- [Cave crawler](https://oldschool.runescape.wiki/w/Cave_crawler)
+- [Cave goblin (monster)](https://oldschool.runescape.wiki/w/Cave_goblin_%28monster%29)
+- [Cave horror](https://oldschool.runescape.wiki/w/Cave_horror)
+- [Cave kraken](https://oldschool.runescape.wiki/w/Cave_kraken)
+- [Cave slime](https://oldschool.runescape.wiki/w/Cave_slime)
+- [Chaos druid](https://oldschool.runescape.wiki/w/Chaos_druid)
+- [Chaos dwarf](https://oldschool.runescape.wiki/w/Chaos_dwarf)
+- [Chicken](https://oldschool.runescape.wiki/w/Chicken)
+- [Chilled jelly](https://oldschool.runescape.wiki/w/Chilled_jelly)
+- [Chompy bird](https://oldschool.runescape.wiki/w/Chompy_bird)
+- [Cockatrice](https://oldschool.runescape.wiki/w/Cockatrice)
+- [Cow](https://oldschool.runescape.wiki/w/Cow)
+- [Cow calf](https://oldschool.runescape.wiki/w/Cow_calf)
+- [Crab](https://oldschool.runescape.wiki/w/Crab)
+- [Crawling Hand](https://oldschool.runescape.wiki/w/Crawling_Hand)
+- [Crocodile](https://oldschool.runescape.wiki/w/Crocodile)
+- [Crypt rat](https://oldschool.runescape.wiki/w/Crypt_rat)
+- [Crypt spider](https://oldschool.runescape.wiki/w/Crypt_spider)
+- [Cyclops](https://oldschool.runescape.wiki/w/Cyclops)
+- [Dagannoth](https://oldschool.runescape.wiki/w/Dagannoth)
+- [Dagannoth fledgeling](https://oldschool.runescape.wiki/w/Dagannoth_fledgeling)
+- [Dagannoth spawn](https://oldschool.runescape.wiki/w/Dagannoth_spawn)
+- [Dark beast](https://oldschool.runescape.wiki/w/Dark_beast)
+- [Dark warrior](https://oldschool.runescape.wiki/w/Dark_warrior)
+- [Deadly red spider](https://oldschool.runescape.wiki/w/Deadly_red_spider)
+- [Demonic gorilla](https://oldschool.runescape.wiki/w/Demonic_gorilla)
+- [Desert Lizard](https://oldschool.runescape.wiki/w/Desert_Lizard)
+- [Desert Wolf](https://oldschool.runescape.wiki/w/Desert_Wolf)
+- [Deviant spectre](https://oldschool.runescape.wiki/w/Deviant_spectre)
+- [Dire Wolf](https://oldschool.runescape.wiki/w/Dire_Wolf)
+- [Drake](https://oldschool.runescape.wiki/w/Drake)
+- [Dungeon rat](https://oldschool.runescape.wiki/w/Dungeon_rat)
+- [Dust devil](https://oldschool.runescape.wiki/w/Dust_devil)
+- [Dwarf](https://oldschool.runescape.wiki/w/Dwarf)
+- [Earth warrior](https://oldschool.runescape.wiki/w/Earth_warrior)
+- [Earthen Nagua](https://oldschool.runescape.wiki/w/Earthen_Nagua)
+- [Elder Chaos druid](https://oldschool.runescape.wiki/w/Elder_Chaos_druid)
+- [Elder custodian stalker](https://oldschool.runescape.wiki/w/Elder_custodian_stalker)
+- [Elf Archer](https://oldschool.runescape.wiki/w/Elf_Archer)
+- [Elf Warrior](https://oldschool.runescape.wiki/w/Elf_Warrior)
+- [Enclave guard](https://oldschool.runescape.wiki/w/Enclave_guard)
+- [Ent](https://oldschool.runescape.wiki/w/Ent)
+- [Feral Vampyre](https://oldschool.runescape.wiki/w/Feral_Vampyre)
+- [Fever spider](https://oldschool.runescape.wiki/w/Fever_spider)
+- [Fire giant](https://oldschool.runescape.wiki/w/Fire_giant)
+- [Fiyr Shade](https://oldschool.runescape.wiki/w/Fiyr_Shade)
+- [Flesh Crawler](https://oldschool.runescape.wiki/w/Flesh_Crawler)
+- [Frost Crab](https://oldschool.runescape.wiki/w/Frost_Crab)
+- [Frost Nagua](https://oldschool.runescape.wiki/w/Frost_Nagua)
+- [Frost dragon](https://oldschool.runescape.wiki/w/Frost_dragon)
+- [Gargoyle](https://oldschool.runescape.wiki/w/Gargoyle)
+- [Ghost](https://oldschool.runescape.wiki/w/Ghost)
+- [Ghoul](https://oldschool.runescape.wiki/w/Ghoul)
+- [Giant Rock Crab](https://oldschool.runescape.wiki/w/Giant_Rock_Crab)
+- [Giant Sea Snake](https://oldschool.runescape.wiki/w/Giant_Sea_Snake)
+- [Giant bat](https://oldschool.runescape.wiki/w/Giant_bat)
+- [Giant rat](https://oldschool.runescape.wiki/w/Giant_rat)
+- [Giant spider](https://oldschool.runescape.wiki/w/Giant_spider)
+- [Goblin](https://oldschool.runescape.wiki/w/Goblin)
+- [Greater Nechryael](https://oldschool.runescape.wiki/w/Greater_Nechryael)
+- [Greater demon](https://oldschool.runescape.wiki/w/Greater_demon)
+- [Green dragon](https://oldschool.runescape.wiki/w/Green_dragon)
+- [Grimy Lizard](https://oldschool.runescape.wiki/w/Grimy_Lizard)
+- [Grizzly bear](https://oldschool.runescape.wiki/w/Grizzly_bear)
+- [Grizzly bear cub](https://oldschool.runescape.wiki/w/Grizzly_bear_cub)
+- [Gryphon](https://oldschool.runescape.wiki/w/Gryphon)
+- [Guard (Prifddinas)](https://oldschool.runescape.wiki/w/Guard_%28Prifddinas%29)
+- [Guard dog](https://oldschool.runescape.wiki/w/Guard_dog)
+- [Harpie Bug Swarm](https://oldschool.runescape.wiki/w/Harpie_Bug_Swarm)
+- [Harpie bug swarm](https://oldschool.runescape.wiki/w/Harpie_bug_swarm)
+- [Hellhound](https://oldschool.runescape.wiki/w/Hellhound)
+- [Hill Giant](https://oldschool.runescape.wiki/w/Hill_Giant)
+- [Hobgoblin](https://oldschool.runescape.wiki/w/Hobgoblin)
+- [Hydra](https://oldschool.runescape.wiki/w/Hydra)
+- [Ice giant](https://oldschool.runescape.wiki/w/Ice_giant)
+- [Ice troll](https://oldschool.runescape.wiki/w/Ice_troll)
+- [Ice troll female](https://oldschool.runescape.wiki/w/Ice_troll_female)
+- [Ice troll grunt](https://oldschool.runescape.wiki/w/Ice_troll_grunt)
+- [Ice troll male](https://oldschool.runescape.wiki/w/Ice_troll_male)
+- [Ice troll runt](https://oldschool.runescape.wiki/w/Ice_troll_runt)
+- [Ice warrior](https://oldschool.runescape.wiki/w/Ice_warrior)
+- [Ice wolf](https://oldschool.runescape.wiki/w/Ice_wolf)
+- [Icefiend](https://oldschool.runescape.wiki/w/Icefiend)
+- [Icelord](https://oldschool.runescape.wiki/w/Icelord)
+- [Infernal Mage](https://oldschool.runescape.wiki/w/Infernal_Mage)
+- [Iorwerth Archer](https://oldschool.runescape.wiki/w/Iorwerth_Archer)
+- [Iorwerth Warrior](https://oldschool.runescape.wiki/w/Iorwerth_Warrior)
+- [Iron dragon](https://oldschool.runescape.wiki/w/Iron_dragon)
+- [Jackal](https://oldschool.runescape.wiki/w/Jackal)
+- [Jelly](https://oldschool.runescape.wiki/w/Jelly)
+- [Jungle Wolf](https://oldschool.runescape.wiki/w/Jungle_Wolf)
+- [Jungle horror](https://oldschool.runescape.wiki/w/Jungle_horror)
+- [Jungle spider](https://oldschool.runescape.wiki/w/Jungle_spider)
+- [Juvenile custodian stalker](https://oldschool.runescape.wiki/w/Juvenile_custodian_stalker)
+- [Kalphite Guardian](https://oldschool.runescape.wiki/w/Kalphite_Guardian)
+- [Kalphite Soldier](https://oldschool.runescape.wiki/w/Kalphite_Soldier)
+- [Kalphite Worker](https://oldschool.runescape.wiki/w/Kalphite_Worker)
+- [Killerwatt](https://oldschool.runescape.wiki/w/Killerwatt)
+- [King Sand Crab](https://oldschool.runescape.wiki/w/King_Sand_Crab)
+- [King Scorpion](https://oldschool.runescape.wiki/w/King_Scorpion)
+- [Kurask](https://oldschool.runescape.wiki/w/Kurask)
+- [Lava Strykewyrm](https://oldschool.runescape.wiki/w/Lava_Strykewyrm)
+- [Lava dragon](https://oldschool.runescape.wiki/w/Lava_dragon)
+- [Lesser demon](https://oldschool.runescape.wiki/w/Lesser_demon)
+- [Lizard](https://oldschool.runescape.wiki/w/Lizard)
+- [Lizardman](https://oldschool.runescape.wiki/w/Lizardman)
+- [Lizardman brute](https://oldschool.runescape.wiki/w/Lizardman_brute)
+- [Lizardman shaman](https://oldschool.runescape.wiki/w/Lizardman_shaman)
+- [Loar Shade](https://oldschool.runescape.wiki/w/Loar_Shade)
+- [Lobstrosity](https://oldschool.runescape.wiki/w/Lobstrosity)
+- [Locust rider](https://oldschool.runescape.wiki/w/Locust_rider)
+- [Long-tailed Wyvern](https://oldschool.runescape.wiki/w/Long-tailed_Wyvern)
+- [Magic axe](https://oldschool.runescape.wiki/w/Magic_axe)
+- [Mammoth](https://oldschool.runescape.wiki/w/Mammoth)
+- [Maniacal Monkey Archer](https://oldschool.runescape.wiki/w/Maniacal_Monkey_Archer)
+- [Maniacal monkey](https://oldschool.runescape.wiki/w/Maniacal_monkey)
+- [Mature custodian stalker](https://oldschool.runescape.wiki/w/Mature_custodian_stalker)
+- [Minotaur](https://oldschool.runescape.wiki/w/Minotaur)
+- [Mithril dragon](https://oldschool.runescape.wiki/w/Mithril_dragon)
+- [Mogre](https://oldschool.runescape.wiki/w/Mogre)
+- [Mogre (sea)](https://oldschool.runescape.wiki/w/Mogre_%28sea%29)
+- [Molanisk](https://oldschool.runescape.wiki/w/Molanisk)
+- [Monkey (monster)](https://oldschool.runescape.wiki/w/Monkey_%28monster%29)
+- [Monkey Archer](https://oldschool.runescape.wiki/w/Monkey_Archer)
+- [Monkey Guard](https://oldschool.runescape.wiki/w/Monkey_Guard)
+- [Moonlight Cockatrice](https://oldschool.runescape.wiki/w/Moonlight_Cockatrice)
+- [Moss giant](https://oldschool.runescape.wiki/w/Moss_giant)
+- [Mountain troll](https://oldschool.runescape.wiki/w/Mountain_troll)
+- [Mounted terrorbird gnome](https://oldschool.runescape.wiki/w/Mounted_terrorbird_gnome)
+- [Mourner](https://oldschool.runescape.wiki/w/Mourner)
+- [Mutated Bloodveld](https://oldschool.runescape.wiki/w/Mutated_Bloodveld)
+- [Nechryael](https://oldschool.runescape.wiki/w/Nechryael)
+- [Ogre](https://oldschool.runescape.wiki/w/Ogre)
+- [Ogre chieftain](https://oldschool.runescape.wiki/w/Ogre_chieftain)
+- [Ogress Shaman](https://oldschool.runescape.wiki/w/Ogress_Shaman)
+- [Ogress Warrior](https://oldschool.runescape.wiki/w/Ogress_Warrior)
+- [Otherworldly being](https://oldschool.runescape.wiki/w/Otherworldly_being)
+- [Phrin Shade](https://oldschool.runescape.wiki/w/Phrin_Shade)
+- [Pirate](https://oldschool.runescape.wiki/w/Pirate)
+- [Pit Scorpion](https://oldschool.runescape.wiki/w/Pit_Scorpion)
+- [Poison Scorpion](https://oldschool.runescape.wiki/w/Poison_Scorpion)
+- [Poison spider](https://oldschool.runescape.wiki/w/Poison_spider)
+- [Pyrefiend](https://oldschool.runescape.wiki/w/Pyrefiend)
+- [Pyrelord](https://oldschool.runescape.wiki/w/Pyrelord)
+- [Rat](https://oldschool.runescape.wiki/w/Rat)
+- [Red dragon](https://oldschool.runescape.wiki/w/Red_dragon)
+- [Revenant](https://oldschool.runescape.wiki/w/Revenant)
+- [Revenant cyclops](https://oldschool.runescape.wiki/w/Revenant_cyclops)
+- [Revenant dark beast](https://oldschool.runescape.wiki/w/Revenant_dark_beast)
+- [Revenant demon](https://oldschool.runescape.wiki/w/Revenant_demon)
+- [Revenant dragon](https://oldschool.runescape.wiki/w/Revenant_dragon)
+- [Revenant goblin](https://oldschool.runescape.wiki/w/Revenant_goblin)
+- [Revenant hellhound](https://oldschool.runescape.wiki/w/Revenant_hellhound)
+- [Revenant hobgoblin](https://oldschool.runescape.wiki/w/Revenant_hobgoblin)
+- [Revenant imp](https://oldschool.runescape.wiki/w/Revenant_imp)
+- [Revenant knight](https://oldschool.runescape.wiki/w/Revenant_knight)
+- [Revenant ork](https://oldschool.runescape.wiki/w/Revenant_ork)
+- [Revenant pyrefiend](https://oldschool.runescape.wiki/w/Revenant_pyrefiend)
+- [River troll](https://oldschool.runescape.wiki/w/River_troll)
+- [Riyl Shade](https://oldschool.runescape.wiki/w/Riyl_Shade)
+- [Rock Crab](https://oldschool.runescape.wiki/w/Rock_Crab)
+- [Rockslug](https://oldschool.runescape.wiki/w/Rockslug)
+- [Rogue](https://oldschool.runescape.wiki/w/Rogue)
+- [Rooster](https://oldschool.runescape.wiki/w/Rooster)
+- [Rune dragon](https://oldschool.runescape.wiki/w/Rune_dragon)
+- [Sand Crab](https://oldschool.runescape.wiki/w/Sand_Crab)
+- [Scarab Mage](https://oldschool.runescape.wiki/w/Scarab_Mage)
+- [Scarab Swarm](https://oldschool.runescape.wiki/w/Scarab_Swarm)
+- [Scorpion](https://oldschool.runescape.wiki/w/Scorpion)
+- [Sea Snake Hatchling](https://oldschool.runescape.wiki/w/Sea_Snake_Hatchling)
+- [Sea Snake Young](https://oldschool.runescape.wiki/w/Sea_Snake_Young)
+- [Seagull](https://oldschool.runescape.wiki/w/Seagull)
+- [Shade](https://oldschool.runescape.wiki/w/Shade)
+- [Shadow Hound](https://oldschool.runescape.wiki/w/Shadow_Hound)
+- [Shadow spider](https://oldschool.runescape.wiki/w/Shadow_spider)
+- [Shadow warrior](https://oldschool.runescape.wiki/w/Shadow_warrior)
+- [Skeletal Wyvern](https://oldschool.runescape.wiki/w/Skeletal_Wyvern)
+- [Skeleton](https://oldschool.runescape.wiki/w/Skeleton)
+- [Skeleton (Ape Atoll)](https://oldschool.runescape.wiki/w/Skeleton_%28Ape_Atoll%29)
+- [Skeleton Mage](https://oldschool.runescape.wiki/w/Skeleton_Mage)
+- [Skogre](https://oldschool.runescape.wiki/w/Skogre)
+- [Slayer task](https://oldschool.runescape.wiki/w/Slayer_task)
+- [Slayer task/Aberrant spectres](https://oldschool.runescape.wiki/w/Slayer_task/Aberrant_spectres)
+- [Slayer task/Abyssal demons](https://oldschool.runescape.wiki/w/Slayer_task/Abyssal_demons)
+- [Slayer task/Ankou](https://oldschool.runescape.wiki/w/Slayer_task/Ankou)
+- [Slayer task/Aquanites](https://oldschool.runescape.wiki/w/Slayer_task/Aquanites)
+- [Slayer task/Araxytes](https://oldschool.runescape.wiki/w/Slayer_task/Araxytes)
+- [Slayer task/Aviansie](https://oldschool.runescape.wiki/w/Slayer_task/Aviansie)
+- [Slayer task/Bandits](https://oldschool.runescape.wiki/w/Slayer_task/Bandits)
+- [Slayer task/Banshees](https://oldschool.runescape.wiki/w/Slayer_task/Banshees)
+- [Slayer task/Basilisks](https://oldschool.runescape.wiki/w/Slayer_task/Basilisks)
+- [Slayer task/Bats](https://oldschool.runescape.wiki/w/Slayer_task/Bats)
+- [Slayer task/Bears](https://oldschool.runescape.wiki/w/Slayer_task/Bears)
+- [Slayer task/Birds](https://oldschool.runescape.wiki/w/Slayer_task/Birds)
+- [Slayer task/Black demons](https://oldschool.runescape.wiki/w/Slayer_task/Black_demons)
+- [Slayer task/Black dragons](https://oldschool.runescape.wiki/w/Slayer_task/Black_dragons)
+- [Slayer task/Bloodvelds](https://oldschool.runescape.wiki/w/Slayer_task/Bloodvelds)
+- [Slayer task/Blue dragons](https://oldschool.runescape.wiki/w/Slayer_task/Blue_dragons)
+- [Slayer task/Brine rats](https://oldschool.runescape.wiki/w/Slayer_task/Brine_rats)
+- [Slayer task/Cave crawlers](https://oldschool.runescape.wiki/w/Slayer_task/Cave_crawlers)
+- [Slayer task/Cave horrors](https://oldschool.runescape.wiki/w/Slayer_task/Cave_horrors)
+- [Slayer task/Cave krakens](https://oldschool.runescape.wiki/w/Slayer_task/Cave_krakens)
+- [Slayer task/Cave slimes](https://oldschool.runescape.wiki/w/Slayer_task/Cave_slimes)
+- [Slayer task/Cows](https://oldschool.runescape.wiki/w/Slayer_task/Cows)
+- [Slayer task/Crabs](https://oldschool.runescape.wiki/w/Slayer_task/Crabs)
+- [Slayer task/Crocodiles](https://oldschool.runescape.wiki/w/Slayer_task/Crocodiles)
+- [Slayer task/Custodian stalker](https://oldschool.runescape.wiki/w/Slayer_task/Custodian_stalker)
+- [Slayer task/Dagannoth](https://oldschool.runescape.wiki/w/Slayer_task/Dagannoth)
+- [Slayer task/Dark beast](https://oldschool.runescape.wiki/w/Slayer_task/Dark_beast)
+- [Slayer task/Dogs](https://oldschool.runescape.wiki/w/Slayer_task/Dogs)
+- [Slayer task/Drake](https://oldschool.runescape.wiki/w/Slayer_task/Drake)
+- [Slayer task/Dust devils](https://oldschool.runescape.wiki/w/Slayer_task/Dust_devils)
+- [Slayer task/Dwarves](https://oldschool.runescape.wiki/w/Slayer_task/Dwarves)
+- [Slayer task/Earth warriors](https://oldschool.runescape.wiki/w/Slayer_task/Earth_warriors)
+- [Slayer task/Elves](https://oldschool.runescape.wiki/w/Slayer_task/Elves)
+- [Slayer task/Fire giants](https://oldschool.runescape.wiki/w/Slayer_task/Fire_giants)
+- [Slayer task/Fossil Island wyverns](https://oldschool.runescape.wiki/w/Slayer_task/Fossil_Island_wyverns)
+- [Slayer task/Gargoyles](https://oldschool.runescape.wiki/w/Slayer_task/Gargoyles)
+- [Slayer task/Ghosts](https://oldschool.runescape.wiki/w/Slayer_task/Ghosts)
+- [Slayer task/Ghouls](https://oldschool.runescape.wiki/w/Slayer_task/Ghouls)
+- [Slayer task/Goblins](https://oldschool.runescape.wiki/w/Slayer_task/Goblins)
+- [Slayer task/Greater demons](https://oldschool.runescape.wiki/w/Slayer_task/Greater_demons)
+- [Slayer task/Green dragons](https://oldschool.runescape.wiki/w/Slayer_task/Green_dragons)
+- [Slayer task/Gryphons](https://oldschool.runescape.wiki/w/Slayer_task/Gryphons)
+- [Slayer task/Hellhounds](https://oldschool.runescape.wiki/w/Slayer_task/Hellhounds)
+- [Slayer task/Hill giants](https://oldschool.runescape.wiki/w/Slayer_task/Hill_giants)
+- [Slayer task/Hobgoblins](https://oldschool.runescape.wiki/w/Slayer_task/Hobgoblins)
+- [Slayer task/Hydras](https://oldschool.runescape.wiki/w/Slayer_task/Hydras)
+- [Slayer task/Ice giants](https://oldschool.runescape.wiki/w/Slayer_task/Ice_giants)
+- [Slayer task/Jellies](https://oldschool.runescape.wiki/w/Slayer_task/Jellies)
+- [Slayer task/Kalphites](https://oldschool.runescape.wiki/w/Slayer_task/Kalphites)
+- [Slayer task/Kurask](https://oldschool.runescape.wiki/w/Slayer_task/Kurask)
+- [Slayer task/Lesser Nagua](https://oldschool.runescape.wiki/w/Slayer_task/Lesser_Nagua)
+- [Slayer task/Lesser demon](https://oldschool.runescape.wiki/w/Slayer_task/Lesser_demon)
+- [Slayer task/Lizardmen](https://oldschool.runescape.wiki/w/Slayer_task/Lizardmen)
+- [Slayer task/Lizards](https://oldschool.runescape.wiki/w/Slayer_task/Lizards)
+- [Slayer task/Metal dragons](https://oldschool.runescape.wiki/w/Slayer_task/Metal_dragons)
+- [Slayer task/Minotaurs](https://oldschool.runescape.wiki/w/Slayer_task/Minotaurs)
+- [Slayer task/Molanisks](https://oldschool.runescape.wiki/w/Slayer_task/Molanisks)
+- [Slayer task/Monkeys](https://oldschool.runescape.wiki/w/Slayer_task/Monkeys)
+- [Slayer task/Moss giants](https://oldschool.runescape.wiki/w/Slayer_task/Moss_giants)
+- [Slayer task/Nechryael](https://oldschool.runescape.wiki/w/Slayer_task/Nechryael)
+- [Slayer task/Ogres](https://oldschool.runescape.wiki/w/Slayer_task/Ogres)
+- [Slayer task/Pirate](https://oldschool.runescape.wiki/w/Slayer_task/Pirate)
+- [Slayer task/Pyrefiends](https://oldschool.runescape.wiki/w/Slayer_task/Pyrefiends)
+- [Slayer task/Rats](https://oldschool.runescape.wiki/w/Slayer_task/Rats)
+- [Slayer task/Red dragons](https://oldschool.runescape.wiki/w/Slayer_task/Red_dragons)
+- [Slayer task/Scabarites](https://oldschool.runescape.wiki/w/Slayer_task/Scabarites)
+- [Slayer task/Scorpions](https://oldschool.runescape.wiki/w/Slayer_task/Scorpions)
+- [Slayer task/Sea snakes](https://oldschool.runescape.wiki/w/Slayer_task/Sea_snakes)
+- [Slayer task/Shades](https://oldschool.runescape.wiki/w/Slayer_task/Shades)
+- [Slayer task/Skeletons](https://oldschool.runescape.wiki/w/Slayer_task/Skeletons)
+- [Slayer task/Smoke devils](https://oldschool.runescape.wiki/w/Slayer_task/Smoke_devils)
+- [Slayer task/Spiders](https://oldschool.runescape.wiki/w/Slayer_task/Spiders)
+- [Slayer task/Spiritual creatures](https://oldschool.runescape.wiki/w/Slayer_task/Spiritual_creatures)
+- [Slayer task/Suqah](https://oldschool.runescape.wiki/w/Slayer_task/Suqah)
+- [Slayer task/Trolls](https://oldschool.runescape.wiki/w/Slayer_task/Trolls)
+- [Slayer task/Turoth](https://oldschool.runescape.wiki/w/Slayer_task/Turoth)
+- [Slayer task/TzHaar](https://oldschool.runescape.wiki/w/Slayer_task/TzHaar)
+- [Slayer task/Vampyres](https://oldschool.runescape.wiki/w/Slayer_task/Vampyres)
+- [Slayer task/Venators](https://oldschool.runescape.wiki/w/Slayer_task/Venators)
+- [Slayer task/Wall beast](https://oldschool.runescape.wiki/w/Slayer_task/Wall_beast)
+- [Slayer task/Warped creature](https://oldschool.runescape.wiki/w/Slayer_task/Warped_creature)
+- [Slayer task/Waterfiends](https://oldschool.runescape.wiki/w/Slayer_task/Waterfiends)
+- [Slayer task/Wolves](https://oldschool.runescape.wiki/w/Slayer_task/Wolves)
+- [Slayer task/Wyrms](https://oldschool.runescape.wiki/w/Slayer_task/Wyrms)
+- [Slayer task/Zombies](https://oldschool.runescape.wiki/w/Slayer_task/Zombies)
+- [Slayer task/Zygomites](https://oldschool.runescape.wiki/w/Slayer_task/Zygomites)
+- [Small Lizard](https://oldschool.runescape.wiki/w/Small_Lizard)
+- [Small scarab](https://oldschool.runescape.wiki/w/Small_scarab)
+- [Smoke devil](https://oldschool.runescape.wiki/w/Smoke_devil)
+- [Sourhog](https://oldschool.runescape.wiki/w/Sourhog)
+- [Spider](https://oldschool.runescape.wiki/w/Spider)
+- [Spiritual mage](https://oldschool.runescape.wiki/w/Spiritual_mage)
+- [Spiritual ranger](https://oldschool.runescape.wiki/w/Spiritual_ranger)
+- [Spiritual warrior](https://oldschool.runescape.wiki/w/Spiritual_warrior)
+- [Spitting Wyvern](https://oldschool.runescape.wiki/w/Spitting_Wyvern)
+- [Steel dragon](https://oldschool.runescape.wiki/w/Steel_dragon)
+- [Sulphur Lizard](https://oldschool.runescape.wiki/w/Sulphur_Lizard)
+- [Sulphur Nagua](https://oldschool.runescape.wiki/w/Sulphur_Nagua)
+- [Suqah](https://oldschool.runescape.wiki/w/Suqah)
+- [Swamp Crab](https://oldschool.runescape.wiki/w/Swamp_Crab)
+- [Taloned Wyvern](https://oldschool.runescape.wiki/w/Taloned_Wyvern)
+- [Temple Guardian](https://oldschool.runescape.wiki/w/Temple_Guardian)
+- [Temple Spider](https://oldschool.runescape.wiki/w/Temple_Spider)
+- [Terror dog](https://oldschool.runescape.wiki/w/Terror_dog)
+- [Terrorbird](https://oldschool.runescape.wiki/w/Terrorbird)
+- [Tormented Demon](https://oldschool.runescape.wiki/w/Tormented_Demon)
+- [Tortured gorilla](https://oldschool.runescape.wiki/w/Tortured_gorilla)
+- [Tortured soul](https://oldschool.runescape.wiki/w/Tortured_soul)
+- [Troll general](https://oldschool.runescape.wiki/w/Troll_general)
+- [Turoth](https://oldschool.runescape.wiki/w/Turoth)
+- [Twisted Banshee](https://oldschool.runescape.wiki/w/Twisted_Banshee)
+- [TzHaar-Hur](https://oldschool.runescape.wiki/w/TzHaar-Hur)
+- [TzHaar-Ket](https://oldschool.runescape.wiki/w/TzHaar-Ket)
+- [TzHaar-Mej](https://oldschool.runescape.wiki/w/TzHaar-Mej)
+- [TzHaar-Xil](https://oldschool.runescape.wiki/w/TzHaar-Xil)
+- [Undead chicken](https://oldschool.runescape.wiki/w/Undead_chicken)
+- [Undead cow](https://oldschool.runescape.wiki/w/Undead_cow)
+- [Urium Shade](https://oldschool.runescape.wiki/w/Urium_Shade)
+- [Vampyre Juvenile](https://oldschool.runescape.wiki/w/Vampyre_Juvenile)
+- [Vampyre Juvinate](https://oldschool.runescape.wiki/w/Vampyre_Juvinate)
+- [Venator](https://oldschool.runescape.wiki/w/Venator)
+- [Vulture](https://oldschool.runescape.wiki/w/Vulture)
+- [Vyrewatch](https://oldschool.runescape.wiki/w/Vyrewatch)
+- [Vyrewatch Sentinel](https://oldschool.runescape.wiki/w/Vyrewatch_Sentinel)
+- [Wall beast](https://oldschool.runescape.wiki/w/Wall_beast)
+- [Warped Jelly](https://oldschool.runescape.wiki/w/Warped_Jelly)
+- [Warped Terrorbird](https://oldschool.runescape.wiki/w/Warped_Terrorbird)
+- [Warped Tortoise](https://oldschool.runescape.wiki/w/Warped_Tortoise)
+- [Waterfiend](https://oldschool.runescape.wiki/w/Waterfiend)
+- [Werewolf](https://oldschool.runescape.wiki/w/Werewolf)
+- [Wild dog](https://oldschool.runescape.wiki/w/Wild_dog)
+- [Wolf](https://oldschool.runescape.wiki/w/Wolf)
+- [Wyrm](https://oldschool.runescape.wiki/w/Wyrm)
+- [Wyrmling](https://oldschool.runescape.wiki/w/Wyrmling)
+- [Zombie](https://oldschool.runescape.wiki/w/Zombie)
+- [Zombie pirate](https://oldschool.runescape.wiki/w/Zombie_pirate)
+- [Zygomite](https://oldschool.runescape.wiki/w/Zygomite)

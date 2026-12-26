@@ -1,0 +1,5215 @@
+{
+  "Aberrant spectres": {
+    "wikiPage": "Slayer task/Aberrant spectres",
+    "defaultMonster": "Aberrant spectre",
+    "levelRequired": 60,
+    "masters": [
+      "Vannaka",
+      "Chaeldar",
+      "Konar quo Maten",
+      "Nieve",
+      "Duradel",
+      "Mortimer"
+    ],
+    "itemsRequired": [
+      "Nose peg or Slayer helmet"
+    ],
+    "notes": {},
+    "aliases": [
+      "Aberrant spectre"
+    ],
+    "targets": [
+      {
+        "monster": "Aberrant spectre"
+      },
+      {
+        "monster": "Deviant spectre",
+        "aliases": [
+          "Deviant spectres"
+        ]
+      }
+    ],
+    "alternatives": [
+      "Abhorrent spectre",
+      "Repugnant spectre"
+    ],
+    "locations": [
+      {
+        "location": "slayer-tower"
+      },
+      {
+        "location": "stronghold-slayer-cave"
+      },
+      {
+        "location": "catacombs-of-kourend"
+      },
+      {
+        "location": "deepfin-mine"
+      }
+    ]
+  },
+  "Abyssal demons": {
+    "wikiPage": "Slayer task/Abyssal demons",
+    "defaultMonster": "Abyssal demon",
+    "levelRequired": 85,
+    "masters": [
+      "Krystilia",
+      "Vannaka",
+      "Chaeldar",
+      "Konar quo Maten",
+      "Nieve",
+      "Duradel",
+      "Mortimer"
+    ],
+    "itemsRequired": [],
+    "notes": {
+      "masters": [
+        "Task must be unlocked with Slayer reward points to be assigned by Krystilia."
+      ]
+    },
+    "aliases": [
+      "Abyssal demon"
+    ],
+    "targets": [
+      {
+        "monster": "Abyssal demon"
+      }
+    ],
+    "alternatives": [
+      "Greater abyssal demon",
+      "Abyssal Sire"
+    ],
+    "locations": [
+      {
+        "location": "slayer-tower"
+      },
+      {
+        "location": "abyssal-area"
+      },
+      {
+        "location": "catacombs-of-kourend"
+      },
+      {
+        "location": "wilderness-slayer-cave"
+      }
+    ]
+  },
+  "Ankou": {
+    "wikiPage": "Slayer task/Ankou",
+    "defaultMonster": "Ankou",
+    "levelRequired": 1,
+    "masters": [
+      "Krystilia",
+      "Vannaka",
+      "Konar quo Maten",
+      "Nieve",
+      "Duradel"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [],
+    "targets": [
+      {
+        "monster": "Ankou",
+        "aliases": [
+          "Ankous"
+        ]
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "stronghold-of-security"
+      },
+      {
+        "location": "the-forgotten-cemetery"
+      },
+      {
+        "location": "wilderness-slayer-cave"
+      },
+      {
+        "location": "stronghold-slayer-cave"
+      },
+      {
+        "location": "catacombs-of-kourend"
+      }
+    ]
+  },
+  "Aquanites": {
+    "wikiPage": "Slayer task/Aquanites",
+    "defaultMonster": "Aquanite",
+    "levelRequired": 78,
+    "masters": [
+      "Mortimer",
+      "Nieve",
+      "Duradel"
+    ],
+    "itemsRequired": [],
+    "notes": {
+      "masters": [
+        "Task must be unlocked with Slayer reward points to be assigned by Nieve and Duradel."
+      ]
+    },
+    "aliases": [
+      "Aquanite"
+    ],
+    "targets": [
+      {
+        "monster": "Aquanite"
+      }
+    ],
+    "alternatives": [
+      "Elder Aquanite"
+    ],
+    "locations": [
+      {
+        "location": "ynysdail-cavern"
+      }
+    ]
+  },
+  "Araxytes": {
+    "wikiPage": "Slayer task/Araxytes",
+    "defaultMonster": "Araxyte",
+    "levelRequired": 92,
+    "masters": [
+      "Nieve",
+      "Duradel",
+      "Mortimer"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Araxyte"
+    ],
+    "targets": [
+      {
+        "monster": "Araxyte"
+      }
+    ],
+    "alternatives": [
+      "Dreadborn Araxyte",
+      "Araxxor"
+    ],
+    "locations": [
+      {
+        "location": "morytania-spider-cave"
+      }
+    ]
+  },
+  "Aviansie": {
+    "wikiPage": "Slayer task/Aviansie",
+    "defaultMonster": "Aviansie",
+    "levelRequired": 1,
+    "masters": [
+      "Krystilia",
+      "Chaeldar",
+      "Konar quo Maten",
+      "Nieve",
+      "Duradel"
+    ],
+    "itemsRequired": [
+      "Distanced attacks (Ranged or Magic or Halberd)"
+    ],
+    "notes": {},
+    "aliases": [],
+    "targets": [
+      {
+        "monster": "Aviansie",
+        "aliases": [
+          "Aviansies"
+        ]
+      }
+    ],
+    "alternatives": [
+      "Kree'arra",
+      "Flight Kilisa",
+      "Flockleader Geerin",
+      "Wingman Skree"
+    ],
+    "locations": [
+      {
+        "location": "god-wars-dungeon"
+      },
+      {
+        "location": "wilderness-god-wars-dungeon"
+      }
+    ]
+  },
+  "Bandits": {
+    "wikiPage": "Slayer task/Bandits",
+    "defaultMonster": "Bandit",
+    "levelRequired": 1,
+    "masters": [
+      "Krystilia"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Bandit"
+    ],
+    "targets": [
+      {
+        "monster": "Bandit"
+      }
+    ],
+    "alternatives": [
+      "Black Heather",
+      "Speedy Keith",
+      "Donny the lad"
+    ],
+    "locations": [
+      {
+        "location": "bandit-camp"
+      }
+    ]
+  },
+  "Banshees": {
+    "wikiPage": "Slayer task/Banshees",
+    "defaultMonster": "Banshee",
+    "levelRequired": 15,
+    "masters": [
+      "Turael",
+      "Spria",
+      "Mazchna",
+      "Mortimer"
+    ],
+    "itemsRequired": [
+      "Earmuffs or Slayer helmet"
+    ],
+    "notes": {},
+    "aliases": [
+      "Banshee"
+    ],
+    "targets": [
+      {
+        "monster": "Banshee"
+      },
+      {
+        "monster": "Twisted Banshee",
+        "aliases": [
+          "Twisted Banshees"
+        ]
+      }
+    ],
+    "alternatives": [
+      "Screaming banshee",
+      "Screaming twisted banshee"
+    ],
+    "locations": [
+      {
+        "location": "slayer-tower"
+      },
+      {
+        "location": "catacombs-of-kourend"
+      }
+    ]
+  },
+  "Basilisks": {
+    "wikiPage": "Slayer task/Basilisks",
+    "defaultMonster": "Basilisk",
+    "levelRequired": 40,
+    "masters": [
+      "Vannaka",
+      "Chaeldar",
+      "Mortimer",
+      "Konar quo Maten",
+      "Nieve",
+      "Duradel"
+    ],
+    "itemsRequired": [
+      "Mirror shield or V's shield"
+    ],
+    "notes": {
+      "masters": [
+        "Task must be unlocked with Slayer reward points to be assigned by Konar, Nieve and Duradel."
+      ]
+    },
+    "aliases": [
+      "Basilisk"
+    ],
+    "targets": [
+      {
+        "monster": "Basilisk"
+      },
+      {
+        "monster": "Basilisk Knight",
+        "aliases": [
+          "Basilisk Knights"
+        ]
+      }
+    ],
+    "alternatives": [
+      "Monstrous basilisk",
+      "Basilisk Sentinel"
+    ],
+    "locations": [
+      {
+        "location": "fremennik-slayer-dungeon"
+      },
+      {
+        "location": "jormungand-s-prison",
+        "label": "jormungand's Prison"
+      }
+    ]
+  },
+  "Bats": {
+    "wikiPage": "Slayer task/Bats",
+    "defaultMonster": "Bat",
+    "levelRequired": 1,
+    "masters": [
+      "Turael",
+      "Spria",
+      "Mazchna"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Bat"
+    ],
+    "targets": [
+      {
+        "monster": "Bat"
+      },
+      {
+        "monster": "Giant bat",
+        "aliases": [
+          "Giant bats"
+        ]
+      },
+      {
+        "monster": "Albino bat",
+        "aliases": [
+          "Albino bats"
+        ]
+      }
+    ],
+    "alternatives": [
+      "Deathwing"
+    ],
+    "locations": [
+      {
+        "location": "paterdomus"
+      },
+      {
+        "location": "morytania"
+      },
+      {
+        "location": "coal-trucks"
+      }
+    ]
+  },
+  "Bears": {
+    "wikiPage": "Slayer task/Bears",
+    "defaultMonster": "Grizzly bear",
+    "levelRequired": 1,
+    "masters": [
+      "Krystilia",
+      "Turael",
+      "Spria",
+      "Mazchna"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Bear"
+    ],
+    "targets": [
+      {
+        "monster": "Black bear",
+        "aliases": [
+          "Black bears"
+        ]
+      },
+      {
+        "monster": "Grizzly bear",
+        "aliases": [
+          "Grizzly bears"
+        ]
+      },
+      {
+        "monster": "Grizzly bear cub",
+        "aliases": [
+          "Grizzly bear cubs"
+        ]
+      },
+      {
+        "monster": "Bear Cub",
+        "aliases": [
+          "Bear Cubs"
+        ]
+      }
+    ],
+    "alternatives": [
+      "Callisto",
+      "Artio"
+    ],
+    "locations": [
+      {
+        "location": "east-ardougne"
+      },
+      {
+        "location": "south-of-varrock"
+      },
+      {
+        "location": "south-east-of-rellekka-house-portal"
+      }
+    ]
+  },
+  "Birds": {
+    "wikiPage": "Slayer task/Birds",
+    "defaultMonster": "Bird",
+    "levelRequired": 1,
+    "masters": [
+      "Turael",
+      "Spria"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Bird"
+    ],
+    "targets": [
+      {
+        "monster": "Bird"
+      },
+      {
+        "monster": "Chicken",
+        "aliases": [
+          "Chickens"
+        ]
+      },
+      {
+        "monster": "Mounted terrorbird gnome",
+        "aliases": [
+          "Mounted terrorbird gnomes"
+        ]
+      },
+      {
+        "monster": "Rooster",
+        "aliases": [
+          "Roosters"
+        ]
+      },
+      {
+        "monster": "Seagull",
+        "aliases": [
+          "Seagulls"
+        ]
+      },
+      {
+        "monster": "Terrorbird",
+        "aliases": [
+          "Terrorbirds"
+        ]
+      },
+      {
+        "monster": "Vulture",
+        "aliases": [
+          "Vultures"
+        ]
+      },
+      {
+        "monster": "Chompy bird",
+        "aliases": [
+          "Chompy birds"
+        ]
+      },
+      {
+        "monster": "Undead chicken",
+        "aliases": [
+          "Undead chickens"
+        ]
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "along-the-river-lum-north-of-lumbridge"
+      },
+      {
+        "location": "lumbridge-farm"
+      },
+      {
+        "location": "port-sarim"
+      },
+      {
+        "location": "falador-farm"
+      },
+      {
+        "location": "falador-park"
+      }
+    ]
+  },
+  "Black Knights": {
+    "wikiPage": "Black Knight",
+    "defaultMonster": "Black Knight",
+    "levelRequired": 1,
+    "masters": [
+      "Krystilia"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Black Knight"
+    ],
+    "targets": [
+      {
+        "monster": "Black Knight"
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "lava-maze"
+      },
+      {
+        "location": "north-of-venenatis"
+      },
+      {
+        "location": "taverley-dungeon"
+      }
+    ]
+  },
+  "Black demons": {
+    "wikiPage": "Slayer task/Black demons",
+    "defaultMonster": "Black demon",
+    "levelRequired": 1,
+    "masters": [
+      "Krystilia",
+      "Chaeldar",
+      "Konar quo Maten",
+      "Nieve",
+      "Duradel"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Black demon"
+    ],
+    "targets": [
+      {
+        "monster": "Black demon"
+      },
+      {
+        "monster": "Demonic gorilla",
+        "aliases": [
+          "Demonic gorillas"
+        ]
+      }
+    ],
+    "alternatives": [
+      "Balfrug Kreeyath",
+      "Skotizo",
+      "Porazdir"
+    ],
+    "locations": [
+      {
+        "location": "taverley-dungeon"
+      },
+      {
+        "location": "edgeville-dungeon"
+      },
+      {
+        "location": "brimhaven-dungeon"
+      },
+      {
+        "location": "catacombs-of-kourend"
+      },
+      {
+        "location": "crash-site-cavern"
+      },
+      {
+        "location": "wilderness-slayer-cave"
+      },
+      {
+        "location": "chasm-of-fire",
+        "label": "Chasm of Fire (Bottom level)"
+      },
+      {
+        "location": "charred-dungeon"
+      }
+    ]
+  },
+  "Black dragons": {
+    "wikiPage": "Slayer task/Black dragons",
+    "defaultMonster": "Black dragon",
+    "levelRequired": 1,
+    "masters": [
+      "Krystilia",
+      "Konar quo Maten",
+      "Nieve",
+      "Duradel"
+    ],
+    "itemsRequired": [
+      "Fire protection except for baby dragons (options include Anti-dragon shield, Dragonfire ward / Ancient wyvern shield / Dragonfire shield, Antifire potion(4))"
+    ],
+    "notes": {
+      "general": [
+        "The King Black Dragon does not count towards a black dragon task assigned by Krystilia."
+      ]
+    },
+    "aliases": [
+      "Black dragon"
+    ],
+    "targets": [
+      {
+        "monster": "Black dragon"
+      },
+      {
+        "monster": "Baby black dragon",
+        "aliases": [
+          "Baby black dragons"
+        ],
+        "itemsRequired": []
+      },
+      {
+        "monster": "Brutal black dragon",
+        "aliases": [
+          "Brutal black dragons"
+        ]
+      }
+    ],
+    "alternatives": [
+      "King Black Dragon"
+    ],
+    "locations": [
+      {
+        "location": "taverley-dungeon"
+      },
+      {
+        "location": "beneath-lava-maze"
+      },
+      {
+        "location": "evil-chicken-s-lair"
+      }
+    ]
+  },
+  "Bloodvelds": {
+    "wikiPage": "Slayer task/Bloodvelds",
+    "defaultMonster": "Bloodveld",
+    "levelRequired": 50,
+    "masters": [
+      "Krystilia",
+      "Vannaka",
+      "Chaeldar",
+      "Konar quo Maten",
+      "Nieve",
+      "Duradel",
+      "Mortimer"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Bloodveld"
+    ],
+    "targets": [
+      {
+        "monster": "Bloodveld"
+      },
+      {
+        "monster": "Mutated Bloodveld",
+        "aliases": [
+          "Mutated Bloodvelds"
+        ]
+      }
+    ],
+    "alternatives": [
+      "Insatiable Bloodveld",
+      "Insatiable mutated Bloodveld"
+    ],
+    "locations": [
+      {
+        "location": "slayer-tower"
+      },
+      {
+        "location": "god-wars-dungeon"
+      },
+      {
+        "location": "wilderness-god-wars-dungeon"
+      },
+      {
+        "location": "meiyerditch-laboratories"
+      },
+      {
+        "location": "stronghold-slayer-cave"
+      },
+      {
+        "location": "catacombs-of-kourend"
+      },
+      {
+        "location": "iorwerth-dungeon"
+      },
+      {
+        "location": "buccaneers-laboratory"
+      }
+    ]
+  },
+  "Blue dragons": {
+    "wikiPage": "Slayer task/Blue dragons",
+    "defaultMonster": "Blue dragon",
+    "levelRequired": 1,
+    "masters": [
+      "Vannaka",
+      "Chaeldar",
+      "Konar quo Maten",
+      "Nieve",
+      "Duradel"
+    ],
+    "itemsRequired": [
+      "Fire protection except for baby dragons (options include Anti-dragon shield, Dragonfire ward / Ancient wyvern shield / Dragonfire shield, Antifire potion(4))"
+    ],
+    "notes": {},
+    "aliases": [
+      "Blue dragon"
+    ],
+    "targets": [
+      {
+        "monster": "Blue dragon"
+      },
+      {
+        "monster": "Baby blue dragon",
+        "aliases": [
+          "Baby blue dragons"
+        ],
+        "itemsRequired": []
+      },
+      {
+        "monster": "Brutal blue dragon",
+        "aliases": [
+          "Brutal blue dragons"
+        ]
+      }
+    ],
+    "alternatives": [
+      "Vorkath"
+    ],
+    "locations": [
+      {
+        "location": "taverley-dungeon"
+      },
+      {
+        "location": "ogre-enclave"
+      },
+      {
+        "location": "heroes-guild"
+      },
+      {
+        "location": "corsair-cove-dungeon"
+      },
+      {
+        "location": "ruins-of-tapoyauik"
+      },
+      {
+        "location": "catacombs-of-kourend"
+      },
+      {
+        "location": "dragon-nest"
+      },
+      {
+        "location": "isle-of-souls-dungeon"
+      },
+      {
+        "location": "ungael"
+      }
+    ]
+  },
+  "Brine rats": {
+    "wikiPage": "Slayer task/Brine rats",
+    "defaultMonster": "Brine rat",
+    "levelRequired": 47,
+    "masters": [
+      "Vannaka",
+      "Chaeldar",
+      "Konar quo Maten",
+      "Nieve"
+    ],
+    "itemsRequired": [
+      "Spade to enter the cave"
+    ],
+    "notes": {},
+    "aliases": [
+      "Brine rat"
+    ],
+    "targets": [
+      {
+        "monster": "Brine rat"
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "brine-rat-cavern"
+      }
+    ]
+  },
+  "Catablepon": {
+    "wikiPage": "Catablepon",
+    "defaultMonster": "Catablepon",
+    "levelRequired": 1,
+    "masters": [
+      "Mazchna"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [],
+    "targets": [
+      {
+        "monster": "Catablepon",
+        "aliases": [
+          "Catablepons"
+        ]
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "stronghold-of-security"
+      }
+    ]
+  },
+  "Cave bugs": {
+    "wikiPage": "Cave bug",
+    "defaultMonster": "Cave bug",
+    "levelRequired": 7,
+    "masters": [
+      "Turael",
+      "Spria",
+      "Mazchna"
+    ],
+    "itemsRequired": [
+      "Bullseye lantern (lit) or Fire of Eternal Light"
+    ],
+    "notes": {},
+    "aliases": [
+      "Cave bug"
+    ],
+    "targets": [
+      {
+        "monster": "Cave bug"
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "lumbridge-swamp-caves"
+      },
+      {
+        "location": "dorgesh-kaan-south-dungeon"
+      }
+    ]
+  },
+  "Cave crawlers": {
+    "wikiPage": "Slayer task/Cave crawlers",
+    "defaultMonster": "Cave crawler",
+    "levelRequired": 10,
+    "masters": [
+      "Turael",
+      "Spria",
+      "Mazchna",
+      "Mortimer"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Cave crawler"
+    ],
+    "targets": [
+      {
+        "monster": "Cave crawler"
+      }
+    ],
+    "alternatives": [
+      "Chasm Crawler"
+    ],
+    "locations": [
+      {
+        "location": "fremennik-slayer-dungeon"
+      },
+      {
+        "location": "lumbridge-swamp-caves"
+      },
+      {
+        "location": "dorgesh-kaan-south-dungeon"
+      },
+      {
+        "location": "ruins-of-tapoyauik"
+      }
+    ]
+  },
+  "Cave horrors": {
+    "wikiPage": "Slayer task/Cave horrors",
+    "defaultMonster": "Cave horror",
+    "levelRequired": 58,
+    "masters": [
+      "Chaeldar",
+      "Nieve",
+      "Duradel",
+      "Mortimer"
+    ],
+    "itemsRequired": [
+      "Witchwood icon",
+      "Bullseye lantern (lit) or Fire of Eternal Light"
+    ],
+    "notes": {},
+    "aliases": [
+      "Cave horror"
+    ],
+    "targets": [
+      {
+        "monster": "Cave horror"
+      }
+    ],
+    "alternatives": [
+      "Cave abomination"
+    ],
+    "locations": [
+      {
+        "location": "mos-le-harmless-cave"
+      }
+    ]
+  },
+  "Cave kraken": {
+    "wikiPage": "Slayer task/Cave krakens",
+    "defaultMonster": "Cave kraken",
+    "levelRequired": 87,
+    "masters": [
+      "Chaeldar",
+      "Konar quo Maten",
+      "Nieve",
+      "Duradel"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [],
+    "targets": [
+      {
+        "monster": "Cave kraken",
+        "aliases": [
+          "Cave krakens"
+        ]
+      }
+    ],
+    "alternatives": [
+      "Kraken"
+    ],
+    "locations": [
+      {
+        "location": "kraken-cove"
+      }
+    ]
+  },
+  "Cave slimes": {
+    "wikiPage": "Slayer task/Cave slimes",
+    "defaultMonster": "Cave slime",
+    "levelRequired": 17,
+    "masters": [
+      "Turael",
+      "Spria",
+      "Mazchna"
+    ],
+    "itemsRequired": [
+      "Bullseye lantern (lit) or Fire of Eternal Light"
+    ],
+    "notes": {},
+    "aliases": [
+      "Cave slime"
+    ],
+    "targets": [
+      {
+        "monster": "Cave slime"
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "lumbridge-swamp-caves"
+      },
+      {
+        "location": "dorgesh-kaan-south-dungeon"
+      }
+    ]
+  },
+  "Chaos druids": {
+    "wikiPage": "Chaos druid",
+    "defaultMonster": "Chaos druid",
+    "levelRequired": 1,
+    "masters": [
+      "Krystilia"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Chaos druid"
+    ],
+    "targets": [
+      {
+        "monster": "Chaos druid"
+      },
+      {
+        "monster": "Elder Chaos druid",
+        "aliases": [
+          "Elder Chaos druids"
+        ]
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "edgeville-dungeon"
+      },
+      {
+        "location": "chaos-temple"
+      }
+    ]
+  },
+  "Cockatrices": {
+    "wikiPage": "Cockatrice",
+    "defaultMonster": "Cockatrice",
+    "levelRequired": 25,
+    "masters": [
+      "Mazchna",
+      "Vannaka",
+      "Mortimer"
+    ],
+    "itemsRequired": [
+      "Mirror shield or V's shield"
+    ],
+    "notes": {},
+    "aliases": [
+      "Cockatrice"
+    ],
+    "targets": [
+      {
+        "monster": "Cockatrice"
+      },
+      {
+        "monster": "Moonlight Cockatrice",
+        "aliases": [
+          "Moonlight Cockatrices"
+        ]
+      }
+    ],
+    "alternatives": [
+      "Cockathrice"
+    ],
+    "locations": [
+      {
+        "location": "fremennik-slayer-dungeon"
+      }
+    ]
+  },
+  "Cows": {
+    "wikiPage": "Slayer task/Cows",
+    "defaultMonster": "Cow",
+    "levelRequired": 1,
+    "masters": [
+      "Turael",
+      "Spria"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Cow"
+    ],
+    "targets": [
+      {
+        "monster": "Cow"
+      },
+      {
+        "monster": "Cow calf",
+        "aliases": [
+          "Cow calves"
+        ]
+      },
+      {
+        "monster": "Undead cow",
+        "aliases": [
+          "Undead cows"
+        ]
+      },
+      {
+        "monster": "Buffalo",
+        "aliases": [
+          "Buffalos"
+        ]
+      }
+    ],
+    "alternatives": [
+      "Brutus"
+    ],
+    "locations": [
+      {
+        "location": "south-of-falador"
+      },
+      {
+        "location": "north-of-al-kharid-gate"
+      },
+      {
+        "location": "various-locations"
+      }
+    ]
+  },
+  "Crabs": {
+    "wikiPage": "Slayer task/Crabs",
+    "defaultMonster": "Sand Crab",
+    "levelRequired": 1,
+    "masters": [
+      "Mazchna",
+      "Vannaka",
+      "Chaeldar"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Crab"
+    ],
+    "targets": [
+      {
+        "monster": "Crab"
+      },
+      {
+        "monster": "Ammonite Crab",
+        "aliases": [
+          "Ammonite Crabs"
+        ]
+      },
+      {
+        "monster": "Frost Crab",
+        "aliases": [
+          "Frost Crabs"
+        ]
+      },
+      {
+        "monster": "King Sand Crab",
+        "aliases": [
+          "King Sand Crabs"
+        ]
+      },
+      {
+        "monster": "Rock Crab",
+        "aliases": [
+          "Rock Crabs"
+        ]
+      },
+      {
+        "monster": "Giant Rock Crab",
+        "aliases": [
+          "Giant Rock Crabs"
+        ]
+      },
+      {
+        "monster": "Sand Crab",
+        "aliases": [
+          "Sand Crabs"
+        ]
+      },
+      {
+        "monster": "Swamp Crab",
+        "aliases": [
+          "Swamp Crabs"
+        ]
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "fossil-island"
+      },
+      {
+        "location": "ruins-of-tapoyauik"
+      },
+      {
+        "location": "north-of-rellekka"
+      },
+      {
+        "location": "waterbirth-island"
+      },
+      {
+        "location": "west-of-mount-quidamortem"
+      },
+      {
+        "location": "isle-of-souls"
+      },
+      {
+        "location": "crabclaw-isle"
+      },
+      {
+        "location": "various-locations"
+      }
+    ]
+  },
+  "Crawling Hands": {
+    "wikiPage": "Crawling Hand",
+    "defaultMonster": "Crawling Hand",
+    "levelRequired": 5,
+    "masters": [
+      "Turael",
+      "Spria",
+      "Mazchna",
+      "Mortimer"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Crawling Hand"
+    ],
+    "targets": [
+      {
+        "monster": "Crawling Hand"
+      }
+    ],
+    "alternatives": [
+      "Crushing hand"
+    ],
+    "locations": [
+      {
+        "location": "slayer-tower"
+      }
+    ]
+  },
+  "Crocodiles": {
+    "wikiPage": "Slayer task/Crocodiles",
+    "defaultMonster": "Crocodile",
+    "levelRequired": 1,
+    "masters": [
+      "Vannaka"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Crocodile"
+    ],
+    "targets": [
+      {
+        "monster": "Crocodile"
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "near-elid"
+      },
+      {
+        "location": "southern-shore-of-kharidian-desert"
+      }
+    ]
+  },
+  "Custodian stalkers": {
+    "wikiPage": "Slayer task/Custodian stalker",
+    "defaultMonster": "Juvenile custodian stalker",
+    "levelRequired": 54,
+    "masters": [
+      "Chaeldar",
+      "Nieve",
+      "Mortimer"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Custodian stalker"
+    ],
+    "targets": [
+      {
+        "monster": "Juvenile custodian stalker",
+        "aliases": [
+          "Juvenile custodian stalkers"
+        ]
+      },
+      {
+        "monster": "Mature custodian stalker",
+        "aliases": [
+          "Mature custodian stalkers"
+        ]
+      },
+      {
+        "monster": "Elder custodian stalker",
+        "aliases": [
+          "Elder custodian stalkers"
+        ]
+      }
+    ],
+    "alternatives": [
+      "Ancient Custodian"
+    ],
+    "locations": [
+      {
+        "location": "stalker-den"
+      }
+    ]
+  },
+  "Dagannoth": {
+    "wikiPage": "Slayer task/Dagannoth",
+    "defaultMonster": "Dagannoth",
+    "levelRequired": 1,
+    "masters": [
+      "Vannaka",
+      "Chaeldar",
+      "Konar quo Maten",
+      "Nieve",
+      "Duradel"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [],
+    "targets": [
+      {
+        "monster": "Dagannoth",
+        "aliases": [
+          "Dagannoths"
+        ]
+      },
+      {
+        "monster": "Dagannoth fledgeling",
+        "aliases": [
+          "Dagannoth fledgelings"
+        ]
+      },
+      {
+        "monster": "Dagannoth spawn",
+        "aliases": [
+          "Dagannoth spawns"
+        ]
+      }
+    ],
+    "alternatives": [
+      "Dagannoth Prime",
+      "Dagannoth Rex",
+      "Dagannoth Supreme"
+    ],
+    "locations": [
+      {
+        "location": "lighthouse"
+      },
+      {
+        "location": "waterbirth-island-dungeon"
+      },
+      {
+        "location": "catacombs-of-kourend"
+      },
+      {
+        "location": "jormungand-s-prison"
+      }
+    ]
+  },
+  "Dark beasts": {
+    "wikiPage": "Slayer task/Dark beast",
+    "defaultMonster": "Dark beast",
+    "levelRequired": 90,
+    "masters": [
+      "Konar quo Maten",
+      "Nieve",
+      "Duradel",
+      "Mortimer"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Dark beast"
+    ],
+    "targets": [
+      {
+        "monster": "Dark beast"
+      }
+    ],
+    "alternatives": [
+      "Night beast"
+    ],
+    "locations": [
+      {
+        "location": "path-to-temple-of-light-mourner-tunnels"
+      },
+      {
+        "location": "iorwerth-dungeon"
+      }
+    ]
+  },
+  "Dark warriors": {
+    "wikiPage": "Dark warrior",
+    "defaultMonster": "Dark warrior",
+    "levelRequired": 1,
+    "masters": [
+      "Krystilia"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Dark warrior"
+    ],
+    "targets": [
+      {
+        "monster": "Dark warrior"
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "dark-warriors-fortress"
+      }
+    ]
+  },
+  "Dogs": {
+    "wikiPage": "Slayer task/Dogs",
+    "defaultMonster": "Guard dog",
+    "levelRequired": 1,
+    "masters": [
+      "Turael",
+      "Spria",
+      "Mazchna"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Dog"
+    ],
+    "targets": [
+      {
+        "monster": "Guard dog",
+        "aliases": [
+          "Guard dogs"
+        ]
+      },
+      {
+        "monster": "Wild dog",
+        "aliases": [
+          "Wild dogs"
+        ]
+      },
+      {
+        "monster": "Jackal",
+        "aliases": [
+          "Jackals"
+        ]
+      },
+      {
+        "monster": "Shadow Hound",
+        "aliases": [
+          "Shadow Hounds"
+        ]
+      },
+      {
+        "monster": "Temple Guardian",
+        "aliases": [
+          "Temple Guardians"
+        ]
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "ardougne"
+      },
+      {
+        "location": "mcgrubor-s-wood"
+      },
+      {
+        "location": "black-arm-gang-hideout-in-brimhaven"
+      },
+      {
+        "location": "brimhaven-dungeon"
+      }
+    ]
+  },
+  "Drakes": {
+    "wikiPage": "Slayer task/Drake",
+    "defaultMonster": "Drake",
+    "levelRequired": 84,
+    "masters": [
+      "Konar quo Maten",
+      "Nieve",
+      "Duradel",
+      "Mortimer"
+    ],
+    "itemsRequired": [
+      "Boots of stone or Boots of Brimstone or Granite boots or Elite Kourend Diary"
+    ],
+    "notes": {
+      "items": [
+        "Boots of stone and its derivatives are not required with completion of the elite Kourend & Kebos Diary."
+      ]
+    },
+    "aliases": [
+      "Drake"
+    ],
+    "targets": [
+      {
+        "monster": "Drake"
+      }
+    ],
+    "alternatives": [
+      "Guardian Drake"
+    ],
+    "locations": [
+      {
+        "location": "karuulm-slayer-dungeon"
+      }
+    ]
+  },
+  "Dust devils": {
+    "wikiPage": "Slayer task/Dust devils",
+    "defaultMonster": "Dust devil",
+    "levelRequired": 65,
+    "masters": [
+      "Krystilia",
+      "Vannaka",
+      "Chaeldar",
+      "Konar quo Maten",
+      "Nieve",
+      "Duradel",
+      "Mortimer"
+    ],
+    "itemsRequired": [
+      "Facemask or Slayer helmet"
+    ],
+    "notes": {
+      "masters": [
+        "Task must be unlocked with Slayer reward points to be assigned by Krystilia."
+      ]
+    },
+    "aliases": [
+      "Dust devil"
+    ],
+    "targets": [
+      {
+        "monster": "Dust devil"
+      }
+    ],
+    "alternatives": [
+      "Choke devil"
+    ],
+    "locations": [
+      {
+        "location": "smoke-dungeon"
+      },
+      {
+        "location": "catacombs-of-kourend"
+      },
+      {
+        "location": "wilderness-slayer-cave"
+      }
+    ]
+  },
+  "Dwarves": {
+    "wikiPage": "Slayer task/Dwarves",
+    "defaultMonster": "Dwarf",
+    "levelRequired": 1,
+    "masters": [
+      "Turael",
+      "Spria"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Dwarf"
+    ],
+    "targets": [
+      {
+        "monster": "Dwarf"
+      },
+      {
+        "monster": "Black Guard",
+        "aliases": [
+          "Black Guards"
+        ]
+      },
+      {
+        "monster": "Chaos dwarf",
+        "aliases": [
+          "Chaos dwarves"
+        ]
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "ice-mountain"
+      },
+      {
+        "location": "mining-guild"
+      },
+      {
+        "location": "keldagrim"
+      },
+      {
+        "location": "dwarven-mine"
+      },
+      {
+        "location": "beneath-white-wolf-mountain"
+      },
+      {
+        "location": "south-of-yanille"
+      }
+    ]
+  },
+  "Earth Warriors": {
+    "wikiPage": "Slayer task/Earth warriors",
+    "defaultMonster": "Earth warrior",
+    "levelRequired": 1,
+    "masters": [
+      "Krystilia"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Earth Warrior"
+    ],
+    "targets": [
+      {
+        "monster": "Earth warrior"
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "edgeville-dungeon"
+      }
+    ]
+  },
+  "Elves": {
+    "wikiPage": "Slayer task/Elves",
+    "defaultMonster": "Elf Warrior",
+    "levelRequired": 1,
+    "masters": [
+      "Vannaka",
+      "Chaeldar",
+      "Nieve",
+      "Duradel"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Elf"
+    ],
+    "targets": [
+      {
+        "monster": "Elf Warrior",
+        "aliases": [
+          "Elf Warriors"
+        ]
+      },
+      {
+        "monster": "Elf Archer",
+        "aliases": [
+          "Elf Archers"
+        ]
+      },
+      {
+        "monster": "Mourner",
+        "aliases": [
+          "Mourners"
+        ]
+      },
+      {
+        "monster": "Guard (Prifddinas)"
+      },
+      {
+        "monster": "Iorwerth Warrior",
+        "aliases": [
+          "Iorwerth Warriors"
+        ]
+      },
+      {
+        "monster": "Iorwerth Archer",
+        "aliases": [
+          "Iorwerth Archers"
+        ]
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "lletya"
+      },
+      {
+        "location": "iorwerth-camp"
+      },
+      {
+        "location": "prifddinas"
+      },
+      {
+        "location": "iorwerth-dungeon"
+      }
+    ],
+    "variantLabels": {
+      "Mourner": "Mourner (Lvl 108 variant only)"
+    }
+  },
+  "Ents": {
+    "wikiPage": "Ent",
+    "defaultMonster": "Ent",
+    "levelRequired": 1,
+    "masters": [
+      "Krystilia"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Ent"
+    ],
+    "targets": [
+      {
+        "monster": "Ent"
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "forests-north-and-east-of-the-chaos-temple"
+      }
+    ]
+  },
+  "Fever spiders": {
+    "wikiPage": "Fever spider",
+    "defaultMonster": "Fever spider",
+    "levelRequired": 42,
+    "masters": [
+      "Vannaka",
+      "Chaeldar"
+    ],
+    "itemsRequired": [
+      "Slayer gloves"
+    ],
+    "notes": {},
+    "aliases": [
+      "Fever spider"
+    ],
+    "targets": [
+      {
+        "monster": "Fever spider"
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "braindeath-island",
+        "label": "Braindeath Island (brewery basement)"
+      }
+    ]
+  },
+  "Fire giants": {
+    "wikiPage": "Slayer task/Fire giants",
+    "defaultMonster": "Fire giant",
+    "levelRequired": 1,
+    "masters": [
+      "Krystilia",
+      "Vannaka",
+      "Chaeldar",
+      "Konar quo Maten",
+      "Nieve",
+      "Duradel"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Fire giant"
+    ],
+    "targets": [
+      {
+        "monster": "Fire giant"
+      }
+    ],
+    "alternatives": [
+      "Branda the Fire Queen"
+    ],
+    "locations": [
+      {
+        "location": "brimhaven-dungeon"
+      },
+      {
+        "location": "deep-wilderness-dungeon"
+      },
+      {
+        "location": "smoke-dungeon"
+      },
+      {
+        "location": "waterfall-dungeon"
+      },
+      {
+        "location": "stronghold-slayer-cave"
+      },
+      {
+        "location": "catacombs-of-kourend"
+      }
+    ]
+  },
+  "Flesh Crawlers": {
+    "wikiPage": "Flesh Crawler",
+    "defaultMonster": "Flesh Crawler",
+    "levelRequired": 1,
+    "masters": [
+      "Mazchna"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Flesh Crawler"
+    ],
+    "targets": [
+      {
+        "monster": "Flesh Crawler"
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "stronghold-of-security",
+        "label": "Stronghold of Security (level 2)"
+      }
+    ]
+  },
+  "Fossil Island Wyverns": {
+    "wikiPage": "Slayer task/Fossil Island wyverns",
+    "defaultMonster": "Ancient Wyvern",
+    "levelRequired": 66,
+    "masters": [
+      "Chaeldar",
+      "Konar quo Maten",
+      "Nieve",
+      "Duradel"
+    ],
+    "itemsRequired": [
+      "Elemental shield or Mind shield or Ancient wyvern shield or Dragonfire shield or Dragonfire ward"
+    ],
+    "notes": {},
+    "aliases": [
+      "Fossil Island Wyvern"
+    ],
+    "targets": [
+      {
+        "monster": "Ancient Wyvern",
+        "aliases": [
+          "Ancient Wyverns"
+        ]
+      },
+      {
+        "monster": "Spitting Wyvern",
+        "aliases": [
+          "Spitting Wyverns"
+        ]
+      },
+      {
+        "monster": "Taloned Wyvern",
+        "aliases": [
+          "Taloned Wyverns"
+        ]
+      },
+      {
+        "monster": "Long-tailed Wyvern",
+        "aliases": [
+          "Long-tailed Wyverns"
+        ]
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "wyvern-cave"
+      }
+    ]
+  },
+  "Frost dragons": {
+    "wikiPage": "Frost dragon",
+    "defaultMonster": "Frost dragon",
+    "levelRequired": 1,
+    "masters": [
+      "Nieve",
+      "Duradel"
+    ],
+    "itemsRequired": [
+      "Dragonfire protection (options include Anti-dragon shield, Dragonfire ward / Ancient wyvern shield / Dragonfire shield, Antifire potion(4))"
+    ],
+    "notes": {},
+    "aliases": [
+      "Frost dragon"
+    ],
+    "targets": [
+      {
+        "monster": "Frost dragon"
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "grimstone-dungeon"
+      }
+    ]
+  },
+  "Gargoyles": {
+    "wikiPage": "Slayer task/Gargoyles",
+    "defaultMonster": "Gargoyle",
+    "levelRequired": 75,
+    "masters": [
+      "Vannaka",
+      "Chaeldar",
+      "Konar quo Maten",
+      "Nieve",
+      "Duradel",
+      "Mortimer"
+    ],
+    "itemsRequired": [
+      "Rock hammer or Rock thrownhammer or Granite hammer"
+    ],
+    "notes": {},
+    "aliases": [
+      "Gargoyle"
+    ],
+    "targets": [
+      {
+        "monster": "Gargoyle"
+      }
+    ],
+    "alternatives": [
+      "Marble gargoyle",
+      "Grotesque Guardians"
+    ],
+    "locations": [
+      {
+        "location": "slayer-tower"
+      }
+    ]
+  },
+  "Ghosts": {
+    "wikiPage": "Slayer task/Ghosts",
+    "defaultMonster": "Ghost",
+    "levelRequired": 1,
+    "masters": [
+      "Turael",
+      "Spria",
+      "Mazchna"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Ghost"
+    ],
+    "targets": [
+      {
+        "monster": "Ghost"
+      },
+      {
+        "monster": "Tortured soul",
+        "aliases": [
+          "Tortured souls"
+        ]
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "varrock-sewers"
+      },
+      {
+        "location": "draynor-manor"
+      },
+      {
+        "location": "melzar-s-maze"
+      },
+      {
+        "location": "stronghold-of-security"
+      },
+      {
+        "location": "taverley-dungeon"
+      },
+      {
+        "location": "west-ardougne",
+        "label": "West Ardougne (graveyard)"
+      },
+      {
+        "location": "scorpius-shrine"
+      },
+      {
+        "location": "lair-of-tarn-razorlor"
+      },
+      {
+        "location": "death-altar"
+      },
+      {
+        "location": "haunted-mine"
+      },
+      {
+        "location": "near-clan-wars"
+      },
+      {
+        "location": "forgotten-cemetery"
+      },
+      {
+        "location": "catacombs-of-kourend"
+      }
+    ]
+  },
+  "Ghouls": {
+    "wikiPage": "Slayer task/Ghouls",
+    "defaultMonster": "Ghoul",
+    "levelRequired": 1,
+    "masters": [
+      "Mazchna",
+      "Vannaka"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Ghoul"
+    ],
+    "targets": [
+      {
+        "monster": "Ghoul"
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "west-of-canifis"
+      }
+    ]
+  },
+  "Goblins": {
+    "wikiPage": "Slayer task/Goblins",
+    "defaultMonster": "Goblin",
+    "levelRequired": 1,
+    "masters": [
+      "Turael",
+      "Spria"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Goblin"
+    ],
+    "targets": [
+      {
+        "monster": "Goblin"
+      },
+      {
+        "monster": "Cave goblin (monster)",
+        "aliases": [
+          "Cave goblins"
+        ]
+      }
+    ],
+    "alternatives": [
+      "Sergeant Strongstack",
+      "Sergeant Grimspike",
+      "Sergeant Steelwill"
+    ],
+    "locations": [
+      {
+        "location": "lumbridge-caves"
+      },
+      {
+        "location": "goblin-village"
+      },
+      {
+        "location": "port-sarim"
+      },
+      {
+        "location": "around-the-digsite"
+      },
+      {
+        "location": "stronghold-of-security"
+      },
+      {
+        "location": "underground-pass"
+      },
+      {
+        "location": "goblin-cave"
+      },
+      {
+        "location": "coal-trucks"
+      },
+      {
+        "location": "holes-in-myreque-hideout-in-mort-myre"
+      },
+      {
+        "location": "god-wars-dungeon-bandos-god-wars-minions"
+      },
+      {
+        "location": "cave-near-observatory"
+      },
+      {
+        "location": "various-locations"
+      }
+    ]
+  },
+  "Greater demons": {
+    "wikiPage": "Slayer task/Greater demons",
+    "defaultMonster": "Greater demon",
+    "levelRequired": 1,
+    "masters": [
+      "Krystilia",
+      "Chaeldar",
+      "Konar quo Maten",
+      "Nieve",
+      "Duradel"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Greater demon"
+    ],
+    "targets": [
+      {
+        "monster": "Greater demon"
+      },
+      {
+        "monster": "Tormented Demon",
+        "aliases": [
+          "Tormented Demons"
+        ]
+      }
+    ],
+    "alternatives": [
+      "K'ril Tsutsaroth",
+      "Tstanon Karlak",
+      "Skotizo"
+    ],
+    "locations": [
+      {
+        "location": "entrana-dungeon"
+      },
+      {
+        "location": "brimhaven-dungeon"
+      },
+      {
+        "location": "ogre-enclave"
+      },
+      {
+        "location": "demonic-ruins"
+      },
+      {
+        "location": "blighted-volcano"
+      },
+      {
+        "location": "lava-maze-dungeon"
+      },
+      {
+        "location": "catacombs-of-kourend"
+      },
+      {
+        "location": "isle-of-souls-dungeon"
+      }
+    ]
+  },
+  "Green dragons": {
+    "wikiPage": "Slayer task/Green dragons",
+    "defaultMonster": "Green dragon",
+    "levelRequired": 1,
+    "masters": [
+      "Krystilia"
+    ],
+    "itemsRequired": [
+      "Fire protection except for baby dragons (options include Anti-dragon shield, Dragonfire ward / Ancient wyvern shield / Dragonfire shield, Antifire potion(4))"
+    ],
+    "notes": {},
+    "aliases": [
+      "Green dragon"
+    ],
+    "targets": [
+      {
+        "monster": "Green dragon"
+      }
+    ],
+    "alternatives": [
+      "Baby green dragon",
+      "Brutal green dragon",
+      "Elvarg"
+    ],
+    "locations": [
+      {
+        "location": "west-of-the-dark-warriors-fortress"
+      },
+      {
+        "location": "north-of-the-graveyard-of-shadows"
+      },
+      {
+        "location": "south-of-the-lava-maze"
+      },
+      {
+        "location": "east-of-the-black-salamander-hunting-area"
+      }
+    ]
+  },
+  "Gryphons": {
+    "wikiPage": "Slayer task/Gryphons",
+    "defaultMonster": "Gryphon",
+    "levelRequired": 51,
+    "masters": [
+      "Vannaka",
+      "Chaeldar",
+      "Mortimer",
+      "Nieve",
+      "Duradel"
+    ],
+    "itemsRequired": [
+      "Tortugan shield"
+    ],
+    "notes": {
+      "masters": [
+        "Task must be unlocked with Slayer reward points to be assigned by Nieve and Duradel."
+      ]
+    },
+    "aliases": [
+      "Gryphon"
+    ],
+    "targets": [
+      {
+        "monster": "Gryphon"
+      }
+    ],
+    "alternatives": [
+      "Dire gryphon",
+      "Shellbane gryphon"
+    ],
+    "locations": [
+      {
+        "location": "the-great-conch-north-of-the-summer-shore"
+      }
+    ]
+  },
+  "Harpie bug swarms": {
+    "wikiPage": "Harpie bug swarm",
+    "defaultMonster": "Harpie Bug Swarm",
+    "levelRequired": 33,
+    "masters": [
+      "Vannaka"
+    ],
+    "itemsRequired": [
+      "Lit bug lantern"
+    ],
+    "notes": {},
+    "aliases": [
+      "Harpie bug swarm"
+    ],
+    "targets": [
+      {
+        "monster": "Harpie Bug Swarm"
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "karamja"
+      },
+      {
+        "location": "east-of-the-colossal-wyrm-remains"
+      }
+    ]
+  },
+  "Hellhounds": {
+    "wikiPage": "Slayer task/Hellhounds",
+    "defaultMonster": "Hellhound",
+    "levelRequired": 1,
+    "masters": [
+      "Krystilia",
+      "Vannaka",
+      "Chaeldar",
+      "Konar quo Maten",
+      "Nieve",
+      "Duradel"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Hellhound"
+    ],
+    "targets": [
+      {
+        "monster": "Hellhound"
+      }
+    ],
+    "alternatives": [
+      "Cerberus"
+    ],
+    "locations": [
+      {
+        "location": "taverley-dungeon"
+      },
+      {
+        "location": "east-of-the-deserted-keep"
+      },
+      {
+        "location": "karuulm-slayer-dungeon"
+      },
+      {
+        "location": "witchaven-shrine-dungeon"
+      },
+      {
+        "location": "god-wars-dungeon"
+      },
+      {
+        "location": "blighted-volcano"
+      },
+      {
+        "location": "stronghold-slayer-cave"
+      },
+      {
+        "location": "catacombs-of-kourend"
+      }
+    ]
+  },
+  "Hill Giants": {
+    "wikiPage": "Slayer task/Hill giants",
+    "defaultMonster": "Hill Giant",
+    "levelRequired": 1,
+    "masters": [
+      "Krystilia",
+      "Mazchna",
+      "Vannaka"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Hill Giant"
+    ],
+    "targets": [
+      {
+        "monster": "Hill Giant"
+      },
+      {
+        "monster": "Cyclops",
+        "aliases": [
+          "Cyclopes"
+        ]
+      }
+    ],
+    "alternatives": [
+      "Obor"
+    ],
+    "locations": [
+      {
+        "location": "deep-wilderness-dungeon"
+      },
+      {
+        "location": "edgeville-dungeon"
+      },
+      {
+        "location": "gnome-stronghold"
+      },
+      {
+        "location": "lava-maze"
+      },
+      {
+        "location": "north-of-observatory"
+      },
+      {
+        "location": "taverley-dungeon"
+      },
+      {
+        "location": "tree-gnome-village"
+      },
+      {
+        "location": "wilderness"
+      },
+      {
+        "location": "catacombs-of-kourend"
+      }
+    ]
+  },
+  "Hobgoblins": {
+    "wikiPage": "Slayer task/Hobgoblins",
+    "defaultMonster": "Hobgoblin",
+    "levelRequired": 1,
+    "masters": [
+      "Mazchna",
+      "Vannaka"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Hobgoblin"
+    ],
+    "targets": [
+      {
+        "monster": "Hobgoblin"
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "asgarnian-ice-dungeon"
+      },
+      {
+        "location": "crandor"
+      },
+      {
+        "location": "hobgoblin-peninsula-near-crafting-guild"
+      },
+      {
+        "location": "the-dibber-near-hosidius"
+      },
+      {
+        "location": "edgeville-dungeon"
+      },
+      {
+        "location": "god-wars-dungeon"
+      },
+      {
+        "location": "near-karamja-hunter-area"
+      },
+      {
+        "location": "north-of-outpost"
+      },
+      {
+        "location": "north-of-rellekka"
+      },
+      {
+        "location": "tree-gnome-village-dungeon"
+      },
+      {
+        "location": "waterbirth-island"
+      },
+      {
+        "location": "wilderness-hobgoblin-mine"
+      },
+      {
+        "location": "witchaven-dungeon"
+      }
+    ]
+  },
+  "Hydras": {
+    "wikiPage": "Slayer task/Hydras",
+    "defaultMonster": "Hydra",
+    "levelRequired": 95,
+    "masters": [
+      "Konar quo Maten",
+      "Mortimer"
+    ],
+    "itemsRequired": [
+      "Boots of stone or Boots of Brimstone or Granite boots or Elite Kourend Diary"
+    ],
+    "notes": {
+      "items": [
+        "Boots of stone and its derivatives are not required with completion of the elite Kourend & Kebos Diary."
+      ]
+    },
+    "aliases": [
+      "Hydra"
+    ],
+    "targets": [
+      {
+        "monster": "Hydra"
+      }
+    ],
+    "alternatives": [
+      "Colossal Hydra",
+      "Alchemical Hydra"
+    ],
+    "locations": [
+      {
+        "location": "karuulm-slayer-dungeon"
+      }
+    ]
+  },
+  "Ice giants": {
+    "wikiPage": "Slayer task/Ice giants",
+    "defaultMonster": "Ice giant",
+    "levelRequired": 1,
+    "masters": [
+      "Krystilia",
+      "Vannaka"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Ice giant"
+    ],
+    "targets": [
+      {
+        "monster": "Ice giant"
+      }
+    ],
+    "alternatives": [
+      "Eldric the Ice King"
+    ],
+    "locations": [
+      {
+        "location": "asgarnian-ice-caves"
+      },
+      {
+        "location": "frozen-waste-plateau"
+      },
+      {
+        "location": "white-wolf-mountain"
+      }
+    ]
+  },
+  "Ice warriors": {
+    "wikiPage": "Ice warrior",
+    "defaultMonster": "Ice warrior",
+    "levelRequired": 1,
+    "masters": [
+      "Krystilia",
+      "Mazchna",
+      "Vannaka"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Ice warrior"
+    ],
+    "targets": [
+      {
+        "monster": "Ice warrior"
+      },
+      {
+        "monster": "Icelord",
+        "aliases": [
+          "Icelords"
+        ]
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "white-wolf-mountain"
+      },
+      {
+        "location": "frozen-waste-plateau"
+      },
+      {
+        "location": "asgarnian-ice-caves"
+      }
+    ]
+  },
+  "Icefiends": {
+    "wikiPage": "Icefiend",
+    "defaultMonster": "Icefiend",
+    "levelRequired": 1,
+    "masters": [
+      "Turael",
+      "Spria"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Icefiend"
+    ],
+    "targets": [
+      {
+        "monster": "Icefiend"
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "ice-mountain"
+      },
+      {
+        "location": "god-wars-dungeon"
+      },
+      {
+        "location": "wilderness-god-wars-dungeon"
+      }
+    ]
+  },
+  "Infernal Mages": {
+    "wikiPage": "Infernal Mage",
+    "defaultMonster": "Infernal Mage",
+    "levelRequired": 45,
+    "masters": [
+      "Vannaka",
+      "Mortimer"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Infernal Mage"
+    ],
+    "targets": [
+      {
+        "monster": "Infernal Mage"
+      }
+    ],
+    "alternatives": [
+      "Malevolent Mage"
+    ],
+    "locations": [
+      {
+        "location": "slayer-tower",
+        "label": "Slayer tower"
+      }
+    ]
+  },
+  "Jellies": {
+    "wikiPage": "Slayer task/Jellies",
+    "defaultMonster": "Jelly",
+    "levelRequired": 52,
+    "masters": [
+      "Krystilia",
+      "Vannaka",
+      "Chaeldar",
+      "Konar quo Maten",
+      "Mortimer"
+    ],
+    "itemsRequired": [],
+    "notes": {
+      "masters": [
+        "Task must be unlocked with Slayer reward points to be assigned by Krystilia."
+      ]
+    },
+    "aliases": [
+      "Jelly"
+    ],
+    "targets": [
+      {
+        "monster": "Jelly"
+      },
+      {
+        "monster": "Warped Jelly",
+        "aliases": [
+          "Warped Jellies"
+        ]
+      },
+      {
+        "monster": "Chilled jelly",
+        "aliases": [
+          "Chilled jellies"
+        ]
+      }
+    ],
+    "alternatives": [
+      "Vitreous Jelly",
+      "Vitreous Warped Jelly",
+      "Vitreous Chilled Jelly"
+    ],
+    "locations": [
+      {
+        "location": "fremennik-slayer-dungeon"
+      },
+      {
+        "location": "ruins-of-tapoyauik"
+      },
+      {
+        "location": "catacombs-of-kourend"
+      },
+      {
+        "location": "wilderness-slayer-cave"
+      },
+      {
+        "location": "grimstone-dungeon"
+      }
+    ]
+  },
+  "Jungle horrors": {
+    "wikiPage": "Jungle horror",
+    "defaultMonster": "Jungle horror",
+    "levelRequired": 1,
+    "masters": [
+      "Vannaka",
+      "Chaeldar"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Jungle horror"
+    ],
+    "targets": [
+      {
+        "monster": "Jungle horror"
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "mos-le-harmless"
+      }
+    ]
+  },
+  "Kalphites": {
+    "wikiPage": "Slayer task/Kalphites",
+    "defaultMonster": "Kalphite Soldier",
+    "levelRequired": 1,
+    "masters": [
+      "Turael",
+      "Spria",
+      "Mazchna",
+      "Vannaka",
+      "Chaeldar",
+      "Konar quo Maten",
+      "Nieve",
+      "Duradel"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Kalphite"
+    ],
+    "targets": [
+      {
+        "monster": "Kalphite Worker",
+        "aliases": [
+          "Kalphite Workers"
+        ]
+      },
+      {
+        "monster": "Kalphite Soldier",
+        "aliases": [
+          "Kalphite Soldiers"
+        ]
+      },
+      {
+        "monster": "Kalphite Guardian",
+        "aliases": [
+          "Kalphite Guardians"
+        ]
+      }
+    ],
+    "alternatives": [
+      "Kalphite Queen"
+    ],
+    "locations": [
+      {
+        "location": "kalphite-lair"
+      },
+      {
+        "location": "kalphite-cave"
+      }
+    ]
+  },
+  "Killerwatts": {
+    "wikiPage": "Killerwatt",
+    "defaultMonster": "Killerwatt",
+    "levelRequired": 37,
+    "masters": [
+      "Mazchna"
+    ],
+    "itemsRequired": [
+      "Insulated boots"
+    ],
+    "notes": {},
+    "aliases": [
+      "Killerwatt"
+    ],
+    "targets": [
+      {
+        "monster": "Killerwatt"
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "killerwatt-plane"
+      }
+    ]
+  },
+  "Kurask": {
+    "wikiPage": "Slayer task/Kurask",
+    "defaultMonster": "Kurask",
+    "levelRequired": 70,
+    "masters": [
+      "Vannaka",
+      "Chaeldar",
+      "Konar quo Maten",
+      "Duradel",
+      "Nieve",
+      "Mortimer"
+    ],
+    "itemsRequired": [
+      "Leaf-bladed sword / Leaf-bladed battleaxe / Leaf-bladed spear / Leaf-bladed weapons or Magic Dart or Broad arrows or Amethyst broad bolts / Broad bolts"
+    ],
+    "notes": {},
+    "aliases": [],
+    "targets": [
+      {
+        "monster": "Kurask",
+        "aliases": [
+          "Kurasks"
+        ]
+      }
+    ],
+    "alternatives": [
+      "King kurask"
+    ],
+    "locations": [
+      {
+        "location": "fremennik-slayer-dungeon"
+      },
+      {
+        "location": "iorwerth-dungeon"
+      },
+      {
+        "location": "kurask-lair"
+      }
+    ]
+  },
+  "Lava dragons": {
+    "wikiPage": "Lava dragon",
+    "defaultMonster": "Lava dragon",
+    "levelRequired": 1,
+    "masters": [
+      "Krystilia"
+    ],
+    "itemsRequired": [
+      "Dragonfire protection (options include Anti-dragon shield, Dragonfire ward / Ancient wyvern shield / Dragonfire shield, Antifire potion(4))"
+    ],
+    "notes": {},
+    "aliases": [
+      "Lava dragon"
+    ],
+    "targets": [
+      {
+        "monster": "Lava dragon"
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "lava-dragon-isle"
+      }
+    ]
+  },
+  "Lesser Nagua": {
+    "wikiPage": "Slayer task/Lesser Nagua",
+    "defaultMonster": "Sulphur Nagua",
+    "levelRequired": 48,
+    "masters": [
+      "Chaeldar",
+      "Konar quo Maten"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [],
+    "targets": [
+      {
+        "monster": "Sulphur Nagua",
+        "aliases": [
+          "Sulphur Naguas"
+        ]
+      },
+      {
+        "monster": "Frost Nagua",
+        "aliases": [
+          "Frost Naguas"
+        ]
+      },
+      {
+        "monster": "Earthen Nagua",
+        "aliases": [
+          "Earthen Naguas"
+        ]
+      }
+    ],
+    "alternatives": [
+      "Amoxliatl"
+    ],
+    "locations": [
+      {
+        "location": "neypotzli"
+      },
+      {
+        "location": "ruins-of-tapoyauik"
+      },
+      {
+        "location": "tonali-cavern"
+      }
+    ]
+  },
+  "Lesser demons": {
+    "wikiPage": "Slayer task/Lesser demon",
+    "defaultMonster": "Lesser demon",
+    "levelRequired": 1,
+    "masters": [
+      "Krystilia",
+      "Vannaka",
+      "Chaeldar"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Lesser demon"
+    ],
+    "targets": [
+      {
+        "monster": "Lesser demon"
+      }
+    ],
+    "alternatives": [
+      "Zakl'n Gritch"
+    ],
+    "locations": [
+      {
+        "location": "wizards-tower"
+      },
+      {
+        "location": "karamja-dungeon"
+      },
+      {
+        "location": "crandor"
+      },
+      {
+        "location": "melzar-s-maze"
+      },
+      {
+        "location": "demonic-ruins"
+      },
+      {
+        "location": "lava-maze"
+      },
+      {
+        "location": "catacombs-of-kourend"
+      },
+      {
+        "location": "chasm-of-fire"
+      }
+    ]
+  },
+  "Lizardmen": {
+    "wikiPage": "Slayer task/Lizardmen",
+    "defaultMonster": "Lizardman",
+    "levelRequired": 1,
+    "masters": [
+      "Chaeldar",
+      "Konar quo Maten",
+      "Nieve",
+      "Duradel"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Lizardman"
+    ],
+    "targets": [
+      {
+        "monster": "Lizardman"
+      },
+      {
+        "monster": "Lizardman brute",
+        "aliases": [
+          "Lizardman brutes"
+        ]
+      },
+      {
+        "monster": "Lizardman shaman",
+        "aliases": [
+          "Lizardman shamans"
+        ]
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "lizardmen-settlement"
+      },
+      {
+        "location": "lizardman-canyon"
+      }
+    ]
+  },
+  "Lizards": {
+    "wikiPage": "Slayer task/Lizards",
+    "defaultMonster": "Lizard",
+    "levelRequired": 22,
+    "masters": [
+      "Turael",
+      "Spria",
+      "Mazchna"
+    ],
+    "itemsRequired": [
+      "Ice cooler (Desert Lizards)",
+      "Boots of stone or equivalent (Sulphur Lizard)"
+    ],
+    "notes": {},
+    "aliases": [
+      "Lizard"
+    ],
+    "targets": [
+      {
+        "monster": "Lizard",
+        "itemsRequired": [
+          "Ice cooler"
+        ]
+      },
+      {
+        "monster": "Desert Lizard",
+        "aliases": [
+          "Desert Lizards"
+        ],
+        "itemsRequired": [
+          "Ice cooler"
+        ]
+      },
+      {
+        "monster": "Grimy Lizard",
+        "aliases": [
+          "Grimy Lizards"
+        ],
+        "itemsRequired": []
+      },
+      {
+        "monster": "Small Lizard",
+        "aliases": [
+          "Small Lizards"
+        ],
+        "itemsRequired": [
+          "Ice cooler"
+        ]
+      },
+      {
+        "monster": "Sulphur Lizard",
+        "aliases": [
+          "Sulphur Lizards"
+        ],
+        "itemsRequired": [
+          "Boots of stone, boots of brimstone or granite boots unless you have completed the elite Kourend & Kebos Diary."
+        ]
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "kharidian-desert"
+      },
+      {
+        "location": "neypotzli",
+        "label": "Neypotzli - Streambound Cavern"
+      },
+      {
+        "location": "karuulum-dungeon",
+        "label": "Karuulum dungeon (1st floor)"
+      }
+    ]
+  },
+  "Magic axes": {
+    "wikiPage": "Magic axe",
+    "defaultMonster": "Magic axe",
+    "levelRequired": 1,
+    "masters": [
+      "Krystilia"
+    ],
+    "itemsRequired": [
+      "Lockpick"
+    ],
+    "notes": {},
+    "aliases": [
+      "Magic axe"
+    ],
+    "targets": [
+      {
+        "monster": "Magic axe"
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "magic-axe-hut"
+      }
+    ]
+  },
+  "Mammoths": {
+    "wikiPage": "Mammoth",
+    "defaultMonster": "Mammoth",
+    "levelRequired": 1,
+    "masters": [
+      "Krystilia"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Mammoth"
+    ],
+    "targets": [
+      {
+        "monster": "Mammoth"
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "west-of-the-chaos-temple"
+      }
+    ]
+  },
+  "Metal dragons": {
+    "wikiPage": "Slayer task/Metal dragons",
+    "defaultMonster": "Steel dragon",
+    "levelRequired": 1,
+    "masters": [
+      "Konar quo Maten",
+      "Nieve",
+      "Duradel"
+    ],
+    "itemsRequired": [
+      "For full dragonfire protection, use an anti-dragon shield or equivalent with an antifire potion, or use a super antifire potion on its own."
+    ],
+    "notes": {},
+    "aliases": [
+      "Metal dragon"
+    ],
+    "targets": [
+      {
+        "monster": "Bronze dragon",
+        "aliases": [
+          "Bronze dragons"
+        ]
+      },
+      {
+        "monster": "Iron dragon",
+        "aliases": [
+          "Iron dragons"
+        ]
+      },
+      {
+        "monster": "Steel dragon",
+        "aliases": [
+          "Steel dragons"
+        ]
+      },
+      {
+        "monster": "Mithril dragon",
+        "aliases": [
+          "Mithril dragons"
+        ]
+      },
+      {
+        "monster": "Adamant dragon",
+        "aliases": [
+          "Adamant dragons"
+        ]
+      },
+      {
+        "monster": "Rune dragon",
+        "aliases": [
+          "Rune dragons"
+        ]
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "brimhaven-dungeon",
+        "monster": "Bronze dragon"
+      },
+      {
+        "location": "catacombs-of-kourend",
+        "monster": "Bronze dragon"
+      },
+      {
+        "location": "brimhaven-dungeon",
+        "monster": "Iron dragon"
+      },
+      {
+        "location": "isle-of-souls-dungeon",
+        "monster": "Iron dragon"
+      },
+      {
+        "location": "catacombs-of-kourend",
+        "monster": "Iron dragon"
+      },
+      {
+        "location": "brimhaven-dungeon",
+        "monster": "Steel dragon"
+      },
+      {
+        "location": "catacombs-of-kourend",
+        "monster": "Steel dragon"
+      },
+      {
+        "location": "ancient-cavern",
+        "monster": "Mithril dragon"
+      },
+      {
+        "location": "lithkren-vault",
+        "monster": "Adamant dragon"
+      },
+      {
+        "location": "lithkren-vault",
+        "monster": "Rune dragon"
+      }
+    ]
+  },
+  "Minotaurs": {
+    "wikiPage": "Slayer task/Minotaurs",
+    "defaultMonster": "Minotaur",
+    "levelRequired": 1,
+    "masters": [
+      "Turael",
+      "Spria"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Minotaur"
+    ],
+    "targets": [
+      {
+        "monster": "Minotaur"
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "stronghold-of-security"
+      }
+    ]
+  },
+  "Mogres": {
+    "wikiPage": "Slayer task/Ogres",
+    "defaultMonster": "Mogre",
+    "levelRequired": 32,
+    "masters": [
+      "Mazchna",
+      "Vannaka"
+    ],
+    "itemsRequired": [
+      "Fishing explosive (except for swimming Mogres)"
+    ],
+    "notes": {},
+    "aliases": [
+      "Mogre"
+    ],
+    "targets": [
+      {
+        "monster": "Mogre"
+      },
+      {
+        "monster": "Mogre (sea)",
+        "itemsRequired": []
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "mudskipper-point"
+      },
+      {
+        "location": "ardent-ocean"
+      }
+    ]
+  },
+  "Molanisks": {
+    "wikiPage": "Slayer task/Molanisks",
+    "defaultMonster": "Molanisk",
+    "levelRequired": 39,
+    "masters": [
+      "Vannaka"
+    ],
+    "itemsRequired": [
+      "Slayer bell"
+    ],
+    "notes": {},
+    "aliases": [
+      "Molanisk"
+    ],
+    "targets": [
+      {
+        "monster": "Molanisk"
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "dorgesh-kaan-south-dungeon"
+      }
+    ]
+  },
+  "Monkeys": {
+    "wikiPage": "Slayer task/Monkeys",
+    "defaultMonster": "Monkey (monster)",
+    "levelRequired": 1,
+    "masters": [
+      "Turael",
+      "Spria"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Monkey"
+    ],
+    "targets": [
+      {
+        "monster": "Monkey (monster)"
+      },
+      {
+        "monster": "Monkey Guard",
+        "aliases": [
+          "Monkey Guards"
+        ]
+      },
+      {
+        "monster": "Monkey Archer",
+        "aliases": [
+          "Monkey Archers"
+        ]
+      },
+      {
+        "monster": "Maniacal monkey",
+        "aliases": [
+          "Maniacal monkeys"
+        ]
+      },
+      {
+        "monster": "Maniacal Monkey Archer",
+        "aliases": [
+          "Maniacal Monkey Archers"
+        ]
+      },
+      {
+        "monster": "Tortured gorilla",
+        "aliases": [
+          "Tortured gorillas"
+        ]
+      },
+      {
+        "monster": "Demonic gorilla",
+        "aliases": [
+          "Demonic gorillas"
+        ]
+      }
+    ],
+    "alternatives": [
+      "Zombie monkey"
+    ],
+    "locations": [
+      {
+        "location": "karamja"
+      },
+      {
+        "location": "mos-le-harmless"
+      },
+      {
+        "location": "ardougne-zoo"
+      },
+      {
+        "location": "crash-site-cavern"
+      }
+    ]
+  },
+  "Moss giants": {
+    "wikiPage": "Slayer task/Moss giants",
+    "defaultMonster": "Moss giant",
+    "levelRequired": 1,
+    "masters": [
+      "Krystilia",
+      "Vannaka"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Moss giant"
+    ],
+    "targets": [
+      {
+        "monster": "Moss giant"
+      }
+    ],
+    "alternatives": [
+      "Bryophyta"
+    ],
+    "locations": [
+      {
+        "location": "brimhaven-dungeon"
+      },
+      {
+        "location": "crandor"
+      },
+      {
+        "location": "west-of-fishing-guild"
+      },
+      {
+        "location": "moss-giant-island"
+      },
+      {
+        "location": "wilderness"
+      },
+      {
+        "location": "varrock-sewers"
+      },
+      {
+        "location": "pirates-cove"
+      },
+      {
+        "location": "glarial-s-tomb"
+      },
+      {
+        "location": "catacombs-of-kourend"
+      },
+      {
+        "location": "iorwerth-dungeon"
+      }
+    ]
+  },
+  "Nechryael": {
+    "wikiPage": "Slayer task/Nechryael",
+    "defaultMonster": "Nechryael",
+    "levelRequired": 80,
+    "masters": [
+      "Krystilia",
+      "Vannaka",
+      "Konar quo Maten",
+      "Chaeldar",
+      "Nieve",
+      "Duradel",
+      "Mortimer"
+    ],
+    "itemsRequired": [],
+    "notes": {
+      "masters": [
+        "Task must be unlocked with Slayer reward points to be assigned by Krystilia."
+      ]
+    },
+    "aliases": [],
+    "targets": [
+      {
+        "monster": "Nechryael",
+        "aliases": [
+          "Nechryaels"
+        ]
+      },
+      {
+        "monster": "Greater Nechryael",
+        "aliases": [
+          "Greater Nechryaels"
+        ]
+      }
+    ],
+    "alternatives": [
+      "Nechryarch"
+    ],
+    "locations": [
+      {
+        "location": "slayer-tower"
+      },
+      {
+        "location": "catacombs-of-kourend"
+      },
+      {
+        "location": "iorwerth-dungeon"
+      },
+      {
+        "location": "wilderness-slayer-cave"
+      }
+    ]
+  },
+  "Ogres": {
+    "wikiPage": "Slayer task/Ogres",
+    "defaultMonster": "Ogre",
+    "levelRequired": 1,
+    "masters": [
+      "Vannaka"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Ogre"
+    ],
+    "targets": [
+      {
+        "monster": "Ogre"
+      },
+      {
+        "monster": "Ogre chieftain",
+        "aliases": [
+          "Ogre chieftains"
+        ]
+      },
+      {
+        "monster": "Enclave guard",
+        "aliases": [
+          "Enclave guards"
+        ]
+      },
+      {
+        "monster": "Ogress Shaman",
+        "aliases": [
+          "Ogress Shamans"
+        ]
+      },
+      {
+        "monster": "Ogress Warrior",
+        "aliases": [
+          "Ogress Warriors"
+        ]
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "gu-tanoth"
+      },
+      {
+        "location": "west-of-yanille"
+      },
+      {
+        "location": "south-of-castle-wars"
+      },
+      {
+        "location": "south-of-gu-tanoth"
+      },
+      {
+        "location": "toban-s-island"
+      },
+      {
+        "location": "chaos-druid-tower-dungeon"
+      },
+      {
+        "location": "clock-tower-dungeon"
+      },
+      {
+        "location": "witchaven-dungeon"
+      },
+      {
+        "location": "underground-pass"
+      },
+      {
+        "location": "combat-training-camp"
+      },
+      {
+        "location": "god-wars-dungeon"
+      }
+    ]
+  },
+  "Otherworldly beings": {
+    "wikiPage": "Otherworldly being",
+    "defaultMonster": "Otherworldly being",
+    "levelRequired": 1,
+    "masters": [
+      "Vannaka"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Otherworldly being"
+    ],
+    "targets": [
+      {
+        "monster": "Otherworldly being"
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "zanaris"
+      }
+    ]
+  },
+  "Pirates": {
+    "wikiPage": "Slayer task/Pirate",
+    "defaultMonster": "Pirate",
+    "levelRequired": 1,
+    "masters": [
+      "Krystilia"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Pirate"
+    ],
+    "targets": [
+      {
+        "monster": "Pirate"
+      },
+      {
+        "monster": "Zombie pirate",
+        "aliases": [
+          "Zombie pirates"
+        ]
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "pirates-hideout"
+      },
+      {
+        "location": "chaos-temple-wilderness"
+      }
+    ]
+  },
+  "Pyrefiends": {
+    "wikiPage": "Slayer task/Pyrefiends",
+    "defaultMonster": "Pyrefiend",
+    "levelRequired": 30,
+    "masters": [
+      "Mazchna",
+      "Vannaka",
+      "Mortimer"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Pyrefiend"
+    ],
+    "targets": [
+      {
+        "monster": "Pyrefiend"
+      },
+      {
+        "monster": "Pyrelord",
+        "aliases": [
+          "Pyrelords"
+        ]
+      }
+    ],
+    "alternatives": [
+      "Flaming pyrelord",
+      "Infernal pyrelord"
+    ],
+    "locations": [
+      {
+        "location": "fremennik-slayer-dungeon"
+      },
+      {
+        "location": "smoke-dungeon"
+      },
+      {
+        "location": "god-wars-dungeon"
+      },
+      {
+        "location": "wilderness-god-wars-dungeon"
+      },
+      {
+        "location": "isle-of-souls-north-side"
+      },
+      {
+        "location": "sisterhood-sanctuary"
+      }
+    ]
+  },
+  "Rats": {
+    "wikiPage": "Slayer task/Rats",
+    "defaultMonster": "Rat",
+    "levelRequired": 1,
+    "masters": [
+      "Turael",
+      "Spria"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Rat"
+    ],
+    "targets": [
+      {
+        "monster": "Rat"
+      },
+      {
+        "monster": "Giant rat",
+        "aliases": [
+          "Giant rats"
+        ]
+      },
+      {
+        "monster": "Dungeon rat",
+        "aliases": [
+          "Dungeon rats"
+        ]
+      },
+      {
+        "monster": "Crypt rat",
+        "aliases": [
+          "Crypt rats"
+        ]
+      },
+      {
+        "monster": "Brine rat",
+        "aliases": [
+          "Brine rats"
+        ],
+        "itemsRequired": [
+          "Spade to enter the cave"
+        ]
+      }
+    ],
+    "alternatives": [
+      "Hell-Rat Behemoth",
+      "Scurrius"
+    ],
+    "locations": [
+      {
+        "location": "varrock-sewers"
+      },
+      {
+        "location": "brine-rat-cavern"
+      },
+      {
+        "location": "various-locations"
+      }
+    ]
+  },
+  "Red dragons": {
+    "wikiPage": "Slayer task/Red dragons",
+    "defaultMonster": "Red dragon",
+    "levelRequired": 1,
+    "masters": [
+      "Konar quo Maten",
+      "Nieve",
+      "Duradel"
+    ],
+    "itemsRequired": [
+      "Fire protection except for baby dragons (options include Anti-dragon shield, Dragonfire ward / Ancient wyvern shield / Dragonfire shield, Antifire potion(4))"
+    ],
+    "notes": {},
+    "aliases": [
+      "Red dragon"
+    ],
+    "targets": [
+      {
+        "monster": "Red dragon"
+      },
+      {
+        "monster": "Baby red dragon",
+        "aliases": [
+          "Baby red dragons"
+        ],
+        "itemsRequired": []
+      },
+      {
+        "monster": "Brutal red dragon",
+        "aliases": [
+          "Brutal red dragons"
+        ]
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "brimhaven-dungeon"
+      },
+      {
+        "location": "catacombs-of-kourend"
+      }
+    ]
+  },
+  "Revenants": {
+    "wikiPage": "Revenant",
+    "defaultMonster": "Revenant dragon",
+    "levelRequired": 1,
+    "masters": [
+      "Krystilia"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Revenant"
+    ],
+    "targets": [
+      {
+        "monster": "Revenant dragon",
+        "aliases": [
+          "Revenant dragons"
+        ]
+      },
+      {
+        "monster": "Revenant hellhound",
+        "aliases": [
+          "Revenant hellhounds"
+        ]
+      },
+      {
+        "monster": "Revenant ork",
+        "aliases": [
+          "Revenant orks"
+        ]
+      },
+      {
+        "monster": "Revenant pyrefiend",
+        "aliases": [
+          "Revenant pyrefiends"
+        ]
+      },
+      {
+        "monster": "Revenant dark beast",
+        "aliases": [
+          "Revenant dark beasts"
+        ]
+      },
+      {
+        "monster": "Revenant hobgoblin",
+        "aliases": [
+          "Revenant hobgoblins"
+        ]
+      },
+      {
+        "monster": "Revenant knight",
+        "aliases": [
+          "Revenant knights"
+        ]
+      },
+      {
+        "monster": "Revenant imp",
+        "aliases": [
+          "Revenant imps"
+        ]
+      },
+      {
+        "monster": "Revenant demon",
+        "aliases": [
+          "Revenant demons"
+        ]
+      },
+      {
+        "monster": "Revenant goblin",
+        "aliases": [
+          "Revenant goblins"
+        ]
+      },
+      {
+        "monster": "Revenant cyclops",
+        "aliases": [
+          "Revenant cyclopes"
+        ]
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "revenant-caves"
+      }
+    ]
+  },
+  "Rockslugs": {
+    "wikiPage": "Rockslug",
+    "defaultMonster": "Rockslug",
+    "levelRequired": 20,
+    "masters": [
+      "Mazchna",
+      "Mortimer"
+    ],
+    "itemsRequired": [
+      "Bag of salt or Brine sabre"
+    ],
+    "notes": {},
+    "aliases": [
+      "Rockslug"
+    ],
+    "targets": [
+      {
+        "monster": "Rockslug"
+      }
+    ],
+    "alternatives": [
+      "Giant rockslug"
+    ],
+    "locations": [
+      {
+        "location": "fremennik-slayer-dungeon"
+      },
+      {
+        "location": "lumbridge-swamp-caves"
+      },
+      {
+        "location": "dorgesh-kaan-south-dungeon"
+      },
+      {
+        "location": "tonali-cavern"
+      },
+      {
+        "location": "ynysdail-cavern",
+        "label": "ynysdail Cavern"
+      }
+    ]
+  },
+  "Rogues": {
+    "wikiPage": "Rogue",
+    "defaultMonster": "Rogue",
+    "levelRequired": 1,
+    "masters": [
+      "Krystilia"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Rogue"
+    ],
+    "targets": [
+      {
+        "monster": "Rogue"
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "rogues-castle"
+      },
+      {
+        "location": "south-west-of-mage-arena"
+      }
+    ]
+  },
+  "Scabarites": {
+    "wikiPage": "Slayer task/Scabarites",
+    "defaultMonster": "Scarab Mage",
+    "levelRequired": 1,
+    "masters": [
+      "Nieve"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Scabarite"
+    ],
+    "targets": [
+      {
+        "monster": "Locust rider",
+        "aliases": [
+          "Locust riders"
+        ]
+      },
+      {
+        "monster": "Scarab Mage",
+        "aliases": [
+          "Scarab Mages"
+        ]
+      },
+      {
+        "monster": "Scarab Swarm",
+        "aliases": [
+          "Scarab Swarms"
+        ]
+      },
+      {
+        "monster": "Small scarab",
+        "aliases": [
+          "Small scarabs"
+        ]
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "dungeon-under-sophanem"
+      },
+      {
+        "location": "dungeon-east-of-the-agility-pyramid"
+      }
+    ]
+  },
+  "Scorpions": {
+    "wikiPage": "Slayer task/Scorpions",
+    "defaultMonster": "Scorpion",
+    "levelRequired": 1,
+    "masters": [
+      "Krystilia",
+      "Turael",
+      "Spria",
+      "Mazchna"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Scorpion"
+    ],
+    "targets": [
+      {
+        "monster": "Scorpion"
+      },
+      {
+        "monster": "King Scorpion",
+        "aliases": [
+          "King Scorpions"
+        ]
+      },
+      {
+        "monster": "Poison Scorpion",
+        "aliases": [
+          "Poison Scorpions"
+        ]
+      },
+      {
+        "monster": "Pit Scorpion",
+        "aliases": [
+          "Pit Scorpions"
+        ]
+      },
+      {
+        "monster": "Lobstrosity",
+        "aliases": [
+          "Lobstrosities"
+        ]
+      }
+    ],
+    "alternatives": [
+      "Scorpia"
+    ],
+    "locations": [
+      {
+        "location": "al-kharid-mine"
+      },
+      {
+        "location": "dwarven-mines"
+      },
+      {
+        "location": "ardougne-zoo-scorpion-pit"
+      },
+      {
+        "location": "stronghold-of-security"
+      },
+      {
+        "location": "varrock-sewers"
+      },
+      {
+        "location": "wilderness"
+      },
+      {
+        "location": "on-karamja-volcano"
+      }
+    ]
+  },
+  "Sea snakes": {
+    "wikiPage": "Slayer task/Sea snakes",
+    "defaultMonster": "Giant Sea Snake",
+    "levelRequired": 1,
+    "masters": [
+      "Vannaka"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Sea snake"
+    ],
+    "targets": [
+      {
+        "monster": "Sea Snake Hatchling",
+        "aliases": [
+          "Sea Snake Hatchlings"
+        ]
+      },
+      {
+        "monster": "Sea Snake Young"
+      },
+      {
+        "monster": "Giant Sea Snake",
+        "aliases": [
+          "Giant Sea Snakes"
+        ]
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "miscellania-and-etceteria-dungeon",
+        "label": "Miscellania & Etceteria Dungeon"
+      }
+    ]
+  },
+  "Shades": {
+    "wikiPage": "Slayer task/Shades",
+    "defaultMonster": "Shade",
+    "levelRequired": 1,
+    "masters": [
+      "Mazchna",
+      "Vannaka"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Shade"
+    ],
+    "targets": [
+      {
+        "monster": "Shade"
+      },
+      {
+        "monster": "Loar Shade",
+        "aliases": [
+          "Loar Shades"
+        ]
+      },
+      {
+        "monster": "Phrin Shade",
+        "aliases": [
+          "Phrin Shades"
+        ]
+      },
+      {
+        "monster": "Riyl Shade",
+        "aliases": [
+          "Riyl Shades"
+        ]
+      },
+      {
+        "monster": "Asyn Shade",
+        "aliases": [
+          "Asyn Shades"
+        ]
+      },
+      {
+        "monster": "Fiyr Shade",
+        "aliases": [
+          "Fiyr Shades"
+        ]
+      },
+      {
+        "monster": "Urium Shade",
+        "aliases": [
+          "Urium Shades"
+        ]
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "mort-ton"
+      },
+      {
+        "location": "shade-catacombs"
+      },
+      {
+        "location": "temple-trekking"
+      },
+      {
+        "location": "catacombs-of-kourend"
+      }
+    ]
+  },
+  "Shadow warriors": {
+    "wikiPage": "Shadow warrior",
+    "defaultMonster": "Shadow warrior",
+    "levelRequired": 1,
+    "masters": [
+      "Vannaka",
+      "Chaeldar"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Shadow warrior"
+    ],
+    "targets": [
+      {
+        "monster": "Shadow warrior"
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "legends-guild-basement"
+      }
+    ]
+  },
+  "Skeletal Wyverns": {
+    "wikiPage": "Skeletal Wyvern",
+    "defaultMonster": "Skeletal Wyvern",
+    "levelRequired": 72,
+    "masters": [
+      "Chaeldar",
+      "Konar quo Maten",
+      "Nieve",
+      "Duradel"
+    ],
+    "itemsRequired": [
+      "Elemental shield or Mind shield or Ancient wyvern shield or Dragonfire shield or Dragonfire ward"
+    ],
+    "notes": {},
+    "aliases": [
+      "Skeletal Wyvern"
+    ],
+    "targets": [
+      {
+        "monster": "Skeletal Wyvern"
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "asgarnian-ice-dungeon"
+      }
+    ]
+  },
+  "Skeletons": {
+    "wikiPage": "Slayer task/Skeletons",
+    "defaultMonster": "Skeleton",
+    "levelRequired": 1,
+    "masters": [
+      "Krystilia",
+      "Turael",
+      "Spria",
+      "Mazchna"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Skeleton"
+    ],
+    "targets": [
+      {
+        "monster": "Skeleton"
+      },
+      {
+        "monster": "Skogre",
+        "aliases": [
+          "Skogres"
+        ]
+      },
+      {
+        "monster": "Skeleton (Ape Atoll)"
+      },
+      {
+        "monster": "Skeleton Mage",
+        "aliases": [
+          "Skeleton Mages"
+        ]
+      }
+    ],
+    "alternatives": [
+      "Vet'ion",
+      "Calvar'ion"
+    ],
+    "locations": [
+      {
+        "location": "edgeville-dungeon"
+      },
+      {
+        "location": "draynor-sewers"
+      },
+      {
+        "location": "karamja-volcano"
+      },
+      {
+        "location": "ogre-enclave"
+      },
+      {
+        "location": "stronghold-of-security"
+      },
+      {
+        "location": "taverley-dungeon"
+      },
+      {
+        "location": "temple-of-ikov"
+      },
+      {
+        "location": "varrock-sewers"
+      },
+      {
+        "location": "waterfall-dungeon"
+      },
+      {
+        "location": "wilderness-agility-course"
+      },
+      {
+        "location": "barrows"
+      },
+      {
+        "location": "melzar-s-maze"
+      },
+      {
+        "location": "blighted-volcano"
+      },
+      {
+        "location": "ape-atoll-dungeon"
+      },
+      {
+        "location": "underground-pass"
+      }
+    ]
+  },
+  "Smoke devils": {
+    "wikiPage": "Slayer task/Smoke devils",
+    "defaultMonster": "Smoke devil",
+    "levelRequired": 93,
+    "masters": [
+      "Konar quo Maten",
+      "Nieve",
+      "Duradel",
+      "Mortimer"
+    ],
+    "itemsRequired": [
+      "Facemask or Slayer helmet"
+    ],
+    "notes": {},
+    "aliases": [
+      "Smoke devil"
+    ],
+    "targets": [
+      {
+        "monster": "Smoke devil"
+      }
+    ],
+    "alternatives": [
+      "Nuclear smoke devil",
+      "Thermonuclear smoke devil"
+    ],
+    "locations": [
+      {
+        "location": "smoke-devil-dungeon"
+      }
+    ]
+  },
+  "Sourhogs": {
+    "wikiPage": "Sourhog",
+    "defaultMonster": "Sourhog",
+    "levelRequired": 1,
+    "masters": [
+      "Spria"
+    ],
+    "itemsRequired": [
+      "Reinforced goggles or Slayer helmet"
+    ],
+    "notes": {},
+    "aliases": [
+      "Sourhog"
+    ],
+    "targets": [
+      {
+        "monster": "Sourhog"
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "sourhog-cave"
+      }
+    ]
+  },
+  "Spiders": {
+    "wikiPage": "Slayer task/Spiders",
+    "defaultMonster": "Spider",
+    "levelRequired": 1,
+    "masters": [
+      "Krystilia",
+      "Turael",
+      "Spria"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Spider"
+    ],
+    "targets": [
+      {
+        "monster": "Spider"
+      },
+      {
+        "monster": "Giant spider",
+        "aliases": [
+          "Giant spiders"
+        ]
+      },
+      {
+        "monster": "Shadow spider",
+        "aliases": [
+          "Shadow spiders"
+        ]
+      },
+      {
+        "monster": "Jungle spider",
+        "aliases": [
+          "Jungle spiders"
+        ]
+      },
+      {
+        "monster": "Deadly red spider",
+        "aliases": [
+          "Deadly red spiders"
+        ]
+      },
+      {
+        "monster": "Poison spider",
+        "aliases": [
+          "Poison spiders"
+        ]
+      },
+      {
+        "monster": "Blessed spider",
+        "aliases": [
+          "Blessed spiders"
+        ]
+      },
+      {
+        "monster": "Crypt spider",
+        "aliases": [
+          "Crypt spiders"
+        ]
+      },
+      {
+        "monster": "Temple Spider",
+        "aliases": [
+          "Temple Spiders"
+        ]
+      },
+      {
+        "monster": "Araxyte",
+        "aliases": [
+          "Araxytes"
+        ]
+      }
+    ],
+    "alternatives": [
+      "Sarachnis",
+      "Spindel",
+      "Venenatis",
+      "Dreadborn Araxyte",
+      "Araxxor"
+    ],
+    "locations": [
+      {
+        "location": "melzar-s-maze"
+      },
+      {
+        "location": "sorceress-s-house"
+      },
+      {
+        "location": "lumbridge-castle-basement"
+      },
+      {
+        "location": "behind-lumbridge-castle"
+      },
+      {
+        "location": "stronghold-of-security"
+      },
+      {
+        "location": "ape-atoll-temple"
+      },
+      {
+        "location": "ogre-enclave"
+      },
+      {
+        "location": "wilderness"
+      },
+      {
+        "location": "karamja"
+      },
+      {
+        "location": "underground-pass"
+      },
+      {
+        "location": "morytania-spider-cave"
+      }
+    ]
+  },
+  "Spiritual creatures": {
+    "wikiPage": "Slayer task/Spiritual creatures",
+    "defaultMonster": "Spiritual mage",
+    "levelRequired": 1,
+    "masters": [
+      "Krystilia",
+      "Vannaka",
+      "Chaeldar",
+      "Nieve",
+      "Duradel"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Spiritual creature"
+    ],
+    "targets": [
+      {
+        "monster": "Spiritual mage",
+        "aliases": [
+          "Spiritual mages"
+        ]
+      },
+      {
+        "monster": "Spiritual ranger",
+        "aliases": [
+          "Spiritual rangers"
+        ]
+      },
+      {
+        "monster": "Spiritual warrior",
+        "aliases": [
+          "Spiritual warriors"
+        ]
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "god-wars-dungeon"
+      },
+      {
+        "location": "wilderness-god-wars-dungeon"
+      }
+    ]
+  },
+  "Suqahs": {
+    "wikiPage": "Slayer task/Suqah",
+    "defaultMonster": "Suqah",
+    "levelRequired": 1,
+    "masters": [
+      "Nieve",
+      "Duradel"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Suqah"
+    ],
+    "targets": [
+      {
+        "monster": "Suqah"
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "lunar-isle"
+      }
+    ]
+  },
+  "Terror dogs": {
+    "wikiPage": "Terror dog",
+    "defaultMonster": "Terror dog",
+    "levelRequired": 40,
+    "masters": [
+      "Vannaka"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Terror dog"
+    ],
+    "targets": [
+      {
+        "monster": "Terror dog"
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "tarn-s-lair"
+      }
+    ]
+  },
+  "Trolls": {
+    "wikiPage": "Slayer task/Trolls",
+    "defaultMonster": "Mountain troll",
+    "levelRequired": 1,
+    "masters": [
+      "Vannaka",
+      "Chaeldar",
+      "Konar quo Maten",
+      "Nieve",
+      "Duradel"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Troll"
+    ],
+    "targets": [
+      {
+        "monster": "Mountain troll",
+        "aliases": [
+          "Mountain trolls"
+        ]
+      },
+      {
+        "monster": "Ice troll",
+        "aliases": [
+          "Ice trolls"
+        ]
+      },
+      {
+        "monster": "Ice troll grunt",
+        "aliases": [
+          "Ice troll grunts"
+        ]
+      },
+      {
+        "monster": "Ice troll male",
+        "aliases": [
+          "Ice troll males"
+        ]
+      },
+      {
+        "monster": "Ice troll female",
+        "aliases": [
+          "Ice troll females"
+        ]
+      },
+      {
+        "monster": "Ice troll runt",
+        "aliases": [
+          "Ice troll runts"
+        ]
+      },
+      {
+        "monster": "River troll",
+        "aliases": [
+          "River trolls"
+        ]
+      },
+      {
+        "monster": "Troll general",
+        "aliases": [
+          "Troll generals"
+        ]
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "trollheim"
+      },
+      {
+        "location": "tunnel-outside-of-keldagrim"
+      },
+      {
+        "location": "death-plateau"
+      },
+      {
+        "location": "icy-islands-north-of-neitiznot-and-jatizso"
+      },
+      {
+        "location": "ice-path-north-of-trollheim"
+      }
+    ]
+  },
+  "Turoth": {
+    "wikiPage": "Slayer task/Turoth",
+    "defaultMonster": "Turoth",
+    "levelRequired": 55,
+    "masters": [
+      "Vannaka",
+      "Chaeldar",
+      "Konar quo Maten",
+      "Nieve",
+      "Mortimer"
+    ],
+    "itemsRequired": [
+      "Leaf-bladed sword / Leaf-bladed battleaxe / Leaf-bladed spear / Leaf-bladed weapons or Magic Dart or Broad arrows or Amethyst broad bolts / Broad bolts"
+    ],
+    "notes": {},
+    "aliases": [],
+    "targets": [
+      {
+        "monster": "Turoth",
+        "aliases": [
+          "Turoths"
+        ]
+      }
+    ],
+    "alternatives": [
+      "Spiked Turoth"
+    ],
+    "locations": [
+      {
+        "location": "fremennik-slayer-dungeon"
+      }
+    ]
+  },
+  "TzHaar": {
+    "wikiPage": "Slayer task/TzHaar",
+    "defaultMonster": "TzHaar-Ket",
+    "levelRequired": 1,
+    "masters": [
+      "Chaeldar",
+      "Nieve",
+      "Duradel"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [],
+    "targets": [
+      {
+        "monster": "TzHaar-Xil",
+        "aliases": [
+          "TzHaar-Xils"
+        ]
+      },
+      {
+        "monster": "TzHaar-Ket",
+        "aliases": [
+          "TzHaar-Kets"
+        ]
+      },
+      {
+        "monster": "TzHaar-Mej",
+        "aliases": [
+          "TzHaar-Mejs"
+        ]
+      },
+      {
+        "monster": "TzHaar-Hur",
+        "aliases": [
+          "TzHaar-Hurs"
+        ]
+      }
+    ],
+    "alternatives": [
+      "TzTok-Jad",
+      "TzKal-Zuk"
+    ],
+    "locations": [
+      {
+        "location": "mor-ul-rek"
+      }
+    ]
+  },
+  "Vampyres": {
+    "wikiPage": "Slayer task/Vampyres",
+    "defaultMonster": "Feral Vampyre",
+    "levelRequired": 1,
+    "masters": [
+      "Mazchna",
+      "Vannaka",
+      "Chaeldar",
+      "Konar quo Maten",
+      "Nieve",
+      "Duradel"
+    ],
+    "itemsRequired": [
+      "Efaritay's aid",
+      "Silver weaponry (Tier 2 Vampyres)",
+      "Ivandis flail or better (Tier 3 Vampyres) or Blisterwood flail or Hallowed flail or Sunspear or Blisterwood stake"
+    ],
+    "notes": {
+      "masters": [
+        "Task must be unlocked with Slayer reward points to be assigned by Chaeldar, Konar, Nieve and Duradel."
+      ]
+    },
+    "aliases": [
+      "Vampyre"
+    ],
+    "targets": [
+      {
+        "monster": "Feral Vampyre",
+        "aliases": [
+          "Feral Vampyres"
+        ]
+      },
+      {
+        "monster": "Vampyre Juvenile",
+        "aliases": [
+          "Vampyre Juveniles"
+        ]
+      },
+      {
+        "monster": "Vampyre Juvinate",
+        "aliases": [
+          "Vampyre Juvinates"
+        ]
+      },
+      {
+        "monster": "Vyrewatch"
+      },
+      {
+        "monster": "Vyrewatch Sentinel",
+        "aliases": [
+          "Vyrewatch Sentinels"
+        ]
+      },
+      {
+        "monster": "Venator",
+        "aliases": [
+          "Venators"
+        ],
+        "itemsRequired": [
+          "Ivandis flail or better or Blisterwood flail or Hallowed flail or Sunspear or Blisterwood stake"
+        ]
+      }
+    ],
+    "alternatives": [
+      "Blood-starved venator"
+    ],
+    "locations": [
+      {
+        "location": "god-wars-dungeon"
+      },
+      {
+        "location": "wilderness-god-wars-dungeon"
+      },
+      {
+        "location": "haunted-woods"
+      },
+      {
+        "location": "near-abandoned-mine"
+      },
+      {
+        "location": "meyerditch"
+      },
+      {
+        "location": "darkmeyer"
+      },
+      {
+        "location": "vampyrium"
+      }
+    ]
+  },
+  "Venators": {
+    "wikiPage": "Slayer task/Venators",
+    "defaultMonster": "Venator",
+    "levelRequired": 74,
+    "masters": [
+      "Mortimer"
+    ],
+    "itemsRequired": [
+      "Ivandis flail or better or Blisterwood flail or Hallowed flail or Sunspear or Blisterwood stake"
+    ],
+    "notes": {},
+    "aliases": [
+      "Venator"
+    ],
+    "targets": [
+      {
+        "monster": "Venator"
+      }
+    ],
+    "alternatives": [
+      "Blood-starved venator"
+    ],
+    "locations": [
+      {
+        "location": "vampyrium"
+      }
+    ]
+  },
+  "Wall Beasts": {
+    "wikiPage": "Slayer task/Wall beast",
+    "defaultMonster": "Wall beast",
+    "levelRequired": 35,
+    "masters": [
+      "Mazchna"
+    ],
+    "itemsRequired": [
+      "Spiny helmet or Slayer helmet"
+    ],
+    "notes": {},
+    "aliases": [
+      "Wall Beast"
+    ],
+    "targets": [
+      {
+        "monster": "Wall beast"
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "lumbridge-swamp-caves"
+      }
+    ]
+  },
+  "Warped creatures": {
+    "wikiPage": "Slayer task/Warped creature",
+    "defaultMonster": "Warped Terrorbird",
+    "levelRequired": 56,
+    "masters": [
+      "Mortimer",
+      "Chaeldar",
+      "Konar quo Maten",
+      "Nieve",
+      "Duradel"
+    ],
+    "itemsRequired": [
+      "Crystal chime",
+      "Earmuffs (Terrorbirds) or Slayer helmet"
+    ],
+    "notes": {
+      "masters": [
+        "Task must be unlocked with Slayer reward points to be assigned by Chaeldar, Konar, Nieve and Duradel."
+      ]
+    },
+    "aliases": [
+      "Warped creature"
+    ],
+    "targets": [
+      {
+        "monster": "Warped Terrorbird",
+        "aliases": [
+          "Warped Terrorbirds"
+        ]
+      },
+      {
+        "monster": "Warped Tortoise",
+        "aliases": [
+          "Warped Tortoises"
+        ],
+        "itemsRequired": [
+          "Crystal chime"
+        ]
+      }
+    ],
+    "alternatives": [
+      "Mutated Terrorbird",
+      "Mutated Tortoise"
+    ],
+    "locations": [
+      {
+        "location": "poison-waste-dungeon"
+      }
+    ]
+  },
+  "Waterfiends": {
+    "wikiPage": "Slayer task/Waterfiends",
+    "defaultMonster": "Waterfiend",
+    "levelRequired": 1,
+    "masters": [
+      "Konar quo Maten",
+      "Duradel"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Waterfiend"
+    ],
+    "targets": [
+      {
+        "monster": "Waterfiend"
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "ancient-cavern"
+      },
+      {
+        "location": "kraken-cove"
+      },
+      {
+        "location": "iorwerth-dungeon"
+      }
+    ]
+  },
+  "Werewolves": {
+    "wikiPage": "Werewolf",
+    "defaultMonster": "Werewolf",
+    "levelRequired": 1,
+    "masters": [
+      "Vannaka"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Werewolf"
+    ],
+    "targets": [
+      {
+        "monster": "Werewolf"
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "canifis"
+      },
+      {
+        "location": "god-wars-dungeon"
+      },
+      {
+        "location": "wilderness-god-wars-dungeon"
+      }
+    ]
+  },
+  "Wolves": {
+    "wikiPage": "Slayer task/Wolves",
+    "defaultMonster": "Wolf",
+    "levelRequired": 1,
+    "masters": [
+      "Turael",
+      "Spria",
+      "Mazchna"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Wolf"
+    ],
+    "targets": [
+      {
+        "monster": "Wolf"
+      },
+      {
+        "monster": "Big Wolf",
+        "aliases": [
+          "Big Wolves"
+        ]
+      },
+      {
+        "monster": "Dire Wolf",
+        "aliases": [
+          "Dire Wolves"
+        ]
+      },
+      {
+        "monster": "Jungle Wolf",
+        "aliases": [
+          "Jungle Wolves"
+        ]
+      },
+      {
+        "monster": "Desert Wolf",
+        "aliases": [
+          "Desert Wolves"
+        ]
+      },
+      {
+        "monster": "Ice wolf",
+        "aliases": [
+          "Ice wolves"
+        ]
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "stronghold-of-security"
+      },
+      {
+        "location": "white-wolf-mountain"
+      },
+      {
+        "location": "feldip-hills"
+      }
+    ]
+  },
+  "Wyrms": {
+    "wikiPage": "Slayer task/Wyrms",
+    "defaultMonster": "Wyrm",
+    "levelRequired": 62,
+    "masters": [
+      "Chaeldar",
+      "Konar quo Maten",
+      "Nieve",
+      "Duradel",
+      "Mortimer"
+    ],
+    "itemsRequired": [],
+    "notes": {},
+    "aliases": [
+      "Wyrm"
+    ],
+    "targets": [
+      {
+        "monster": "Wyrm"
+      },
+      {
+        "monster": "Lava Strykewyrm",
+        "aliases": [
+          "Lava Strykewyrms"
+        ]
+      },
+      {
+        "monster": "Wyrmling",
+        "aliases": [
+          "Wyrmlings"
+        ]
+      }
+    ],
+    "alternatives": [
+      "Shadow Wyrm",
+      "Magma strykewyrm"
+    ],
+    "locations": [
+      {
+        "location": "karuulm-slayer-dungeon"
+      },
+      {
+        "location": "neypotzli"
+      },
+      {
+        "location": "charred-island-dungeon"
+      },
+      {
+        "location": "wyrmscraig-cavern"
+      }
+    ]
+  },
+  "Zombies": {
+    "wikiPage": "Slayer task/Zombies",
+    "defaultMonster": "Zombie",
+    "levelRequired": 1,
+    "masters": [
+      "Krystilia",
+      "Turael",
+      "Spria",
+      "Mazchna"
+    ],
+    "itemsRequired": [],
+    "notes": {
+      "general": [
+        "Any other zombie-class except Zogres and Zombie monkeys"
+      ]
+    },
+    "aliases": [
+      "Zombie"
+    ],
+    "targets": [
+      {
+        "monster": "Zombie"
+      },
+      {
+        "monster": "Zombie pirate",
+        "aliases": [
+          "Zombie pirates"
+        ]
+      },
+      {
+        "monster": "Undead cow",
+        "aliases": [
+          "Undead cows"
+        ]
+      },
+      {
+        "monster": "Undead chicken",
+        "aliases": [
+          "Undead chickens"
+        ]
+      }
+    ],
+    "alternatives": [
+      "Vorkath"
+    ],
+    "locations": [
+      {
+        "location": "tree-gnome-village-dungeon"
+      },
+      {
+        "location": "entrana-dungeon"
+      },
+      {
+        "location": "edgeville-dungeon"
+      },
+      {
+        "location": "graveyard-of-shadows"
+      },
+      {
+        "location": "stronghold-of-security"
+      },
+      {
+        "location": "varrock-sewers"
+      },
+      {
+        "location": "wizards-guild-basement"
+      },
+      {
+        "location": "draynor-sewers"
+      },
+      {
+        "location": "lair-of-tarn-razorlor"
+      }
+    ]
+  },
+  "Zygomites": {
+    "wikiPage": "Slayer task/Zygomites",
+    "defaultMonster": "Zygomite",
+    "levelRequired": 57,
+    "masters": [
+      "Chaeldar",
+      "Konar quo Maten",
+      "Nieve",
+      "Duradel"
+    ],
+    "itemsRequired": [
+      "Fungicide spray",
+      "Fungicide"
+    ],
+    "notes": {},
+    "aliases": [
+      "Zygomite"
+    ],
+    "targets": [
+      {
+        "monster": "Zygomite"
+      },
+      {
+        "monster": "Ancient Zygomite",
+        "aliases": [
+          "Ancient Zygomites"
+        ]
+      }
+    ],
+    "alternatives": [],
+    "locations": [
+      {
+        "location": "fossil-island"
+      },
+      {
+        "location": "zanaris"
+      },
+      {
+        "location": "stalker-den"
+      }
+    ]
+  }
+}
