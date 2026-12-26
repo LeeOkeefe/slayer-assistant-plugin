@@ -1,0 +1,1611 @@
+{
+  "abyssal-area": {
+    "name": "Abyssal Area",
+    "entrances": [],
+    "wikiPage": "Abyssal Area"
+  },
+  "al-kharid-mine": {
+    "name": "Al Kharid Mine",
+    "entrances": [],
+    "wikiPage": "Al Kharid Mine"
+  },
+  "along-the-river-lum-north-of-lumbridge": {
+    "name": "Along the River Lum north of Lumbridge",
+    "entrances": []
+  },
+  "ancient-cavern": {
+    "name": "Ancient Cavern",
+    "entrances": [
+      {
+        "id": "ANCIENT_CAVERN",
+        "x": 2511,
+        "y": 3508,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Ancient Cavern"
+  },
+  "ape-atoll-dungeon": {
+    "name": "Ape Atoll Dungeon",
+    "entrances": [
+      {
+        "id": "APE_ATOLL",
+        "x": 2762,
+        "y": 2703,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Ape Atoll Dungeon"
+  },
+  "ape-atoll-temple": {
+    "name": "Ape Atoll temple",
+    "entrances": [],
+    "wikiPage": "Ape Atoll"
+  },
+  "ardent-ocean": {
+    "name": "Ardent Ocean",
+    "entrances": [],
+    "wikiPage": "Ardent Ocean"
+  },
+  "ardougne": {
+    "name": "Ardougne",
+    "entrances": [],
+    "wikiPage": "Ardougne"
+  },
+  "ardougne-zoo": {
+    "name": "Ardougne Zoo",
+    "entrances": [],
+    "wikiPage": "Ardougne Zoo"
+  },
+  "ardougne-zoo-scorpion-pit": {
+    "name": "Ardougne Zoo Scorpion Pit",
+    "entrances": [],
+    "wikiPage": "Ardougne Zoo"
+  },
+  "around-the-digsite": {
+    "name": "Around the Digsite",
+    "entrances": [],
+    "wikiPage": "Digsite"
+  },
+  "asgarnian-ice-caves": {
+    "name": "Asgarnian Ice Caves",
+    "entrances": [],
+    "wikiPage": "Asgarnian Ice Caves"
+  },
+  "asgarnian-ice-dungeon": {
+    "name": "Asgarnian Ice Dungeon",
+    "entrances": [
+      {
+        "id": "ASGARNIAN_ICE",
+        "x": 3007,
+        "y": 3150,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Asgarnian Ice Dungeon"
+  },
+  "bandit-camp": {
+    "name": "Bandit Camp",
+    "entrances": [],
+    "wikiPage": "Bandit Camp"
+  },
+  "barrows": {
+    "name": "Barrows",
+    "entrances": [],
+    "wikiPage": "Barrows"
+  },
+  "behind-lumbridge-castle": {
+    "name": "Behind Lumbridge Castle",
+    "entrances": []
+  },
+  "beneath-lava-maze": {
+    "name": "Beneath Lava Maze",
+    "entrances": [],
+    "wikiPage": "Lava Maze"
+  },
+  "beneath-white-wolf-mountain": {
+    "name": "Beneath White Wolf Mountain",
+    "entrances": [],
+    "wikiPage": "White Wolf Mountain"
+  },
+  "black-arm-gang-hideout-in-brimhaven": {
+    "name": "Black Arm Gang hideout in Brimhaven",
+    "entrances": []
+  },
+  "blighted-volcano": {
+    "name": "Blighted Volcano",
+    "entrances": [],
+    "wikiPage": "Blighted Volcano"
+  },
+  "braindeath-island": {
+    "name": "Braindeath Island",
+    "entrances": [],
+    "wikiPage": "Braindeath Island"
+  },
+  "brimhaven-dungeon": {
+    "name": "Brimhaven Dungeon",
+    "entrances": [
+      {
+        "id": "BRIMHAVEN_N",
+        "x": 2743,
+        "y": 3154,
+        "plane": 0
+      },
+      {
+        "id": "BRIMHAVEN_S",
+        "x": 2759,
+        "y": 3062,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Brimhaven Dungeon"
+  },
+  "brine-rat-cavern": {
+    "name": "Brine Rat Cavern",
+    "entrances": [],
+    "wikiPage": "Brine Rat Cavern"
+  },
+  "buccaneers-laboratory": {
+    "name": "Buccaneers' Laboratory",
+    "entrances": [],
+    "wikiPage": "Buccaneers' Laboratory"
+  },
+  "canifis": {
+    "name": "Canifis",
+    "entrances": [],
+    "wikiPage": "Canifis"
+  },
+  "catacombs-of-kourend": {
+    "name": "Catacombs of Kourend",
+    "entrances": [
+      {
+        "id": "CATACOMBS_OF_KOUREND",
+        "x": 1636,
+        "y": 3673,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Catacombs of Kourend"
+  },
+  "cave-near-observatory": {
+    "name": "Cave near Observatory",
+    "entrances": [],
+    "wikiPage": "Observatory"
+  },
+  "chaos-druid-tower-dungeon": {
+    "name": "Chaos Druid Tower dungeon",
+    "entrances": [
+      {
+        "id": "CHAOS_DRUID_TOWER",
+        "x": 2561,
+        "y": 3356,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Chaos Druid Tower"
+  },
+  "chaos-temple": {
+    "name": "Chaos Temple",
+    "entrances": [],
+    "wikiPage": "Chaos Temple"
+  },
+  "chaos-temple-wilderness": {
+    "name": "Chaos Temple (Wilderness)",
+    "entrances": [],
+    "wikiPage": "Chaos Temple (Wilderness)"
+  },
+  "charred-dungeon": {
+    "name": "Charred Dungeon",
+    "entrances": [],
+    "wikiPage": "Charred Dungeon"
+  },
+  "charred-island-dungeon": {
+    "name": "Charred Island Dungeon",
+    "entrances": [],
+    "wikiPage": "Charred Island Dungeon"
+  },
+  "chasm-of-fire": {
+    "name": "Chasm of Fire",
+    "entrances": [
+      {
+        "id": "CHASM_OF_FIRE",
+        "x": 1432,
+        "y": 3670,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Chasm of Fire"
+  },
+  "clock-tower-dungeon": {
+    "name": "Clock Tower Dungeon",
+    "entrances": [
+      {
+        "id": "CLOCK_TOWER",
+        "x": 2568,
+        "y": 3229,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Clock Tower Dungeon"
+  },
+  "coal-trucks": {
+    "name": "Coal Trucks",
+    "entrances": [],
+    "wikiPage": "Coal Trucks"
+  },
+  "combat-training-camp": {
+    "name": "Combat Training Camp",
+    "entrances": [],
+    "wikiPage": "Combat Training Camp"
+  },
+  "corsair-cove-dungeon": {
+    "name": "Corsair Cove Dungeon",
+    "entrances": [
+      {
+        "id": "CORSAIR_COVE_E",
+        "x": 2522,
+        "y": 2861,
+        "plane": 0
+      },
+      {
+        "id": "CORSAIR_COVE_N",
+        "x": 2482,
+        "y": 2891,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Corsair Cove Dungeon"
+  },
+  "crabclaw-isle": {
+    "name": "Crabclaw Isle",
+    "entrances": [],
+    "wikiPage": "Crabclaw Isle"
+  },
+  "crandor": {
+    "name": "Crandor",
+    "entrances": [],
+    "wikiPage": "Crandor"
+  },
+  "crash-site-cavern": {
+    "name": "Crash Site Cavern",
+    "entrances": [],
+    "wikiPage": "Crash Site Cavern"
+  },
+  "dark-warriors-fortress": {
+    "name": "Dark Warriors' Fortress",
+    "entrances": [],
+    "wikiPage": "Dark Warriors' Fortress"
+  },
+  "darkmeyer": {
+    "name": "Darkmeyer",
+    "entrances": [],
+    "wikiPage": "Darkmeyer"
+  },
+  "death-altar": {
+    "name": "Death Altar",
+    "entrances": [],
+    "wikiPage": "Death Altar"
+  },
+  "death-plateau": {
+    "name": "Death Plateau",
+    "entrances": [],
+    "wikiPage": "Death Plateau (location)"
+  },
+  "deep-wilderness-dungeon": {
+    "name": "Deep Wilderness Dungeon",
+    "entrances": [
+      {
+        "id": "DEEP_WILDERNESS",
+        "x": 3044,
+        "y": 3924,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Deep Wilderness Dungeon"
+  },
+  "deepfin-mine": {
+    "name": "Deepfin Mine",
+    "entrances": [],
+    "wikiPage": "Deepfin Mine"
+  },
+  "demonic-ruins": {
+    "name": "Demonic Ruins",
+    "entrances": [],
+    "wikiPage": "Demonic Ruins"
+  },
+  "dorgesh-kaan-south-dungeon": {
+    "name": "Dorgesh-Kaan South Dungeon",
+    "entrances": [],
+    "wikiPage": "Dorgesh-Kaan South Dungeon"
+  },
+  "dragon-nest": {
+    "name": "Dragon Nest",
+    "entrances": [
+      {
+        "id": "TLATI_RAINFOREST_DRAGON_NEST",
+        "x": 1289,
+        "y": 3134,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Dragon Nest"
+  },
+  "draynor-manor": {
+    "name": "Draynor Manor",
+    "entrances": [],
+    "wikiPage": "Draynor Manor"
+  },
+  "draynor-sewers": {
+    "name": "Draynor Sewers",
+    "entrances": [
+      {
+        "id": "DRAYNOR_SEWERS_NW",
+        "x": 3083,
+        "y": 3272,
+        "plane": 0
+      },
+      {
+        "id": "DRAYNOR_SEWERS_SE",
+        "x": 3117,
+        "y": 3244,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Draynor Sewers"
+  },
+  "dungeon-east-of-the-agility-pyramid": {
+    "name": "Dungeon east of the Agility Pyramid",
+    "entrances": [],
+    "wikiPage": "Agility Pyramid"
+  },
+  "dungeon-under-sophanem": {
+    "name": "Dungeon under Sophanem",
+    "entrances": [],
+    "wikiPage": "Sophanem"
+  },
+  "dwarven-mine": {
+    "name": "Dwarven Mine",
+    "entrances": [
+      {
+        "id": "DWARVEN_MINE",
+        "x": 3017,
+        "y": 3450,
+        "plane": 0
+      },
+      {
+        "id": "DWARVEN_MINE_STAIRS",
+        "x": 3058,
+        "y": 3377,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Dwarven Mine"
+  },
+  "dwarven-mines": {
+    "name": "Dwarven mines",
+    "entrances": [],
+    "wikiPage": "Dwarven mines"
+  },
+  "east-ardougne": {
+    "name": "East Ardougne",
+    "entrances": [],
+    "wikiPage": "East Ardougne"
+  },
+  "east-of-the-black-salamander-hunting-area": {
+    "name": "East of the black salamander hunting area",
+    "entrances": [],
+    "wikiPage": "Black salamander (Hunter)"
+  },
+  "east-of-the-colossal-wyrm-remains": {
+    "name": "East of the Colossal Wyrm Remains",
+    "entrances": [],
+    "wikiPage": "Colossal Wyrm Remains"
+  },
+  "east-of-the-deserted-keep": {
+    "name": "East of the Deserted Keep",
+    "entrances": [],
+    "wikiPage": "Deserted Keep"
+  },
+  "edgeville-dungeon": {
+    "name": "Edgeville Dungeon",
+    "entrances": [
+      {
+        "id": "EDGEVILLE",
+        "x": 3096,
+        "y": 3469,
+        "plane": 0
+      },
+      {
+        "id": "EDGEVILLE_SHED",
+        "x": 3115,
+        "y": 3452,
+        "plane": 0
+      },
+      {
+        "id": "EDGEVILLE_WILDERNESS",
+        "x": 3087,
+        "y": 3571,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Edgeville Dungeon"
+  },
+  "entrana-dungeon": {
+    "name": "Entrana Dungeon",
+    "entrances": [
+      {
+        "id": "ENTRANA",
+        "x": 2819,
+        "y": 3374,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Entrana Dungeon"
+  },
+  "evil-chicken-s-lair": {
+    "name": "Evil Chicken's Lair",
+    "entrances": [],
+    "wikiPage": "Evil Chicken's Lair"
+  },
+  "falador-farm": {
+    "name": "Falador farm",
+    "entrances": []
+  },
+  "falador-park": {
+    "name": "Falador park",
+    "entrances": []
+  },
+  "feldip-hills": {
+    "name": "Feldip Hills",
+    "entrances": [],
+    "wikiPage": "Feldip Hills"
+  },
+  "forests-north-and-east-of-the-chaos-temple": {
+    "name": "Forests north and east of the Chaos Temple",
+    "entrances": [],
+    "wikiPage": "Chaos Temple"
+  },
+  "forgotten-cemetery": {
+    "name": "Forgotten Cemetery",
+    "entrances": [],
+    "wikiPage": "Forgotten Cemetery"
+  },
+  "fossil-island": {
+    "name": "Fossil Island",
+    "entrances": [],
+    "wikiPage": "Fossil Island"
+  },
+  "fremennik-slayer-dungeon": {
+    "name": "Fremennik Slayer Dungeon",
+    "entrances": [
+      {
+        "id": "FREMENNIK_SLAYER",
+        "x": 2796,
+        "y": 3615,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Fremennik Slayer Dungeon"
+  },
+  "frozen-waste-plateau": {
+    "name": "Frozen Waste Plateau",
+    "entrances": [],
+    "wikiPage": "Frozen Waste Plateau"
+  },
+  "glarial-s-tomb": {
+    "name": "Glarial's Tomb",
+    "entrances": [],
+    "wikiPage": "Glarial's Tomb"
+  },
+  "gnome-stronghold": {
+    "name": "Gnome Stronghold",
+    "entrances": [],
+    "wikiPage": "Gnome Stronghold"
+  },
+  "goblin-cave": {
+    "name": "Goblin Cave",
+    "entrances": [
+      {
+        "id": "GOBLIN_CAVE",
+        "x": 2622,
+        "y": 3393,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Goblin Cave"
+  },
+  "goblin-village": {
+    "name": "Goblin Village",
+    "entrances": [],
+    "wikiPage": "Goblin Village"
+  },
+  "god-wars-dungeon": {
+    "name": "God Wars Dungeon",
+    "entrances": [
+      {
+        "id": "GOD_WARS",
+        "x": 2917,
+        "y": 3747,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "God Wars Dungeon"
+  },
+  "god-wars-dungeon-bandos-god-wars-minions": {
+    "name": "God Wars Dungeon (Bandos God Wars minions)",
+    "entrances": []
+  },
+  "graveyard-of-shadows": {
+    "name": "Graveyard of Shadows",
+    "entrances": [],
+    "wikiPage": "Graveyard of Shadows"
+  },
+  "grimstone-dungeon": {
+    "name": "Grimstone Dungeon",
+    "entrances": [],
+    "wikiPage": "Grimstone Dungeon"
+  },
+  "gu-tanoth": {
+    "name": "Gu'Tanoth",
+    "entrances": [],
+    "wikiPage": "Gu'Tanoth"
+  },
+  "haunted-mine": {
+    "name": "Haunted Mine",
+    "entrances": [],
+    "wikiPage": "Haunted Mine"
+  },
+  "haunted-woods": {
+    "name": "Haunted Woods",
+    "entrances": [],
+    "wikiPage": "Haunted Woods"
+  },
+  "heroes-guild": {
+    "name": "Heroes' Guild",
+    "entrances": [],
+    "wikiPage": "Heroes' Guild"
+  },
+  "hobgoblin-peninsula-near-crafting-guild": {
+    "name": "Hobgoblin Peninsula near Crafting Guild",
+    "entrances": []
+  },
+  "holes-in-myreque-hideout-in-mort-myre": {
+    "name": "Holes in Myreque Hideout in Mort Myre",
+    "entrances": []
+  },
+  "ice-mountain": {
+    "name": "Ice Mountain",
+    "entrances": [],
+    "wikiPage": "Ice Mountain"
+  },
+  "ice-path-north-of-trollheim": {
+    "name": "Ice Path north of Trollheim",
+    "entrances": []
+  },
+  "icy-islands-north-of-neitiznot-and-jatizso": {
+    "name": "Icy islands north of Neitiznot and Jatizso",
+    "entrances": []
+  },
+  "iorwerth-camp": {
+    "name": "Iorwerth Camp",
+    "entrances": [],
+    "wikiPage": "Iorwerth Camp"
+  },
+  "iorwerth-dungeon": {
+    "name": "Iorwerth Dungeon",
+    "entrances": [
+      {
+        "id": "IORWERTH",
+        "x": 3224,
+        "y": 6044,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Iorwerth Dungeon"
+  },
+  "isle-of-souls": {
+    "name": "Isle of Souls",
+    "entrances": [],
+    "wikiPage": "Isle of Souls"
+  },
+  "isle-of-souls-dungeon": {
+    "name": "Isle of Souls Dungeon",
+    "entrances": [
+      {
+        "id": "ISLE_OF_SOULS_DUNGEON",
+        "x": 2308,
+        "y": 2919,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Isle of Souls Dungeon"
+  },
+  "isle-of-souls-north-side": {
+    "name": "Isle of Souls north side",
+    "entrances": [],
+    "wikiPage": "Isle of Souls"
+  },
+  "jormungand-s-prison": {
+    "name": "Jormungand's Prison",
+    "entrances": [
+      {
+        "id": "JORMUNGANDS_PRISON",
+        "x": 2464,
+        "y": 4012,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Jormungand's Prison"
+  },
+  "kalphite-cave": {
+    "name": "Kalphite Cave",
+    "entrances": [
+      {
+        "id": "KALPHITE_CAVE",
+        "x": 3319,
+        "y": 3122,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Kalphite Cave"
+  },
+  "kalphite-lair": {
+    "name": "Kalphite Lair",
+    "entrances": [
+      {
+        "id": "KALPHITE_LAIR",
+        "x": 3226,
+        "y": 3108,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Kalphite Lair"
+  },
+  "karamja": {
+    "name": "Karamja",
+    "entrances": [],
+    "wikiPage": "Karamja"
+  },
+  "karamja-dungeon": {
+    "name": "Karamja Dungeon",
+    "entrances": [
+      {
+        "id": "KARAMJA_VOLCANO",
+        "x": 2855,
+        "y": 3168,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Karamja Dungeon"
+  },
+  "karamja-volcano": {
+    "name": "Karamja Volcano",
+    "entrances": [],
+    "wikiPage": "Karamja Volcano"
+  },
+  "karuulm-slayer-dungeon": {
+    "name": "Karuulm Slayer Dungeon",
+    "entrances": [
+      {
+        "id": "KARUULM_SLAYER",
+        "x": 1308,
+        "y": 3807,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Karuulm Slayer Dungeon"
+  },
+  "karuulum-dungeon": {
+    "name": "Karuulum dungeon",
+    "entrances": [],
+    "wikiPage": "Karuulum dungeon"
+  },
+  "keldagrim": {
+    "name": "Keldagrim",
+    "entrances": [],
+    "wikiPage": "Keldagrim"
+  },
+  "kharidian-desert": {
+    "name": "Kharidian Desert",
+    "entrances": [],
+    "wikiPage": "Kharidian Desert"
+  },
+  "killerwatt-plane": {
+    "name": "Killerwatt plane",
+    "entrances": [],
+    "wikiPage": "Killerwatt plane"
+  },
+  "kraken-cove": {
+    "name": "Kraken Cove",
+    "entrances": [
+      {
+        "id": "KRAKEN_COVE",
+        "x": 2277,
+        "y": 3611,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Kraken Cove"
+  },
+  "kurask-lair": {
+    "name": "Kurask Lair",
+    "entrances": [],
+    "wikiPage": "Kurask Lair"
+  },
+  "lair-of-tarn-razorlor": {
+    "name": "Lair of Tarn Razorlor",
+    "entrances": [],
+    "wikiPage": "Lair of Tarn Razorlor (dungeon)"
+  },
+  "lava-dragon-isle": {
+    "name": "Lava Dragon Isle",
+    "entrances": [],
+    "wikiPage": "Lava Dragon Isle"
+  },
+  "lava-maze": {
+    "name": "Lava Maze",
+    "entrances": [],
+    "wikiPage": "Lava Maze"
+  },
+  "lava-maze-dungeon": {
+    "name": "Lava Maze Dungeon",
+    "entrances": [
+      {
+        "id": "LAVA_MAZE",
+        "x": 3068,
+        "y": 3856,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Lava Maze Dungeon"
+  },
+  "legends-guild-basement": {
+    "name": "Legends' Guild basement",
+    "entrances": [],
+    "wikiPage": "Legends' Guild"
+  },
+  "lighthouse": {
+    "name": "Lighthouse",
+    "entrances": [],
+    "wikiPage": "Lighthouse"
+  },
+  "lithkren-vault": {
+    "name": "Lithkren Vault",
+    "entrances": [],
+    "wikiPage": "Lithkren Vault"
+  },
+  "lizardman-canyon": {
+    "name": "Lizardman canyon",
+    "entrances": [],
+    "wikiPage": "Lizardman canyon"
+  },
+  "lizardmen-settlement": {
+    "name": "Lizardmen Settlement",
+    "entrances": [],
+    "wikiPage": "Lizardmen Settlement"
+  },
+  "lletya": {
+    "name": "Lletya",
+    "entrances": [],
+    "wikiPage": "Lletya"
+  },
+  "lumbridge-castle-basement": {
+    "name": "Lumbridge Castle basement",
+    "entrances": [],
+    "wikiPage": "Lumbridge Castle"
+  },
+  "lumbridge-caves": {
+    "name": "Lumbridge Caves",
+    "entrances": [],
+    "wikiPage": "Lumbridge Caves"
+  },
+  "lumbridge-farm": {
+    "name": "Lumbridge farm",
+    "entrances": []
+  },
+  "lumbridge-swamp-caves": {
+    "name": "Lumbridge Swamp Caves",
+    "entrances": [
+      {
+        "id": "LUMBRIDGE_SWAMP",
+        "x": 3168,
+        "y": 3172,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Lumbridge Swamp Caves"
+  },
+  "lunar-isle": {
+    "name": "Lunar Isle",
+    "entrances": [],
+    "wikiPage": "Lunar Isle"
+  },
+  "magic-axe-hut": {
+    "name": "Magic Axe Hut",
+    "entrances": [],
+    "wikiPage": "Magic Axe Hut"
+  },
+  "mcgrubor-s-wood": {
+    "name": "McGrubor's Wood",
+    "entrances": [],
+    "wikiPage": "McGrubor's Wood"
+  },
+  "meiyerditch-laboratories": {
+    "name": "Meiyerditch Laboratories",
+    "entrances": [],
+    "wikiPage": "Meiyerditch Laboratories"
+  },
+  "melzar-s-maze": {
+    "name": "Melzar's Maze",
+    "entrances": [],
+    "wikiPage": "Melzar's Maze"
+  },
+  "meyerditch": {
+    "name": "Meyerditch",
+    "entrances": [],
+    "wikiPage": "Meyerditch"
+  },
+  "mining-guild": {
+    "name": "Mining Guild",
+    "entrances": [],
+    "wikiPage": "Mining Guild"
+  },
+  "miscellania-and-etceteria-dungeon": {
+    "name": "Miscellania and Etceteria Dungeon",
+    "entrances": [
+      {
+        "id": "ETCETERIA",
+        "x": 2619,
+        "y": 3865,
+        "plane": 0
+      },
+      {
+        "id": "MISCELLANIA",
+        "x": 2508,
+        "y": 3846,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Miscellania and Etceteria Dungeon"
+  },
+  "mor-ul-rek": {
+    "name": "Mor Ul Rek",
+    "entrances": [],
+    "wikiPage": "Mor Ul Rek"
+  },
+  "mort-ton": {
+    "name": "Mort'ton",
+    "entrances": [],
+    "wikiPage": "Mort'ton"
+  },
+  "morytania": {
+    "name": "Morytania",
+    "entrances": [],
+    "wikiPage": "Morytania"
+  },
+  "morytania-spider-cave": {
+    "name": "Morytania Spider Cave",
+    "entrances": [],
+    "wikiPage": "Morytania Spider Cave"
+  },
+  "mos-le-harmless": {
+    "name": "Mos Le'Harmless",
+    "entrances": [],
+    "wikiPage": "Mos Le'Harmless"
+  },
+  "mos-le-harmless-cave": {
+    "name": "Mos Le'Harmless Cave",
+    "entrances": [
+      {
+        "id": "MOS_LE_HARMLESS",
+        "x": 3747,
+        "y": 2973,
+        "plane": 0
+      },
+      {
+        "id": "MOS_LE_HARMLESS_ISLAND_E",
+        "x": 3829,
+        "y": 3062,
+        "plane": 0
+      },
+      {
+        "id": "MOS_LE_HARMLESS_ISLAND_W",
+        "x": 3814,
+        "y": 3062,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Mos Le'Harmless Cave"
+  },
+  "moss-giant-island": {
+    "name": "Moss Giant Island",
+    "entrances": [],
+    "wikiPage": "Moss Giant Island"
+  },
+  "mudskipper-point": {
+    "name": "Mudskipper Point",
+    "entrances": [],
+    "wikiPage": "Mudskipper Point"
+  },
+  "near-abandoned-mine": {
+    "name": "Near Abandoned Mine",
+    "entrances": [],
+    "wikiPage": "Abandoned Mine"
+  },
+  "near-clan-wars": {
+    "name": "Near Clan Wars",
+    "entrances": [],
+    "wikiPage": "Clan Wars"
+  },
+  "near-elid": {
+    "name": "Near Elid",
+    "entrances": [],
+    "wikiPage": "River Elid"
+  },
+  "near-karamja-hunter-area": {
+    "name": "Near Karamja Hunter area",
+    "entrances": [],
+    "wikiPage": "Karamja Hunter area"
+  },
+  "neypotzli": {
+    "name": "Neypotzli",
+    "entrances": [
+      {
+        "id": "NEYPOTZLI",
+        "x": 1439,
+        "y": 9602,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Neypotzli"
+  },
+  "north-of-al-kharid-gate": {
+    "name": "North of Al Kharid gate",
+    "entrances": [],
+    "wikiPage": "Al Kharid"
+  },
+  "north-of-observatory": {
+    "name": "North of Observatory",
+    "entrances": [],
+    "wikiPage": "Observatory"
+  },
+  "north-of-outpost": {
+    "name": "north of Outpost",
+    "entrances": [],
+    "wikiPage": "Outpost"
+  },
+  "north-of-rellekka": {
+    "name": "north of Rellekka",
+    "entrances": [],
+    "wikiPage": "Rellekka"
+  },
+  "north-of-the-graveyard-of-shadows": {
+    "name": "north of the Graveyard of Shadows",
+    "entrances": [],
+    "wikiPage": "Graveyard of Shadows"
+  },
+  "north-of-venenatis": {
+    "name": "North of Venenatis",
+    "entrances": [],
+    "wikiPage": "Venenatis"
+  },
+  "ogre-enclave": {
+    "name": "Ogre Enclave",
+    "entrances": [
+      {
+        "id": "OGRE_ENCLAVE",
+        "x": 2505,
+        "y": 3039,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Ogre Enclave"
+  },
+  "on-karamja-volcano": {
+    "name": "On Karamja Volcano",
+    "entrances": [],
+    "wikiPage": "Karamja Volcano"
+  },
+  "paterdomus": {
+    "name": "Paterdomus",
+    "entrances": [],
+    "wikiPage": "Paterdomus"
+  },
+  "path-to-temple-of-light-mourner-tunnels": {
+    "name": "Path to Temple of Light (Mourner tunnels)",
+    "entrances": []
+  },
+  "pirates-cove": {
+    "name": "Pirates' Cove",
+    "entrances": [],
+    "wikiPage": "Pirates' Cove"
+  },
+  "pirates-hideout": {
+    "name": "Pirates' Hideout",
+    "entrances": [],
+    "wikiPage": "Pirates' Hideout"
+  },
+  "poison-waste-dungeon": {
+    "name": "Poison Waste Dungeon",
+    "entrances": [],
+    "wikiPage": "Poison Waste Dungeon"
+  },
+  "port-sarim": {
+    "name": "Port Sarim",
+    "entrances": [],
+    "wikiPage": "Port Sarim"
+  },
+  "prifddinas": {
+    "name": "Prifddinas",
+    "entrances": [],
+    "wikiPage": "Prifddinas"
+  },
+  "revenant-caves": {
+    "name": "Revenant Caves",
+    "entrances": [
+      {
+        "id": "REVENANT_CAVES_N",
+        "x": 3124,
+        "y": 3832,
+        "plane": 0
+      },
+      {
+        "id": "REVENANT_CAVES_S",
+        "x": 3074,
+        "y": 3655,
+        "plane": 0
+      },
+      {
+        "id": "REVENANT_CAVES_W",
+        "x": 3067,
+        "y": 3741,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Revenant Caves"
+  },
+  "rogues-castle": {
+    "name": "Rogues' Castle",
+    "entrances": [],
+    "wikiPage": "Rogues' Castle"
+  },
+  "ruins-of-tapoyauik": {
+    "name": "Ruins of Tapoyauik",
+    "entrances": [
+      {
+        "id": "TWILIGHT_TEMPLE_S",
+        "x": 1693,
+        "y": 3231,
+        "plane": 0
+      },
+      {
+        "id": "TWILIGHT_TEMPLE_SW",
+        "x": 1640,
+        "y": 3221,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Ruins of Tapoyauik"
+  },
+  "scorpius-shrine": {
+    "name": "Scorpius Shrine",
+    "entrances": [],
+    "wikiPage": "Scorpius Shrine"
+  },
+  "shade-catacombs": {
+    "name": "Shade Catacombs",
+    "entrances": [
+      {
+        "id": "SHADE_CATACOMBS",
+        "x": 3484,
+        "y": 3321,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Shade Catacombs"
+  },
+  "sisterhood-sanctuary": {
+    "name": "Sisterhood Sanctuary",
+    "entrances": [
+      {
+        "id": "SISTERHOOD_SANCTUARY",
+        "x": 3727,
+        "y": 3300,
+        "plane": 0
+      },
+      {
+        "id": "SISTERHOOD_SANCTUARY_LAB",
+        "x": 3724,
+        "y": 3356,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Sisterhood Sanctuary"
+  },
+  "slayer-tower": {
+    "name": "Slayer Tower",
+    "entrances": [],
+    "wikiPage": "Slayer Tower"
+  },
+  "smoke-devil-dungeon": {
+    "name": "Smoke Devil Dungeon",
+    "entrances": [
+      {
+        "id": "SMOKE_DEVIL",
+        "x": 2411,
+        "y": 3061,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Smoke Devil Dungeon"
+  },
+  "smoke-dungeon": {
+    "name": "Smoke Dungeon",
+    "entrances": [
+      {
+        "id": "SMOKE_DUNGEON",
+        "x": 3309,
+        "y": 2962,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Smoke Dungeon"
+  },
+  "sorceress-s-house": {
+    "name": "Sorceress's house",
+    "entrances": [],
+    "wikiPage": "Sorceress"
+  },
+  "sourhog-cave": {
+    "name": "Sourhog Cave",
+    "entrances": [
+      {
+        "id": "SOURHOG_CAVE",
+        "x": 3149,
+        "y": 3347,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Sourhog Cave"
+  },
+  "south-east-of-rellekka-house-portal": {
+    "name": "south-east of Rellekka house portal",
+    "entrances": [],
+    "wikiPage": "Rellekka"
+  },
+  "south-of-castle-wars": {
+    "name": "South of Castle Wars",
+    "entrances": [],
+    "wikiPage": "Castle Wars"
+  },
+  "south-of-falador": {
+    "name": "South of Falador",
+    "entrances": [],
+    "wikiPage": "Falador"
+  },
+  "south-of-gu-tanoth": {
+    "name": "South of Gu'Tanoth",
+    "entrances": [],
+    "wikiPage": "Gu'Tanoth"
+  },
+  "south-of-the-lava-maze": {
+    "name": "South of the Lava Maze",
+    "entrances": [],
+    "wikiPage": "Lava Maze"
+  },
+  "south-of-varrock": {
+    "name": "south of Varrock",
+    "entrances": [],
+    "wikiPage": "Varrock"
+  },
+  "south-of-yanille": {
+    "name": "south of Yanille",
+    "entrances": [],
+    "wikiPage": "Yanille"
+  },
+  "south-west-of-mage-arena": {
+    "name": "south-west of Mage Arena",
+    "entrances": [],
+    "wikiPage": "Mage Arena"
+  },
+  "southern-shore-of-kharidian-desert": {
+    "name": "Southern shore of Kharidian Desert",
+    "entrances": [],
+    "wikiPage": "Kharidian Desert"
+  },
+  "stalker-den": {
+    "name": "Stalker Den",
+    "entrances": [
+      {
+        "id": "STALKER_DEN_E",
+        "x": 1324,
+        "y": 3364,
+        "plane": 0
+      },
+      {
+        "id": "STALKER_DEN_W",
+        "x": 1296,
+        "y": 3374,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Stalker Den"
+  },
+  "stronghold-of-security": {
+    "name": "Stronghold of Security",
+    "entrances": [
+      {
+        "id": "STRONGHOLD_OF_SECURITY",
+        "x": 3080,
+        "y": 3420,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Stronghold of Security"
+  },
+  "stronghold-slayer-cave": {
+    "name": "Stronghold Slayer Cave",
+    "entrances": [
+      {
+        "id": "STRONGHOLD_SLAYER",
+        "x": 2427,
+        "y": 3424,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Stronghold Slayer Cave"
+  },
+  "tarn-s-lair": {
+    "name": "Tarn's Lair",
+    "entrances": [],
+    "wikiPage": "Tarn's Lair"
+  },
+  "taverley-dungeon": {
+    "name": "Taverley Dungeon",
+    "entrances": [
+      {
+        "id": "TAVERLEY",
+        "x": 2883,
+        "y": 3397,
+        "plane": 0
+      },
+      {
+        "id": "TAVERLEY_ISLAND",
+        "x": 2841,
+        "y": 3424,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Taverley Dungeon"
+  },
+  "temple-of-ikov": {
+    "name": "Temple of Ikov",
+    "entrances": [
+      {
+        "id": "TEMPLE_OF_IKOV",
+        "x": 2676,
+        "y": 3404,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Temple of Ikov (dungeon)"
+  },
+  "temple-trekking": {
+    "name": "Temple Trekking",
+    "entrances": [],
+    "wikiPage": "Temple Trekking"
+  },
+  "the-dibber-near-hosidius": {
+    "name": "The Dibber near Hosidius",
+    "entrances": []
+  },
+  "the-forgotten-cemetery": {
+    "name": "The Forgotten Cemetery",
+    "entrances": [],
+    "wikiPage": "The Forgotten Cemetery"
+  },
+  "the-great-conch-north-of-the-summer-shore": {
+    "name": "The Great Conch, north of The Summer Shore",
+    "entrances": [],
+    "wikiPage": "The Summer Shore"
+  },
+  "toban-s-island": {
+    "name": "Toban's Island",
+    "entrances": [],
+    "wikiPage": "Toban"
+  },
+  "tonali-cavern": {
+    "name": "Tonali Cavern",
+    "entrances": [
+      {
+        "id": "TLATI_RAINFOREST_PIT",
+        "x": 1309,
+        "y": 3104,
+        "plane": 0
+      },
+      {
+        "id": "TLATI_RAINFOREST_TREE",
+        "x": 1305,
+        "y": 3035,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Tonali Cavern"
+  },
+  "tree-gnome-village": {
+    "name": "Tree Gnome Village",
+    "entrances": [],
+    "wikiPage": "Tree Gnome Village (location)"
+  },
+  "tree-gnome-village-dungeon": {
+    "name": "Tree Gnome Village dungeon",
+    "entrances": [
+      {
+        "id": "TREE_GNOME_VILLAGE",
+        "x": 2532,
+        "y": 3155,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Tree Gnome Village dungeon"
+  },
+  "trollheim": {
+    "name": "Trollheim",
+    "entrances": [],
+    "wikiPage": "Trollheim"
+  },
+  "tunnel-outside-of-keldagrim": {
+    "name": "Tunnel outside of Keldagrim",
+    "entrances": [],
+    "wikiPage": "Keldagrim"
+  },
+  "underground-pass": {
+    "name": "Underground Pass",
+    "entrances": [
+      {
+        "id": "UNDERGROUND_PASS_KANDARIN",
+        "x": 2312,
+        "y": 3215,
+        "plane": 0
+      },
+      {
+        "id": "UNDERGROUND_PASS_TIRANNWN",
+        "x": 2433,
+        "y": 3315,
+        "plane": 0
+      },
+      {
+        "id": "UNDERGROUND_PASS_TIRANNWN_PRIF",
+        "x": 3336,
+        "y": 5967,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Underground Pass (dungeon)"
+  },
+  "ungael": {
+    "name": "Ungael",
+    "entrances": [],
+    "wikiPage": "Ungael"
+  },
+  "vampyrium": {
+    "name": "Vampyrium",
+    "entrances": [],
+    "wikiPage": "Vampyrium"
+  },
+  "various-locations": {
+    "name": "Various locations",
+    "entrances": []
+  },
+  "varrock-sewers": {
+    "name": "Varrock Sewers",
+    "entrances": [
+      {
+        "id": "VARROCK_SEWERS",
+        "x": 3236,
+        "y": 3458,
+        "plane": 0
+      },
+      {
+        "id": "VARROCK_SEWERS_ZOO",
+        "x": 3229,
+        "y": 3504,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Varrock Sewers"
+  },
+  "waterbirth-island": {
+    "name": "Waterbirth Island",
+    "entrances": [],
+    "wikiPage": "Waterbirth Island"
+  },
+  "waterbirth-island-dungeon": {
+    "name": "Waterbirth Island Dungeon",
+    "entrances": [
+      {
+        "id": "WATERBIRTH",
+        "x": 2520,
+        "y": 3740,
+        "plane": 0
+      },
+      {
+        "id": "WATERBIRTH_MOUNTAIN",
+        "x": 2542,
+        "y": 3741,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Waterbirth Island Dungeon"
+  },
+  "waterfall-dungeon": {
+    "name": "Waterfall Dungeon",
+    "entrances": [],
+    "wikiPage": "Waterfall Dungeon"
+  },
+  "west-ardougne": {
+    "name": "West Ardougne",
+    "entrances": [],
+    "wikiPage": "West Ardougne"
+  },
+  "west-of-canifis": {
+    "name": "West of Canifis",
+    "entrances": [],
+    "wikiPage": "Canifis"
+  },
+  "west-of-fishing-guild": {
+    "name": "West of Fishing Guild",
+    "entrances": [],
+    "wikiPage": "Fishing Guild"
+  },
+  "west-of-mount-quidamortem": {
+    "name": "West of Mount Quidamortem",
+    "entrances": [],
+    "wikiPage": "Mount Quidamortem"
+  },
+  "west-of-the-chaos-temple": {
+    "name": "West of the Chaos Temple",
+    "entrances": [],
+    "wikiPage": "Chaos Temple"
+  },
+  "west-of-the-dark-warriors-fortress": {
+    "name": "West of the Dark Warriors' Fortress",
+    "entrances": [],
+    "wikiPage": "Dark Warriors' Fortress"
+  },
+  "west-of-yanille": {
+    "name": "West of Yanille",
+    "entrances": [],
+    "wikiPage": "Yanille"
+  },
+  "white-wolf-mountain": {
+    "name": "White Wolf Mountain",
+    "entrances": [],
+    "wikiPage": "White Wolf Mountain"
+  },
+  "wilderness": {
+    "name": "Wilderness",
+    "entrances": [],
+    "wikiPage": "Wilderness"
+  },
+  "wilderness-agility-course": {
+    "name": "Wilderness Agility Course",
+    "entrances": [],
+    "wikiPage": "Wilderness Agility Course"
+  },
+  "wilderness-god-wars-dungeon": {
+    "name": "Wilderness God Wars Dungeon",
+    "entrances": [
+      {
+        "id": "WILDERNESS_GOD_WARS",
+        "x": 3016,
+        "y": 3739,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Wilderness God Wars Dungeon"
+  },
+  "wilderness-hobgoblin-mine": {
+    "name": "Wilderness Hobgoblin Mine",
+    "entrances": [],
+    "wikiPage": "Hobgoblin Mine"
+  },
+  "wilderness-slayer-cave": {
+    "name": "Wilderness Slayer Cave",
+    "entrances": [
+      {
+        "id": "WILDERNESS_SLAYER_CAVE_NORTH",
+        "x": 3292,
+        "y": 3746,
+        "plane": 0
+      },
+      {
+        "id": "WILDERNESS_SLAYER_CAVE_SOUTH",
+        "x": 3259,
+        "y": 3666,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Wilderness Slayer Cave"
+  },
+  "witchaven-dungeon": {
+    "name": "Witchaven Dungeon",
+    "entrances": [
+      {
+        "id": "WITCHAVEN",
+        "x": 2695,
+        "y": 3283,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Witchaven Dungeon"
+  },
+  "witchaven-shrine-dungeon": {
+    "name": "Witchaven Shrine Dungeon",
+    "entrances": [],
+    "wikiPage": "Witchaven Shrine Dungeon"
+  },
+  "wizards-guild-basement": {
+    "name": "Wizards' Guild basement",
+    "entrances": [
+      {
+        "id": "WIZARDS_GUILD",
+        "x": 2593,
+        "y": 3085,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Wizards' Guild"
+  },
+  "wizards-tower": {
+    "name": "Wizards' Tower",
+    "entrances": [],
+    "wikiPage": "Wizards' Tower"
+  },
+  "wyrmscraig-cavern": {
+    "name": "Wyrmscraig Cavern",
+    "entrances": [
+      {
+        "id": "WYRMSCRAIG_CAVERN_C",
+        "x": 2540,
+        "y": 2213,
+        "plane": 0
+      },
+      {
+        "id": "WYRMSCRAIG_CAVERN_E",
+        "x": 2562,
+        "y": 2203,
+        "plane": 0
+      },
+      {
+        "id": "WYRMSCRAIG_CAVERN_W",
+        "x": 2529,
+        "y": 2206,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Wyrmscraig Cavern"
+  },
+  "wyvern-cave": {
+    "name": "Wyvern Cave",
+    "entrances": [
+      {
+        "id": "WYVERN_CAVE",
+        "x": 3745,
+        "y": 3779,
+        "plane": 0
+      }
+    ],
+    "wikiPage": "Wyvern Cave"
+  },
+  "ynysdail-cavern": {
+    "name": "Ynysdail Cavern",
+    "entrances": [],
+    "wikiPage": "Ynysdail Cavern"
+  },
+  "zanaris": {
+    "name": "Zanaris",
+    "entrances": [],
+    "wikiPage": "Zanaris"
+  }
+}

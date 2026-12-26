@@ -20,7 +20,7 @@
     <li>Task Search by Name</li>
     <li>Task Locations</li>
     <li>Task Required Items</li>
-    <li>Task Attack Styles & Atrributes</li>
+    <li>Task Attack Styles & Attributes</li>
     <li>Task Slayer Masters</li>
     <li>Task & Variants Wiki Links</li>
   </ul>
@@ -28,7 +28,11 @@
 
 <details>
   <summary>Contributions</summary>
-  <p>Contributions are welcomed. This can include code contributes, design or suggesting and discussing ideas.</p>
+  <p>Contributions to the code, design and documentation are welcome.</p>
   <p>Please raise an issue to open a discussion regarding feature development.</p>
   <p>If you are making a code contribution, please follow the code style and conventions of the codebase.</p>
 </details>
+
+## Slayer catalogue
+
+The [catalogue refresh guide](tools/slayer/README.md) explains how to regenerate the new dataset alongside the existing task data. See [sources and licences](src/main/resources/data/SOURCES.md) for the Old School RuneScape Wiki contributions, Jagex artwork and RuneLite entrance data.

@@ -1,0 +1,647 @@
+{
+  "Aberrant spectres": {
+    "reason": "Include the deviant form and leave superior spawns as links.",
+    "source": "Slayer task/Aberrant spectres",
+    "members": [
+      "Aberrant spectre",
+      "Deviant spectre"
+    ],
+    "defaultMonster": "Aberrant spectre"
+  },
+  "Banshees": {
+    "reason": "Include twisted banshees and leave screaming variants as links.",
+    "source": "Slayer task/Banshees",
+    "members": [
+      "Banshee",
+      "Twisted Banshee"
+    ],
+    "defaultMonster": "Banshee"
+  },
+  "Basilisks": {
+    "reason": "Include knights and leave superior spawns as links.",
+    "source": "Slayer task/Basilisks",
+    "members": [
+      "Basilisk",
+      "Basilisk Knight"
+    ],
+    "defaultMonster": "Basilisk"
+  },
+  "Bats": {
+    "reason": "Include giant and albino bats.",
+    "source": "Slayer task/Bats",
+    "members": [
+      "Bat",
+      "Giant bat",
+      "Albino bat"
+    ],
+    "defaultMonster": "Bat"
+  },
+  "Bears": {
+    "reason": "Use ordinary bears, excluding Wilderness bosses.",
+    "source": "Slayer task/Bears",
+    "members": [
+      "Black bear",
+      "Grizzly bear",
+      "Grizzly bear cub",
+      "Bear Cub"
+    ],
+    "defaultMonster": "Grizzly bear"
+  },
+  "Birds": {
+    "reason": "Include the listed bird species, including undead chickens. Use guide examples for the generic location row.",
+    "source": "Slayer task/Birds",
+    "members": [
+      "Bird",
+      "Chicken",
+      "Mounted terrorbird gnome",
+      "Rooster",
+      "Seagull",
+      "Terrorbird",
+      "Vulture",
+      "Chompy bird",
+      "Undead chicken"
+    ],
+    "fallbackLocations": [
+      "Along the River Lum north of Lumbridge",
+      "Lumbridge farm",
+      "Port Sarim",
+      "Falador farm",
+      "Falador park"
+    ],
+    "defaultMonster": "Bird"
+  },
+  "Black demons": {
+    "reason": "Include demonic gorillas. Keep named encounters and boss minions as links.",
+    "source": "Slayer task/Black demons",
+    "members": [
+      "Black demon",
+      "Demonic gorilla"
+    ],
+    "defaultMonster": "Black demon"
+  },
+  "Black dragons": {
+    "reason": "Include the baby and brutal forms. Keep the King Black Dragon as a link.",
+    "source": "Slayer task/Black dragons",
+    "members": [
+      "Black dragon",
+      "Baby black dragon",
+      "Brutal black dragon"
+    ],
+    "defaultMonster": "Black dragon",
+    "itemsByMonster": {
+      "Baby black dragon": []
+    }
+  },
+  "Bloodvelds": {
+    "reason": "Include mutated Bloodvelds and leave insatiable variants as links.",
+    "source": "Slayer task/Bloodvelds",
+    "members": [
+      "Bloodveld",
+      "Mutated Bloodveld"
+    ],
+    "defaultMonster": "Bloodveld"
+  },
+  "Blue dragons": {
+    "reason": "Include the baby and brutal forms. Keep Vorkath as a link.",
+    "source": "Slayer task/Blue dragons",
+    "members": [
+      "Blue dragon",
+      "Baby blue dragon",
+      "Brutal blue dragon"
+    ],
+    "defaultMonster": "Blue dragon",
+    "itemsByMonster": {
+      "Baby blue dragon": []
+    }
+  },
+  "Chaos druids": {
+    "reason": "Include elder Chaos druids.",
+    "source": "Chaos druid",
+    "members": [
+      "Chaos druid",
+      "Elder Chaos druid"
+    ],
+    "defaultMonster": "Chaos druid"
+  },
+  "Cockatrices": {
+    "reason": "Include the moonlight form. Keep the superior as a link.",
+    "source": "Cockatrice",
+    "members": [
+      "Cockatrice",
+      "Moonlight Cockatrice"
+    ],
+    "defaultMonster": "Cockatrice"
+  },
+  "Cows": {
+    "reason": "Include calves, undead cows and buffalo. Keep Brutus as a link.",
+    "source": "Slayer task/Cows",
+    "members": [
+      "Cow",
+      "Cow calf",
+      "Undead cow",
+      "Buffalo"
+    ],
+    "defaultMonster": "Cow"
+  },
+  "Crabs": {
+    "reason": "The Crab page alone represents only the Mogre Camp species.",
+    "source": "Slayer task/Crabs",
+    "members": [
+      "Crab",
+      "Ammonite Crab",
+      "Frost Crab",
+      "King Sand Crab",
+      "Rock Crab",
+      "Giant Rock Crab",
+      "Sand Crab",
+      "Swamp Crab"
+    ],
+    "defaultMonster": "Sand Crab"
+  },
+  "Custodian stalkers": {
+    "reason": "Three growth stages count as regular targets.",
+    "source": "Slayer task/Custodian stalker",
+    "members": [
+      "Juvenile custodian stalker",
+      "Mature custodian stalker",
+      "Elder custodian stalker"
+    ],
+    "defaultMonster": "Juvenile custodian stalker"
+  },
+  "Dagannoth": {
+    "reason": "Include fledgelings and spawn. Keep the three Kings as links.",
+    "source": "Slayer task/Dagannoth",
+    "members": [
+      "Dagannoth",
+      "Dagannoth fledgeling",
+      "Dagannoth spawn"
+    ],
+    "defaultMonster": "Dagannoth"
+  },
+  "Dogs": {
+    "reason": "Several species share the assignment.",
+    "source": "Slayer task/Dogs",
+    "members": [
+      "Guard dog",
+      "Wild dog",
+      "Jackal",
+      "Shadow Hound",
+      "Temple Guardian"
+    ],
+    "defaultMonster": "Guard dog"
+  },
+  "Dwarves": {
+    "reason": "Include Black Guards and Chaos dwarves.",
+    "source": "Slayer task/Dwarves",
+    "members": [
+      "Dwarf",
+      "Black Guard",
+      "Chaos dwarf"
+    ],
+    "defaultMonster": "Dwarf"
+  },
+  "Elves": {
+    "reason": "Use the melee and ranged elf pages.",
+    "source": "Slayer task/Elves",
+    "members": [
+      "Elf Warrior",
+      "Elf Archer",
+      "Mourner",
+      "Guard (Prifddinas)",
+      "Iorwerth Warrior",
+      "Iorwerth Archer"
+    ],
+    "defaultMonster": "Elf Warrior"
+  },
+  "Fossil Island Wyverns": {
+    "reason": "Use all four species.",
+    "source": "Slayer task/Fossil Island wyverns",
+    "members": [
+      "Ancient Wyvern",
+      "Spitting Wyvern",
+      "Taloned Wyvern",
+      "Long-tailed Wyvern"
+    ],
+    "defaultMonster": "Ancient Wyvern"
+  },
+  "Ghosts": {
+    "reason": "Include tortured souls.",
+    "source": "Slayer task/Ghosts",
+    "members": [
+      "Ghost",
+      "Tortured soul"
+    ],
+    "defaultMonster": "Ghost"
+  },
+  "Goblins": {
+    "reason": "Include cave goblins. Keep the God Wars boss minions as links.",
+    "source": "Slayer task/Goblins",
+    "members": [
+      "Goblin",
+      "Cave goblin (monster)"
+    ],
+    "defaultMonster": "Goblin"
+  },
+  "Greater demons": {
+    "reason": "Include Tormented Demons. Keep named encounters as links.",
+    "source": "Slayer task/Greater demons",
+    "members": [
+      "Greater demon",
+      "Tormented Demon"
+    ],
+    "defaultMonster": "Greater demon"
+  },
+  "Hill Giants": {
+    "reason": "Include cyclopes. Keep Obor as a link.",
+    "source": "Slayer task/Hill giants",
+    "members": [
+      "Hill Giant",
+      "Cyclops"
+    ],
+    "defaultMonster": "Hill Giant"
+  },
+  "Ice warriors": {
+    "reason": "Include Icelords.",
+    "source": "Ice warrior",
+    "members": [
+      "Ice warrior",
+      "Icelord"
+    ],
+    "defaultMonster": "Ice warrior"
+  },
+  "Jellies": {
+    "reason": "Include warped and chilled jellies. Keep superior variants as links.",
+    "source": "Slayer task/Jellies",
+    "members": [
+      "Jelly",
+      "Warped Jelly",
+      "Chilled jelly"
+    ],
+    "defaultMonster": "Jelly"
+  },
+  "Kalphites": {
+    "reason": "Keep the Queen as a linked boss.",
+    "source": "Slayer task/Kalphites",
+    "members": [
+      "Kalphite Worker",
+      "Kalphite Soldier",
+      "Kalphite Guardian"
+    ],
+    "defaultMonster": "Kalphite Soldier"
+  },
+  "Lesser Nagua": {
+    "reason": "Exclude boss and quest variants.",
+    "source": "Slayer task/Lesser Nagua",
+    "members": [
+      "Sulphur Nagua",
+      "Frost Nagua",
+      "Earthen Nagua"
+    ],
+    "defaultMonster": "Sulphur Nagua"
+  },
+  "Lizardmen": {
+    "reason": "Include brutes and shamans.",
+    "source": "Slayer task/Lizardmen",
+    "members": [
+      "Lizardman",
+      "Lizardman brute",
+      "Lizardman shaman"
+    ],
+    "defaultMonster": "Lizardman"
+  },
+  "Lizards": {
+    "reason": "Include all five lizard species and distinguish desert and sulphur equipment.",
+    "source": "Slayer task/Lizards",
+    "members": [
+      "Lizard",
+      "Desert Lizard",
+      "Grimy Lizard",
+      "Small Lizard",
+      "Sulphur Lizard"
+    ],
+    "defaultMonster": "Lizard",
+    "itemsByMonster": {
+      "Desert Lizard": [
+        "Ice cooler"
+      ],
+      "Small Lizard": [
+        "Ice cooler"
+      ],
+      "Lizard": [
+        "Ice cooler"
+      ],
+      "Sulphur Lizard": [
+        "Boots of stone, boots of brimstone or granite boots unless you have completed the elite Kourend & Kebos Diary."
+      ],
+      "Grimy Lizard": []
+    }
+  },
+  "Metal dragons": {
+    "reason": "A regular antifire potion alone does not replace a shield against metallic dragonfire.",
+    "source": "Slayer task/Metal dragons",
+    "defaultMonster": "Steel dragon",
+    "itemsRequired": [
+      "For full dragonfire protection, use an anti-dragon shield or equivalent with an antifire potion, or use a super antifire potion on its own."
+    ]
+  },
+  "Mogres": {
+    "reason": "Swimming Mogres do not require fishing explosives.",
+    "source": "Slayer task/Ogres",
+    "members": [
+      "Mogre",
+      "Mogre (sea)"
+    ],
+    "defaultMonster": "Mogre",
+    "itemsByMonster": {
+      "Mogre (sea)": []
+    }
+  },
+  "Monkeys": {
+    "reason": "Include Ape Atoll monkeys and both regular gorilla types.",
+    "source": "Slayer task/Monkeys",
+    "members": [
+      "Monkey (monster)",
+      "Monkey Guard",
+      "Monkey Archer",
+      "Maniacal monkey",
+      "Maniacal Monkey Archer",
+      "Tortured gorilla",
+      "Demonic gorilla"
+    ],
+    "defaultMonster": "Monkey (monster)"
+  },
+  "Nechryael": {
+    "reason": "Include Greater Nechryael and leave the superior as a link.",
+    "source": "Slayer task/Nechryael",
+    "members": [
+      "Nechryael",
+      "Greater Nechryael"
+    ],
+    "defaultMonster": "Nechryael"
+  },
+  "Ogres": {
+    "reason": "Include melee and magic targets in the assignment table.",
+    "source": "Slayer task/Ogres",
+    "members": [
+      "Ogre",
+      "Ogre chieftain",
+      "Enclave guard",
+      "Ogress Shaman",
+      "Ogress Warrior"
+    ],
+    "defaultMonster": "Ogre"
+  },
+  "Pirates": {
+    "reason": "Zombie pirates count for both Pirates and Zombies.",
+    "source": "Slayer task/Pirate",
+    "members": [
+      "Pirate",
+      "Zombie pirate"
+    ],
+    "defaultMonster": "Pirate"
+  },
+  "Pyrefiends": {
+    "reason": "Include pyrelords. Keep superior spawns as links.",
+    "source": "Slayer task/Pyrefiends",
+    "members": [
+      "Pyrefiend",
+      "Pyrelord"
+    ],
+    "defaultMonster": "Pyrefiend"
+  },
+  "Rats": {
+    "reason": "Regular rats exclude Scurrius. Brine rats need a spade for cave access even on a Rats task.",
+    "source": "Slayer task/Rats",
+    "members": [
+      "Rat",
+      "Giant rat",
+      "Dungeon rat",
+      "Crypt rat",
+      "Brine rat"
+    ],
+    "defaultMonster": "Rat",
+    "itemsByMonster": {
+      "Brine rat": [
+        "Spade to enter the cave"
+      ]
+    }
+  },
+  "Red dragons": {
+    "reason": "Include the baby and brutal forms.",
+    "source": "Slayer task/Red dragons",
+    "members": [
+      "Red dragon",
+      "Baby red dragon",
+      "Brutal red dragon"
+    ],
+    "defaultMonster": "Red dragon",
+    "itemsByMonster": {
+      "Baby red dragon": []
+    }
+  },
+  "Revenants": {
+    "reason": "Exclude the revenant maledictus boss.",
+    "source": "Revenant",
+    "members": [
+      "Revenant dragon",
+      "Revenant hellhound",
+      "Revenant ork",
+      "Revenant pyrefiend",
+      "Revenant dark beast",
+      "Revenant hobgoblin",
+      "Revenant knight",
+      "Revenant imp",
+      "Revenant demon",
+      "Revenant goblin",
+      "Revenant cyclops"
+    ],
+    "defaultMonster": "Revenant dragon"
+  },
+  "Scabarites": {
+    "reason": "Include all four listed species.",
+    "source": "Slayer task/Scabarites",
+    "members": [
+      "Locust rider",
+      "Scarab Mage",
+      "Scarab Swarm",
+      "Small scarab"
+    ],
+    "defaultMonster": "Scarab Mage"
+  },
+  "Scorpions": {
+    "reason": "Include the listed species. Keep Scorpia as a link.",
+    "source": "Slayer task/Scorpions",
+    "members": [
+      "Scorpion",
+      "King Scorpion",
+      "Poison Scorpion",
+      "Pit Scorpion",
+      "Lobstrosity"
+    ],
+    "defaultMonster": "Scorpion"
+  },
+  "Sea snakes": {
+    "reason": "The sea snake family has three monster pages.",
+    "source": "Slayer task/Sea snakes",
+    "members": [
+      "Sea Snake Hatchling",
+      "Sea Snake Young",
+      "Giant Sea Snake"
+    ],
+    "defaultMonster": "Giant Sea Snake"
+  },
+  "Shades": {
+    "reason": "Include the six Mort’ton tiers as well as basic shades.",
+    "source": "Slayer task/Shades",
+    "members": [
+      "Shade",
+      "Loar Shade",
+      "Phrin Shade",
+      "Riyl Shade",
+      "Asyn Shade",
+      "Fiyr Shade",
+      "Urium Shade"
+    ],
+    "defaultMonster": "Shade"
+  },
+  "Skeletons": {
+    "reason": "Include skeleton variants outside boss encounters.",
+    "source": "Slayer task/Skeletons",
+    "members": [
+      "Skeleton",
+      "Skogre",
+      "Skeleton (Ape Atoll)",
+      "Skeleton Mage"
+    ],
+    "defaultMonster": "Skeleton"
+  },
+  "Spiders": {
+    "reason": "Include ordinary spiders, excluding bosses and superiors.",
+    "source": "Slayer task/Spiders",
+    "members": [
+      "Spider",
+      "Giant spider",
+      "Shadow spider",
+      "Jungle spider",
+      "Deadly red spider",
+      "Poison spider",
+      "Blessed spider",
+      "Crypt spider",
+      "Temple Spider",
+      "Araxyte"
+    ],
+    "defaultMonster": "Spider"
+  },
+  "Spiritual creatures": {
+    "reason": "Include all three God Wars combat classes.",
+    "source": "Slayer task/Spiritual creatures",
+    "members": [
+      "Spiritual mage",
+      "Spiritual ranger",
+      "Spiritual warrior"
+    ],
+    "defaultMonster": "Spiritual mage"
+  },
+  "Trolls": {
+    "reason": "Include both male and female ice trolls. Exclude named quest encounters.",
+    "source": "Slayer task/Trolls",
+    "members": [
+      "Mountain troll",
+      "Ice troll",
+      "Ice troll grunt",
+      "Ice troll male",
+      "Ice troll female",
+      "Ice troll runt",
+      "River troll",
+      "Troll general"
+    ],
+    "defaultMonster": "Mountain troll"
+  },
+  "TzHaar": {
+    "reason": "Base combat on city inhabitants, excluding minigame waves.",
+    "source": "Slayer task/TzHaar",
+    "members": [
+      "TzHaar-Xil",
+      "TzHaar-Ket",
+      "TzHaar-Mej",
+      "TzHaar-Hur"
+    ],
+    "defaultMonster": "TzHaar-Ket"
+  },
+  "Vampyres": {
+    "reason": "Select regular vampyre pages and use the Venator task’s weapon requirements. Bucket determines the versions within each page.",
+    "source": "Slayer task/Vampyres",
+    "members": [
+      "Feral Vampyre",
+      "Vampyre Juvenile",
+      "Vampyre Juvinate",
+      "Vyrewatch",
+      "Vyrewatch Sentinel",
+      "Venator"
+    ],
+    "defaultMonster": "Feral Vampyre",
+    "itemsByMonster": {
+      "Venator": [
+        "Ivandis flail or better or Blisterwood flail or Hallowed flail or Sunspear or Blisterwood stake"
+      ]
+    }
+  },
+  "Warped creatures": {
+    "reason": "Only Terrorbirds need ear protection. The mutated versions are superior spawns.",
+    "source": "Slayer task/Warped creature",
+    "members": [
+      "Warped Terrorbird",
+      "Warped Tortoise"
+    ],
+    "defaultMonster": "Warped Terrorbird",
+    "itemsByMonster": {
+      "Warped Tortoise": [
+        "Crystal chime"
+      ]
+    }
+  },
+  "Wolves": {
+    "reason": "Include the listed wolf species with their Bucket page names.",
+    "source": "Slayer task/Wolves",
+    "members": [
+      "Wolf",
+      "Big Wolf",
+      "Dire Wolf",
+      "Jungle Wolf",
+      "Desert Wolf",
+      "Ice wolf"
+    ],
+    "defaultMonster": "Wolf"
+  },
+  "Wyrms": {
+    "reason": "Include wyrmlings and Lava Strykewyrms. Keep superior spawns as links.",
+    "source": "Slayer task/Wyrms",
+    "members": [
+      "Wyrm",
+      "Lava Strykewyrm",
+      "Wyrmling"
+    ],
+    "defaultMonster": "Wyrm"
+  },
+  "Zombies": {
+    "reason": "Use ordinary zombies, excluding the boss and the two exceptions in the assignment table.",
+    "source": "Slayer task/Zombies",
+    "members": [
+      "Zombie",
+      "Zombie pirate",
+      "Undead cow",
+      "Undead chicken"
+    ],
+    "defaultMonster": "Zombie"
+  },
+  "Zygomites": {
+    "reason": "Bucket uses the full category name. Ancient Zygomites also count on Fossil Island and in the Stalker Den.",
+    "source": "Slayer task/Zygomites",
+    "category": "Mutated Zygomites",
+    "members": [
+      "Zygomite",
+      "Ancient Zygomite"
+    ],
+    "defaultMonster": "Zygomite"
+  }
+}
